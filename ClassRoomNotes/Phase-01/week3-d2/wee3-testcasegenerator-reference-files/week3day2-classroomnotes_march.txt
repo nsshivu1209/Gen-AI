@@ -1,0 +1,32 @@
+*Agenda*
+
+Problem statement
+Testcase Generator 
+2 weeks sprints
+8 people
+12 stories
+4-5 hrs (including review)
+60 hrs (including review for 12 user stories)
+
+Solution
+---If am giving solution ------------
+Using LLM+Prompt
+2 hrs(including the review)
+24 hrs
+---Accuracy 50-60%
+10 hrs (additional time)
+
+Web app--If deloyed aws/azure
+
+Testcase Generator Demo
+Frontend --react.js
+Backend -Node.js(with express)
+LLM Service Provider -Groq
+
+Always check for the errors in console and network tab 
+(Browser Dev tools)
+
+Installtion and Debugging
+Classroom Session
+Code Explanation
+Vibe coding for  jira integration 

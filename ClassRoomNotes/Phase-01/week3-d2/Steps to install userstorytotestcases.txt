@@ -1,0 +1,41 @@
+Steps for Installation:
+1)Unzip and Extract the files
+2)Copy the project folder path
+C:\Users\Sudarshan R\Desktop\Training\Jan-weekened\week3\day2\user-story-to-tests\user-story-to-tests
+3)Open the VS Code
+4)File Menu --Open folder .Paste the folder path(select the folder)
+
+---------------------
+5)Right click on backend folder --Click on *Open in Integrated Terminal option* --Terminal 1
+6) Run the below command
+npm install (adding dependency for backend)
+7) Right click on frontend folder --Click on *Open in Integrated Terminal option* --Terminal 2
+8) Run the below command
+npm install (adding dependency for frontend )
+----Both frontend and Backend installations are completed--------
+9) Open the terminal ---Ensure that terminal points to root folder
+ C:\Users\Sudarshan R\Desktop\Training\Jan-weekened\week3\day2\user-story-to-tests\user-story-to-tests> 
+ 10) In the root of the terminal ,run the command --root depedencies
+ npm install
+
+ ---Configure LLM details-------------
+
+ 11) Configure your groq api key in the root .env file
+ groq_API_KEY=Your Key
+ --------------if key is not read from .env (not mandatory)--------------
+ backend/src/llm/
+ groqClient.ts
+
+ this.apiKey = process.env.groq_API_KEY || 'yourgroqkey'
+
+ -----------Run the application--------------
+1)Right click on backend folder --Click on *Open in Integrated Terminal option* --Terminal 1
+2) Run the below command
+npm run dev  
+
+(to start the backend) --*Dont close this terminal*
+1)Right click on frontend folder --Click on *Open in Integrated Terminal option* --Terminal 2
+2) Run the below command
+npm run dev  
+
+(to start the frontend) --*Dont close this terminal*

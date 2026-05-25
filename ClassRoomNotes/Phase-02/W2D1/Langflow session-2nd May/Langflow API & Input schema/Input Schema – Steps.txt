@@ -1,0 +1,11 @@
+Input Schema – Steps 
+Open your flow in LangFlow
+Click Share → API Access
+Select Input Schema
+You will see all components used in the flow (Groq, Prompt Template, etc.)
+Choose the component where you want to expose inputs (e.g., Groq)
+Add a custom field (e.g., Temperature)
+Save the changes
+The new field will automatically appear in the API payload
+In the Input Schema screen, define a custom Endpoint Name
+This endpoint will be used while calling the API

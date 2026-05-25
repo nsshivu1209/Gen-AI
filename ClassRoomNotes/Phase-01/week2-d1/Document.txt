@@ -1,0 +1,9 @@
+Hi Team 
+Please find the classroom session files .Please use the same as refernce for your assignment ,which will be posted shortly .Zip file contains 
+emotional-prompting.txt
+ICEPOT-Seleniumscript.txt
+ICEPOT-Test strategy document.txt
+Keywords and Caps.txt
+prompt-engineering-classroom-session.txt
+Testcase Generation -Version 1 Prompt.txt
+Testcase Generation -Version 2 Prompt.txt

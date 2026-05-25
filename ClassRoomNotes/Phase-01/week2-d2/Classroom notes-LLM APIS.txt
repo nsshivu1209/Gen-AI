@@ -1,0 +1,90 @@
+Agenda -- LLM API
+recap
+LLM API
+--What is an API
+Bridging 2 applications
+DB and applications
+--API Introduction
+Http Method
+Endpoint (api url)
+Headers
+Authentication --Basic,API key ,OAuth
+Parameters-Query or path
+Request Paylod
+Response body
+Response code/status code
+Get --fetch/Read/retireve the data
+Post --Create record
+Put/Patch --Update
+Delete --Delete
+Test API--API documentation (Swagger,pdf,text,postman collections,Web)
+LLM API's --Most are post ,one or 2 get
+--why to go for LLM API's
+--Inorder create app/agent to interact with LLM (GPT5.4) we need LLM API
+For our practice we are using Groq --free
+Open ai,Anthropic -paid
+--Groq isa aggregator /platorm ---Services for LLM API's (from Multiple service providers)
+--Groq API's documentation and models
+---https://console.groq.com/home
+---Getting API Endpoint
+1)Login to Groq
+2)Click on Playground at the right top
+3)Select curl for the dropdown
+4)Copy the url
+https://api.groq.com/openai/v1/chat/completions
+---Forming request body
+1)Login to Groq
+2)Click on Docs menu
+3)Click on API reference
+Mandatory Parameters -- messages ,model
+Context (System message /role -system)
+Instructions (user input/role-user)
+Output (Assitant message/Assistance) --Expected output (Request body)
+---Generation of Groq API Key
+Login to Groq
+Click on menu API Keys
+Click on Create API Key button
+Give a meaningful anem and select no expiration
+Click on submit
+Copy the Groq Key (Else key will not visible)
+
+What if i forgot to copy the groq Key
+---Follow the steps from 1 to 6 --to generate key
+Add API Key to the collections:
+Go to the postman collections
+Click on Authorization
+Auth Type Dropdown --Select Bearer Token
+Copy paste the Key
+Response
+messages --role :assistant-content --output generated
+prompt_tokens --input tokens
+completion_tokens --output tokens
+total_tokens --prompt_tokens+ completion_tokens
+"finish_reason": "stop" --entire output is
+
+--Groq API's with Postman
+---Hyper parameters
+--max_completion_tokens --Control the output tokens
+response -"finish_reason": "length" --max tokens are applied
+Value will be assigned by us based on the requirement
+Temperature --- controls the randomness
+high -Creativity low for coding etc
+---Testing usecases
+UI Integration for Agents
+SO1 --Generating Selenium scripts
+S02 --Testcase Generator
+SO3 --API Agent
+S04 -Control ctokens
+S05 ,So6 --Temperature (randomness Automation cript generator, content writing agent)
+
+---Backticks
+---image to text
+---transcription API's
+---text to speech
+--Assignment Discussion
+
+API Reference docs
+https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create
+https://ai.google.dev/gemini-api/docs
+https://platform.claude.com/docs/en/api/messages/create
+https://console.groq.com/docs/text-to-speech/orpheus#available-voices

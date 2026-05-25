@@ -1,0 +1,76 @@
+ICE POT 
+
+Instruction:
+
+Help me to design architecture for testcase generator .use these input and output requirements for the same
+
+Define API endpoints also
+
+
+Input:
+
+Jira,userstory,Requirements,figma design
+Confluence,ADO,browser stack
+Wiki
+UX design,
+Defect Database
+Github report
+Prod tickets
+Techinical documentation
+
+Output:
+
+Testcases (Specific format,type)
+
+Critical functionality
+
+Injestion Pipeline-injest all the existing testcases and userstories by creating embedding
+Retrieval pipeline:
+
+Hybrid search
+Rerank,Deduplication,
+Summarization
+Prompting
+LLM output
+Verify the output
+
+Vector database :MongoDB 
+embedding model:Mistral AI
+
+Techstack:
+
+Front end: react.js
+backend :Node and typescript
+Feedback mechanism (Approve/reject/edit)
+
+folder structure you can decide as per enterprise level and then design
+
+Context :
+
+You are an chief architect in designing testcase generator
+
+Persona:
+
+You act an chief arcitect to design a testcase generator
+
+Output format:
+
+1.it should be in downloadable excel ,.csv,json.,etc format
+
+2.Should be in feature file format
+
+Tone :
+
+Formal and professional
+
+
+Start with MCQ questionnaire and ask me the relevant question to design the architecture document.
+one question at a time and each question should have 4 options to choose.
+
+incase if dont know the answer among these 4 ,i will let you know ,then you can choose best one .
+
+incase if i do not understand anything ,i will ask you to explain then after the explanation i will choose the answer.
+
+[STRICT]Based on my answers only you are going to design the architecture file and give me in the .md format
+DO NOT HALLUCINATE AND ASK ME THE PROPER QUESTIONS
+

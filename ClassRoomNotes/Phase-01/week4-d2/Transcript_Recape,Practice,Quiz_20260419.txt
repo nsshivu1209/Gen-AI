@@ -1,0 +1,1200 @@
+0:04 : Sudarshan Testleaf : I had this, the base models go in there, what happens.
+0:16 : Sudarshan Testleaf : Case models which have.
+0:19 : Sudarshan Testleaf : Pre trained data set. Do you all agree with me guys? Yes, no. We all agree with me?
+0:25 : Sudarshan Testleaf : This base model is going to have retrained data set, Correct.
+0:31 : Sudarshan Testleaf : Okay, so now what happens.
+0:36 : Sudarshan Testleaf : When you're going for your fine tuning now, let's take this example. The framework of your project, the data you're fine tuning it. Now what we are doing here along with this base model, ok.
+0:56 : Sudarshan Testleaf : You're going to add the data set for training.
+1:03 : Sudarshan Testleaf : So once after training, you'll be getting a.
+1:07 : Sudarshan Testleaf : A tuned model, which is nothing but.
+1:10 : Sudarshan Testleaf : It is going to have the data set that is pre trained data set.
+1:18 : Sudarshan Testleaf : Base model.
+1:20 : Sudarshan Testleaf : And plus your new data set. Is that clear no? Karthika.
+1:31 : Karthika : So, after that, if there is any any other data set has been added, then we use the fine tuned model on top of that can be added or how can we achieve that.
+1:43 : Sudarshan Testleaf : Use the fine tune model.
+1:45 : Karthika : Okay.
+1:46 : Sudarshan Testleaf : Fine tune model can be used.
+1:49 : Sudarshan Testleaf : So for that only.
+1:52 : Sudarshan Testleaf : You're seeing here, they'll be having a concept called seed. Each and every fine tuned model will be having a seed ID, we'll be seeing that that is one of the hyper parameters. And a seed ID on the auto generated, you can use that and go. On the fine tune model itself, you should use that and google. Okay what clear up.
+2:12 : Karthika : Reported.
+2:14 : Sudarshan Testleaf : One second, I have a question here, no queries, but if you show one example, yeah, that example only Praveen, I was trying actually even right now to go with your using the fine tune model but still it is running. Existing model. Let me let when we are progressing, let's see. I'll just try with any one of the existing model.
+2:35 : Sudarshan Testleaf : And check whether it is working fine or not. I'll show you or else we are just working on that Apologies I really understand. No, sorry for that.
+2:42 : Praveen Kumar : Apologies and all not required. Just check no problem. Anyway, we have till two more months right? I know.
+2:48 : Sudarshan Testleaf : Given this I'll make it ready ok you'll be working we are working on that because yesterday we fused off sudden the team was off will be working on the weekdays and will make it ready. See anyways, I have to say from my end, right? Because you are trying to practice but still it was not working.
+3:05 : Sudarshan Testleaf : Fine.
+3:07 : Sudarshan Testleaf : Okay, this is how your works. So I'll quickly take the queries anyways, we will be having some time we can clarify your doubts and we can move on with the other things. So.
+3:19 : Sudarshan Testleaf : Nanda you can go ahead Nanda.
+3:25 : Nanda : So yesterday you have shared some training fields data around ten fields are there, so when I just gone through that, I noticed that only the HTML tag, right? Say for a first page, create account. So there are four items we tagged it as a HTML, but when you get into base code, only.
+3:46 : Nanda : The company ID is there, but the remaining implementation is not there. But when I trace to all different ten files, right? So that HTML tag is tagged in first name, last name in other file. So like that it got splitted. So why they are splitting it, why they are implementing in the complete way.
+4:05 : Nanda : In the first phase.
+4:07 : Sudarshan Testleaf : So first of all, what we are doing here, we are preparing the training data set. Okay, what we are doing here, we are just preparing the training data.
+4:16 : Sudarshan Testleaf : So preparation of training data, what is my requirement here? My requirement here is to fine tune a model.
+4:24 : Sudarshan Testleaf : Framework related to my framework I want to get it done. For that I'm just preparing the data set here. So when you want to prepare the data.
+4:33 : Sudarshan Testleaf : I'll preparing data such way that if one of the HTML tag is having ID now, if I fine tune ID itself, ok? And generate a, give a particular data from my framework, say for example method reusable methods from my framework now, I don't want to give the same repetitive data in that particular page one second because if the identifies the.
+4:53 : Sudarshan Testleaf : Pattern identify I'm giving the dog here, right? It identifies the dom, and clearly generates the method for that particular.
+5:00 : Sudarshan Testleaf : You could have seen that Ela methodcing would have not specified.
+5:04 : Nanda : Yeah, the.
+5:06 : Sudarshan Testleaf : And one more thing is why we are giving this much data each and every data set different data set. So one, one as if you take some of the pages now and there's some pages have the dropdown. So at that point I have to specify the dropdown. So here I'm training my LLM with the data set for different locators mean to say different.
+5:28 : Sudarshan Testleaf : Controls that can be a dropdown or textbox, and then I'm giving the sample method which is available. So based on its learning, what happened once after it is learned, it will be just giving you the output when you're going for the generation of the output instead of going to the pre trained data set, now it looks for the pattern and structure from your training.
+5:48 : Sudarshan Testleaf : Trained data. So overall data when the trained data will also be added to the model. So at that point it looks for the particular data and generates the test, along according to your organization framework.
+6:00 : Sudarshan Testleaf : Sorry, ok, what.
+6:01 : Nanda : Okay. So this whatever file we are just giving us the input, right? So first it will take our input and then it goes to the LLM based on that it will do a query set.
+6:14 : Sudarshan Testleaf : JASON file one day we are just giving that for training. Okay wow. We are just giving that for training. I also have another question I'll come back club this and answer. When we try to find you a multimodal, like if you're trying again data set text format, how the JSON converter works here, your predominantly the JSON and the entire JSON is what.
+6:35 : Sudarshan Testleaf : As of now we are going only with the text based models. We are not going to see any of the image based models and other things. Open the you can see that open A embedding three large or three small is the model which is going for your fine tuning. Okay, i'm not embedding I'm sorry. In general, if you go for a fine tune any of.
+6:54 : Sudarshan Testleaf : The fine tuning here, it can be open A or any of the service provider, they want that to be in the json L format. So yeah, point number one, point number two, see inside the JSON format, that is nothing but similar to your API calls all the JSON format will be there. JSON Illina line by line JSON. So each and every line is.
+7:15 : Sudarshan Testleaf : Considered as the data set. Okay, so at that point in line by line Json your will be having all the different roles, your system instruction will be there, your user instruction will be there along with the expected output.
+7:29 : Nanda : So.
+7:29 : Sudarshan Testleaf : So what I'm training my data, this data will be added saying that when the user is asking for clicking the DOM and sending this particular DOM area I have to generate the test script according to the trained data set train the data set is nothing but it's a framework one, ok?
+7:47 : Nanda : Say I have hundred pages in my application, so in that case, again, we have to split ten ten ten ten times, and then we have to form a query or how was it?
+7:57 : Sudarshan Testleaf : Yes yes, you're right, you have to do that.
+8:01 : Nanda : So that maximum support is ten only.
+8:05 : Sudarshan Testleaf : Telling a maximum supporter minimum is ten. Minimum ten data sets should be maintained for training, ok? It's not maximum.
+8:13 : Nanda : Okay. Okay.
+8:14 : Sudarshan Testleaf : Minimum ten days online. This is.
+8:20 : Karthik Balasubramanian : This is also.
+8:21 : Sudarshan Testleaf : One second one second Karthik please wait Karthik one second.
+8:27 : Nanda : Yeah, yeah.
+8:28 : Nanda : So.
+8:31 : Nanda : So this things the data set preparation, right? So we need a data this architect as well as part of this, right? So.
+8:39 : Sudarshan Testleaf : Yes, then yes yes. Predominantly you will be giving your data whatever data set is required, you will be giving that to the data engineers or people who work so there with your ops team and they will go prepare convert that into JSON file and pro proceed for their fine tuning. So when it comes to QA part, if you ask me.
+9:00 : Sudarshan Testleaf : What would be the scope for fine tuning now, that would be pretty much less. They'll be asking you only for the data set out of my experience I'm telling you in two projects, they were asking data set to us.
+9:12 : Sudarshan Testleaf : Real.
+9:13 : Nanda : We should provide. Yeah, it's happening in the universe way, Correct.
+9:17 : Sudarshan Testleaf : No, it's not.
+9:20 : Sudarshan Testleaf : It's not like a reverse way. See all those model controls and other things it will not be given the QA right? LLM ops team they will be maintaining that. They'll be giving you the key and other things. Here in the graph you are creating that. That is pretty much different. But when it comes to a real time, that should be created with the.
+9:39 : Sudarshan Testleaf : By the team who is maintaining the they'll be allocating you the tokens, they'll be restricting you with the limits that that is what I told you yesterday, there will be a layer, API layer or control will be given to that particular team. So they may or may not give you the fine tuning options that depends. If you ask me what would be the scope now, predominantly QA scope.
+9:59 : Sudarshan Testleaf : Will be pretty much very, very, very, very less in your fine tuning. Clear? Yeah.
+10:06 : Nanda : This applicable for all projects like say it is a webpage, if it is like a networking project also we can do this.
+10:15 : Sudarshan Testleaf : Working project the data, what data you're just going to train and see here data is the thing in your networking project now, what data you're going to query here in my automation project, I'm just going to query my automation framework. I want to.
+10:30 : Sudarshan Testleaf : Whatever you want to query, you can just convert that into json L and you can just go find you the data. This is not specific or this is not a domain specific.
+10:41 : Sudarshan Testleaf : Okay.
+10:42 : Nanda : That should be tagged always in HTML, that is mandatory or is there any other langu.
+10:47 : Sudarshan Testleaf : Oh, you have to understand one thing. Why we are dragging here in HTML, why we are tagging here automation scripts in HTML, automation is only DOM is important. Did you go through that converter code Java converter code layer combined that HTML DOM and I'm giving my method based class method for getting.
+11:07 : Sudarshan Testleaf : Trained. So I'm combining those two things and conforming that as an S adjacent. So in your case, networking letter you need a DOM.
+11:16 : Nanda : No.
+11:17 : Sudarshan Testleaf : Then why you have to give the dom?
+11:22 : Sudarshan Testleaf : Required, ok?
+11:26 : Nanda : Okay, so.
+11:27 : Sudarshan Testleaf : It does a team, anyone please mention the file in which we have to change the fine tune AI model in workspace? I missed. So you have to do that in pop up dot JS under test leaf I'll show you that praveen. We I'll show you that. So the project shared yesterday was a Java automation framework and the same be done for it Yes, but here it support.
+11:47 : Sudarshan Testleaf : Only the Java file you have to change the converters accordingly and also you should have the framework project. Framework automation project. We are just giving you a sample with your name java. If you want to change that, you can change that, but still your framework should be there and converter should be tweaked.
+12:05 : Sudarshan Testleaf : So after that you will be able to generate the code.
+12:09 : Sudarshan Testleaf : Ten data set is enough for open A or just leaf is having one ten data set. I think so I have answered this question. I yesterday clearly told you, did you go through the notes? First I know what I told. It's minimum of ten data set.
+12:25 : Sudarshan Testleaf : You are going with open A or any other things minimum of ten data it is required.
+12:33 : Sudarshan Testleaf : If I have one, only one field, dom, as one file and I have ten fields for ten files, is that fine? That is all fine, but it is all about your quality of data. That is where we saw here initially, right? Having a one field or ten field, you have to maintain the data quality here.
+12:52 : Sudarshan Testleaf : Data collection, data cleansing, we learned that right? Did you all remember during day one? Anyways i'll reiterate this, but it's all purely because of your data.
+13:03 : Sudarshan Testleaf : So can we take examples of fine tuning with manual test cases, upsir, I will tell you one thing. Yesterday I've just reiterated this many number of times, this manual test cases are user story are they static or are they dynamic?
+13:19 : Sudarshan Testleaf : Case you can answer. Are they are static or are they dynamic?
+13:23 : Karthika : Which dated we could.
+13:26 : Sudarshan Testleaf : Why we have to go for fine tuning. I'll show you the demo on rag will be seeing that so fine tuning is not applicable here.
+13:33 : Sudarshan Testleaf : Dynamic thing.
+13:35 : Sudarshan Testleaf : So the session for every project you have given walkthrough. If you can do the same for training data converter, I think that would be better. So training data converter, ok, I'll just show you that how it works.
+13:54 : Sudarshan Testleaf : Fine tune LLM in Amazon Bedrock and use it is equal to deploying an LM in our own private cloud on prem. So Amazon Bitra club on just give me a clarification in your organization, they are giving you the access or option to fine tune.
+14:12 : Sudarshan Testleaf : Yes, so what models they are using in Amazon Bedrock in your organization.
+14:19 : Vamsi K saraswathi : Sonnet or something, Sonnet four point.
+14:22 : Sudarshan Testleaf : Was used on that is in there Amazon Cloud. Okay, what they're doing they if you're going to fine tune the data once after that you'll be getting the fine tuned model still that fine tuned model besides in the Amazon cloud only. So.
+14:35 : Vamsi K saraswathi : So it is it is in the our company's organization security, right? Not outside.
+14:40 : Sudarshan Testleaf : Of that results in the Amazon Cloud only.
+14:42 : Vamsi K saraswathi : Okay, ok. Thanks. Thanks.
+14:49 : Sudarshan Testleaf : Got it. Yes, I'll go with the questions. Eeraj just please go ahead Neeraj.
+14:55 : Niraj kumar : Two question. First, in the model dropdown, apart from two base model everything others are developed by test leave, right?
+15:07 : Niraj kumar : By mistake if we have selected FT one, so what will happen? Will it work with our data set.
+15:14 : Sudarshan Testleaf : That is what the question which has been asked by Karthika, if I'm selecting that model as fifty already have fine tuned the model. I'm just going to train the data set once again on that fine tuned model. Okay.
+15:27 : Niraj kumar : Okay.
+15:30 : Niraj kumar : Yeah, second question just organization based but I will summarize very short. So basically we are using ado over here and we have agent for the test right test case writing also the.
+15:45 : Niraj kumar : Task creation for the user story. What currently we don't have that raging a bug. So simply I would like to know with their up to means still now knowledge, can we do something or need to wait till rag and all maybe completed? Just a idea I'm looking.
+16:03 : Sudarshan Testleaf : Raising bug in the sense what you're trying to do.
+16:06 : Niraj kumar : I found a bug I need to log that bug, so this prop process I would like to have an agent.
+16:14 : Sudarshan Testleaf : So first of all you have to understand one thing. You are not automating this process. How will you raise a bug? You have to execute the test cases first. Once after executing the test cases, you'll be getting the test result and based on the test result, you will be raising the bug. Are we just doing with that agent?
+16:32 : Niraj kumar : No, not yet.
+16:33 : Sudarshan Testleaf : This is where I'm telling you for that, directly see the agent as of now, what we have learned is it is giving you the test cases. It is not executing you the test cases. So when you're going and moving on with play rate no code low code that executes these cases based on which you can take the password and then you can update.
+16:54 : Sudarshan Testleaf : A bug. For that also you have to classify the defects.
+16:58 : Sudarshan Testleaf : Okay, directly raising a bug, we are not automating it.
+17:03 : Sudarshan Testleaf : Here we are.
+17:05 : Niraj kumar : Let's say I have some idea, I have logged go gone for login test case, but it's got failed. I have some idea if I'm giving the prompt on chat, it is giving some steps and expected result time pasting over there and making it done. But can, is there any way that without.
+17:26 : Sudarshan Testleaf : The bug.
+17:27 : Sudarshan Testleaf : API calls.
+17:29 : Sudarshan Testleaf : Two API calls, check for the API calls, ok?
+17:33 : Niraj kumar : For ado.
+17:34 : Sudarshan Testleaf : Creating all the things they will be predominantly it is done. You can check for ado, ok?
+17:39 : Niraj kumar : Okay, ok, thank you. All right.
+17:43 : Sudarshan Testleaf : Is Naveen, please go ahead Naveen.
+17:45 : Naveen Kumar C : It's not a doubt solution I say was going through a few of the things like what type of input Yesterday we just give an HTML dom structure and the code structure so that it generated the code appropriately based on our framework. Similarly, but most organizations we play in the organization level, we try to push.
+18:05 : Naveen Kumar C : Lot of process related documents to process or create some kind of a board internally to understand. So it's just going through if if you send a particular DDF for a word document, what kind of response at Json yellow that will be generated? Like, it will be when I saw it was generating a lot of sequ.
+18:26 : Naveen Kumar C : Questions and answers. The like a user asking so many, for example, if we define some process, what the output, what I was seeing is like it was going through all the document of paragraph that paragraph whatever possible questions possible answer I could see that response there that Jason.
+18:48 : Naveen Kumar C : Is that what is the final.
+18:50 : Naveen Kumar C : How that LLM will work on based on that with it process? I mean so.
+18:56 : Naveen Kumar C : Published.
+18:57 : Sudarshan Testleaf : Okay I'll just tell you that clearly. Let me just move on with this example. The question here is I'm having HTML DOM as an input that is working fine. You are saying that it would be working, but what if apart from that HTML domain to say apart from that framework, if at all I need a generic data as Naveen told.
+19:17 : Sudarshan Testleaf : The process oriented one, they are going to be a static. If I have some other static data, how I can just go with the JSON L format? That is what your question is Naveen, correct?
+19:28 : Naveen Kumar C : Yes.
+19:30 : Sudarshan Testleaf : Let me just take one of the Json helier first and show it to you clearly.
+19:42 : Sudarshan Testleaf : Order one.
+19:50 : Sudarshan Testleaf : We just can't remember this and so we get a better understanding.
+20:04 : Hema Chandra Mohan : I.
+20:06 : Sudarshan Testleaf : Could you please mute yourself?
+20:16 : Sudarshan Testleaf : So this is one of the content from the JSON. So yeah.
+20:22 : Sudarshan Testleaf : Let's take this.
+20:34 : Sudarshan Testleaf : So innerks now, system, what is this what is the system here? That gives your system prompt. So let me just redefine this for your case.
+20:46 : Sudarshan Testleaf : So what are the things I need? I need the role as a system.
+20:52 : Sudarshan Testleaf : Let me just take this bit.
+21:01 : Sudarshan Testleaf : And Content level I'm not going to give the Dom based content. Content level according to my project or chatbot or thing, I'll just paste the system prod. Let's take.
+21:16 : Sudarshan Testleaf : This as a content.
+21:25 : Sudarshan Testleaf : Expert.
+21:27 : Sudarshan Testleaf : Answering the.
+21:30 : Sudarshan Testleaf : Domain based.
+21:32 : Sudarshan Testleaf : Questions.
+21:38 : Sudarshan Testleaf : Common text provided in detail. Syria, this is my.
+21:43 : Sudarshan Testleaf : Prompt it is backgrounder, that would be. So now what happens, you'll be having a set of PDF files, correct? PDF file, let's say that that is going to have all the instruction mean to say all the data. Okay, I mean.
+22:00 : Sudarshan Testleaf : Say for example, user manual data that is there in the pdf file, ok, wow. And you'll be having some predefined set of questions that you have to ask. You are giving the pattern of questions that you are going to ask to the chatbot in your role as a user level there, what I will do, I'll have all.
+22:20 : Sudarshan Testleaf : These questions.
+22:22 : Sudarshan Testleaf : Like say for example.
+22:27 : Sudarshan Testleaf : Or how to.
+22:34 : Sudarshan Testleaf : Ticket for.
+22:38 : Sudarshan Testleaf : Lab top change. For example, let's go or else next, next set of question.
+22:46 : Sudarshan Testleaf : What are the.
+22:48 : Sudarshan Testleaf : What details are required.
+22:53 : Naveen Kumar C : The item here, my understanding is like see if you're already giving certain document, probably whatever the question we asked you should be able to give the answer based on the documentary. So.
+23:04 : Sudarshan Testleaf : That is what I'm telling you that wait Wait.
+23:14 : Sudarshan Testleaf : So assistance, I'll be having that set of data right According to my domain. Say for example, my organization, I'm using service now.
+23:27 : Sudarshan Testleaf : Why is the.
+23:29 : Sudarshan Testleaf : Ticket, and ServiceNow.
+23:37 : Sudarshan Testleaf : Like the guidelines. Okay well, likewise, what are the data is there that I'll give in the assistant. So now most of you will have some question in your mind like how to create a ticket for a laptop now? The user can change the word or any other things can be changed, how to write a ticket or how the ticket is ra.
+23:58 : Sudarshan Testleaf : All those possible questions are there, but here you have to understand. We are just pre training the data and the data also pre trained window. It, it also you have to understand one thing and how the LLM works internally. The data set is there, the data set will be there inside the LLM. It goes for a semantic search rate Existing.
+24:18 : Sudarshan Testleaf : Semantic search informa, press what are the possibilities you are giving, ok? It is going to give you the next question. So if you're saying that instead of how to create a ticket, how to raise a ticket to put the it will be answering you. So you have to strengthen your data set. What, what, what I'm trying to tell is like, here.
+24:39 : Sudarshan Testleaf : For the assistant that is the data required you will be having PDF and other things, right? So that thing you're going to be going to have here.
+24:49 : Sudarshan Testleaf : When it comes to a training data, I'm taking this as an example, but you have to tweak it when it comes to training data now, this instead of the Java program, you will be having that PDF content that will be converted into assistant instead of this HTML here you have just what you're going to have here. You are just going to have.
+25:10 : Sudarshan Testleaf : Questions, what are the possible questions? As I told you yesterday, we are not going to give all the down here.
+25:18 : Sudarshan Testleaf : If you're giving the pattern by the pattern itself, understanding will be done by the LLM. So yeah, so once after giving this, you're going to the training converter in that I'll show you in that itself system prompt will be available. So at this point, what happens, all this data will be converted to a JSNL and you can use it for your.
+25:40 : Sudarshan Testleaf : Yes Naveen, now you can just tell me.
+25:41 : Naveen Kumar C : The got the picture on that, yeah. So we Do you have the pattern of questions that what will be coming so that will trained based on the cases.
+25:50 : Sudarshan Testleaf : Okay yes. That is where this works. So we have.
+25:56 : Sudarshan Testleaf : Can also give the rejects patterns and other things based on your requirement, ok? Predominantly whatever the question user asked for me here with this grading data, the question is nothing but I'm just going to give the dom content other than our user level or what should be the answer for me or what should be the output for me, expected output? You guys.
+26:16 : Sudarshan Testleaf : Tell me the one which we saw yesterday for the A extension for fine tuning the data, what is the input and what is the output.
+26:26 : Sudarshan Testleaf : A extension level the gender I'm just going to give the HTML input. And it is going to give me the.
+26:32 : Sudarshan Testleaf : Selenium output, correct? Yes, no.
+26:35 : Naveen Kumar C : Yes yes it will generate the Selenium output code based on the IDs.
+26:38 : Sudarshan Testleaf : Likewise here for in your case for your chatbot, you are going to give what are the questions that you are going to ask here and output would be the one from the training data set that is from your PDF or anything else you can just tweak the converter and convert it. Yeah.
+26:53 : Naveen Kumar C : I'll.
+26:56 : Naveen Kumar C : Yeah, Thanks.
+26:58 : Sudarshan Testleaf : Fine. So that is how your converter works or Jason and you have to prepare. See, that is what I'm telling you. The first level here, ok, what? You have two prepare your data set.
+27:16 : Sudarshan Testleaf : Dataset preparation, you have to go and check what is your requirement. I have given you two, two criterias here. One is with your chatbot. What you going data going to prepare, and then next is your.
+27:29 : Sudarshan Testleaf : Selenium extension. That is your browser extension converting a selenium code or playwright code. So we have to prepare and load the data train the model. We have to check it how far the model is giving you the output, and then you have to iterate if it is fine, you are going for deployment or else you have to once again train the model with the data set. So.
+27:49 : Sudarshan Testleaf : This is the high level process which we have done. We have done train the model evaluate and iterate model, the problem is like because of the test leaf is down now, we are unable to eval train and from the step two when we are we are blocked right now. AP dot slip dot com is not working, we are block.
+28:09 : Sudarshan Testleaf : Now from the step two, but these are the four steps we are going to follow here. Clear.
+28:19 : Sudarshan Testleaf : So now all of you tell me, did you get the clear picture guys how it works.
+28:26 : Sudarshan Testleaf : How the data set is prepared and other things.
+28:33 : Sudarshan Testleaf : Okay.
+28:40 : Nanda : One query here, actually we are training the data and we are reducing the LLM work, but when we go for fine tuning they are charging.
+28:50 : Sudarshan Testleaf : Why are they charging now see here? You want your domain specific data to be entered, ok? Why I have to give you that as a free of cost.
+29:02 : Sudarshan Testleaf : That's my question here, why I have to give that service as a free of cost.
+29:10 : Nanda : But anyway if you give yeah yeah but if you don't train the data, if you give them LLM will do a huge search, right? So that we are reducing.
+29:20 : Sudarshan Testleaf : He's going to do a huge search here my simple question to you, ok?
+29:27 : Sudarshan Testleaf : How many, then what is the time frame you're getting the output from the LLM?
+29:33 : Nanda : Microseconds we are getting.
+29:35 : Sudarshan Testleaf : But then what is the problem here? Is there any problem.
+29:42 : Sudarshan Testleaf : How the LLM works, how the transformer works, anyways, whatever the questions you are asking it is going to go for a self attention block, checks for the things from the pre trained data and it is going to work. Now, your domain specific data will not be in the pre trained data set. So LLM is giving that as a generic party. If you want your.
+30:02 : Sudarshan Testleaf : Particular data to be there, you train the data as your discussed already training calls why the cutoff date of LM is not not frequently updated or why the LLM is not frequently updated because of the training cost, Correct. So if you want to add your domain specific things, they are they are allowing you to add. For the.
+30:22 : Sudarshan Testleaf : They're charging for fine tuning, that's the.
+30:24 : Nanda : Got it, ok. So.
+30:29 : Sudarshan Testleaf : Okay, just give me a minute. Just take that.
+30:34 : Sudarshan Testleaf : And explain you the code and you can move on with the hyper parameters.
+31:05 : Sudarshan Testleaf : I'm directly going to say about the converter code guys.
+31:10 : Sudarshan Testleaf : See your previously I told you like, how this converter works anyways I'm reiterating it. So here are to convert the HTML plus your.
+31:22 : Sudarshan Testleaf : Base class methods of this page layers of test case methods to a JSON file. For that in the in the training file, ok, in the training data file here. Training set of data, we are just giving separating the HTML and Java and we are giving that. So this is the separator which says that this is HTML and this is Java java. This is the indicator.
+31:43 : Sudarshan Testleaf : So based on which in the code you can see here we are splitting this particular part and we are just getting the HTML part alone. Likewise, using split, we are just taking the Java part alone. And once after taking these two files, here you can see the system message here. So Naveen, as naveen.
+32:04 : Sudarshan Testleaf : Here you can specify your domain specific system message. And then, yeah, just going and adding that in your messages java content on the you're adding that to your assistant, that is nothing but your output, ok? And user message plus HTML, you can see here what.
+32:23 : Sudarshan Testleaf : What the user message here, user message is nothing but the instruction, the DOM plus your HTML content, where you are getting this HTML content, this HTML content, you have extracted here from your.
+32:37 : Sudarshan Testleaf : Training data set and Java content is from your training data set. So you're just adding that and now this is the reusable method for the convention. You can see here, create Json L one there that is the method, that is the method which we are using to.
+32:55 : Sudarshan Testleaf : Convert the out normal training data set to a JSON l file. So in order to execute that, we are calling in the Java mail, that is yours main method you're calling it. Now you want to specify your input file path, output file path, and then you're just calling those method and and see here, can you all see here first what i'm.
+33:15 : Sudarshan Testleaf : Doing pass examples pass example is the nothing but the first method.
+33:20 : Shikha Sharma : So the layout.
+33:22 : Sudarshan Testleaf : So the first method we have passed examples that is going to extract the HTML and java.
+33:31 : Sudarshan Testleaf : They're just going to take that particular past example and then now once after getting the result, you're storing that result in a variable, you're just passing the input for create JSON link, that is your HTML and ja.
+33:47 : Shikha Sharma : So Kumar Letter Nick about.
+33:53 : Sudarshan Testleaf : Could you please mute yourself or mentors, please mute.
+34:03 : Sudarshan Testleaf : So here, you are just combining this HTML and java files, ok? Well, once this HTML and Java exacted things from the training is fine, then it has been written as a.
+34:16 : Sudarshan Testleaf : JSON yellow. The json object on the return for each and every item. So here what happens for that only we are using the for loop. Why the four loop is used here? You have to check it here clearly. The for loop is used for.
+34:31 : Sudarshan Testleaf : Iterating through each and every data set. Here I have some ten data set train. We are iterating here to all the ten data set extracting and finally we are just giving giving that as a single line, each and every line. So ten data set gives you ten JSON L files. This is how we are converter works. So if you want to have this converter.
+34:51 : Sudarshan Testleaf : For your playwright framework now, just give the play rate methods in your file and also you have to change if at all you want to change the separator, click and change the separators, so it will works and creates the JSON file. Okay.
+35:09 : Sudarshan Testleaf : Approximately if you have the same set of test leave data sets can trained, data sets trained, can we guess the overall cost.
+35:18 : Sudarshan Testleaf : Yes, the cost is here I think so if it is down, if it is loading in the API dot testing dot com, I can show you the cost. Just give me a minute.
+35:28 : Sudarshan Testleaf : Also show you the open a cost.
+35:34 : Sudarshan Testleaf : Let me show you the opening cost.
+35:58 : Sudarshan Testleaf : You can see the trained tokens here. Okay wow, even in test leaf API dot test leave dot com once after training the trained tokens will be there. So based on which you can calculate the cost. So the pricing, ok.
+36:11 : Sudarshan Testleaf : Let me just go, check whether the pricing is given here.
+36:25 : Abinaya Prabakaran : Which then decide.
+36:27 : Karthik Balasubramanian : Twenty six thousand tokens for this?
+36:32 : Sudarshan Testleaf : Wait wait.
+36:34 : Abinaya Prabakaran : So it's there in the side window below the models.
+36:39 : Sudarshan Testleaf : Just give me a minute. Yes.
+36:44 : Sudarshan Testleaf : Can see here.
+36:45 : Karthik Balasubramanian : Okay yeah.
+36:48 : Sudarshan Testleaf : Okay.
+36:49 : Karthik Balasubramanian : Oh my god. So training that.
+36:52 : Sudarshan Testleaf : This is a normal pricing, no, no, no. This is a normal pricing that is pretty much different. So it's normal pricing. Fine tuning pricing is different.
+37:22 : Karthik Balasubramanian : Okay zero point zero zero eight zero, four thousand. Okay, twenty.
+37:26 : Sudarshan Testleaf : There's all models, just give me a minute.
+37:49 : Sudarshan Testleaf : So you can see a fine tuning price.
+37:57 : Karthik Balasubramanian : So.
+37:58 : Sudarshan Testleaf : Know that per million tokens, they're just causing you this much key.
+38:08 : Karthik Balasubramanian : Okay, how to how to read this actually I'm not able to understand this.
+38:12 : Sudarshan Testleaf : Allowed to.
+38:13 : Karthik Balasubramanian : So how to read this input output, like, so for example, if we give an inp.
+38:19 : Sudarshan Testleaf : Wait wait wait prices is per million tokens per million input tokens. It is going for four dollars.
+38:27 : Sudarshan Testleaf : Token it goes for sixteen dollars. Okay.
+38:31 : Abinaya Prabakaran : Was the training.
+38:33 : Karthik Balasubramanian : Our, our train data is twenty six thousand dollars, sorry, twenty six thousand tokens, right?
+38:39 : Sudarshan Testleaf : Yeah, tokens, twenty six thousand that appears when you're going for fine tuning. So training our now sometimes what happens if the N number of data mean to say your training more number of data based on the model, ok? They can just give for training also training also they might take some time, maybe to set they can.
+39:00 : Sudarshan Testleaf : Just cost you.
+39:03 : Sudarshan Testleaf : So that is what I'm telling you, the fine tuning cost when you're going for fine tuning costs, that will be pretty much high compared to normal. So always you won't be going for a fine tuning. That is a static process that is not done frequently.
+39:23 : Karthik Balasubramanian : Be done, right? See, ok, if some enhancements comes in for a project, right? Any new changes comes in, say for example if it is a maintenance project.
+39:36 : Karthik Balasubramanian : So that will be some changes to it, right? So we have to fine tune it based on the changes, right?
+39:41 : Sudarshan Testleaf : So what I told here is when it's going for by fine tuning our particular thing, often it should not be fine tuned so I'm not I didn't say that it should not be fine tuned at all. If you are trying to do that off for now, you're you should indicate your organization that often frequently this data is going to be updated if you are fine tuning, it will be.
+40:02 : Sudarshan Testleaf : It will be confirmed that you can confirm them that it will it is a, it is not a cost effective one. Then what else we can do I told you clearly the ones that things are dynamic, don't go for fine tuning, go with rack.
+40:19 : Sudarshan Testleaf : Can you get my point?
+40:21 : Karthik Balasubramanian : Yeah, ok. There are frequent changes then we have to go for rack. That's what.
+40:27 : Sudarshan Testleaf : Screen, right? So what is your understanding with the normal fine fine tuning Karthik? Because I I should proceed further. Why I'm telling you is, I've told you with an example, when you're going for your test case generation or user stories generation, the use cases for each and every release, the test case and user stories might. That is not a static one.
+40:47 : Sudarshan Testleaf : So we are going in order to give the knowledge base we have we need the context, so we are going for our. Now, the point is what is your use case where you are just going to frequently train the model? Can you just tell me tell me your use case?
+41:02 : Karthik Balasubramanian : Right, so it's not only with respect to testing, right? So yes, of course we have a testing team, but.
+41:11 : Karthik Balasubramanian : Okay, how to say this? Like we we work as a team in a like.
+41:17 : Sudarshan Testleaf : One second. I'll tell you clearly tell the use case alone, that is if I'm telling the use case right away, like you're going to convert a user stories to test case at that point you can't use the fine tuning that is a dynamic one. Can you just tell me the use case so that I can tell you whether you should go for a rag or a fine tuning.
+41:34 : Karthik Balasubramanian : A specific use case but there are few frequent changes happening in the project like every every now and there, yeah, each and every functionality gets changed based on the needs of the business. And again, it gets changed back to the normal one. See, A will be there, B will be there, it will get changed from A to B And then sometimes they will think that no.
+41:55 : Karthik Balasubramanian : I don't want that B, they'll go back to A So it happens now and there, no one then. So if that is the case, then how can I train that? Is it using?
+42:05 : Sudarshan Testleaf : Five is the one.
+42:06 : Karthik Balasubramanian : But.
+42:07 : Sudarshan Testleaf : It's not obviously one, first of all, before implementation to the rag also you should tell them clearly how far it is going to change frequently. Rag also it has the ingestion pipeline that has to be updated frequently then. In your case, if at all if you want to go for an agent approach for a frequent changes, fine tuning is not advisable. Clear.
+42:30 : Karthik Balasubramanian : Okay, fine. Thanks. Thanks.
+42:34 : Karthik Balasubramanian : So.
+42:34 : Sudarshan Testleaf : Question here is we are doing fine tuning on top of a model which had a cut over date. Suppose after our fine tuning is done with the service providers updates the cutover date, will the fine tune model get also get the latest learning from the service provider of that model? So you just tell me.
+42:51 : Sudarshan Testleaf : Deepak, say for example, in your, for your testing, they have just given a feature for testing. Okay, but you have tested that feature fine. And you have seen that back. Now what happens, ok?
+43:07 : Sudarshan Testleaf : They are just adding another enhancement. So if they're adding the another enhancement, whether you will just check that feature incrementally or you will ensure that the same existing feature is working fine or not for regression. So for sure you'll ensure that. And one more thing is the model is updated. Here you have to understand the model.
+43:28 : Sudarshan Testleaf : Will be updated with this new trained data set. Correct term.
+43:35 : Sudarshan Testleaf : New data set will be updated to that model. That is publicly available. But how that model once again knows that this is the data you have got.
+43:44 : Sudarshan Testleaf : That is your organization level data, it doesn't have that. In that case, you have to fine tune. So one more thing is for fine tuning, they won't consider the predominantly they won't consider frequent cutoff date and other fine tuning. That is what I told you, fine tuning is not a frequent updateable process.
+44:04 : Sudarshan Testleaf : Clear up, Deepak.
+44:10 : Sudarshan Testleaf : Our fine tune model, it won't get the update right? Already you're having one more model that is fine tuned. Another update is coming up for that only we are having the dates here. See here I can tell you clearly.
+44:27 : Sudarshan Testleaf : DPT four it is having twenty twenty five four sixteen hasn't cutoff date. If the model, if the model is updated and different cutoff date is given now, if you are fine tuned with this cutoff date, your data will not be available in your new model, that is new model will be having the new set of pre trained data. Once again, you have to train it.
+44:48 : Sudarshan Testleaf : Okay well clear?
+44:55 : Sudarshan Testleaf : So hope so I've answered all your questions. So now what are you just going to do is.
+45:01 : Poornima G : Sean.
+45:03 : Sudarshan Testleaf : Let me take it up later, please.
+45:07 : Sudarshan Testleaf : Please, I'll give you some more time let me take it up later.
+45:14 : Sudarshan Testleaf : Let's let's start with the hyper parameters and then I'll just take a call your questions.
+45:20 : Sudarshan Testleaf : Fine. So here we have few hyper parameters which are going to see here when you're going for a fine tuning.
+45:29 : Sudarshan Testleaf : I'm just going to explain one by one, please be watchful here. So let's go back here. Let me just go to AP dot testif dot com.
+45:42 : Sudarshan Testleaf : Or open A also has those parameters. So yesterday when we are going for a fine tuning, ok, we have just selected the base model.
+45:53 : Sudarshan Testleaf : And then we went on fine tuning. So here we add something called back size learning multiplier number of reports. I told you to give you the values around. So now I'm just going to explain one by one. So.
+46:09 : Sudarshan Testleaf : Let's go back here and first of all, all these hyper parameters will not be defined by us. So the team which is fine tuning designs the hyper parameter, but you can know how this hyper parameters are used. First one is batch. Batch is nothing but.
+46:28 : Sudarshan Testleaf : Say for example, if I have some hundred or two hundred data set, if I want to divide and run that, I can make that hundred data set.
+46:42 : Sudarshan Testleaf : Batches.
+46:44 : Sudarshan Testleaf : Means to say that twenty data set per batch. So that is where you ask specifying the batch size. Yesterday I asked you not to specify any batch size. The reason is we are having only the ten data set, so we don't want to specify any batch size here. So batch size specifies the number of batches that data should run.
+47:05 : Sudarshan Testleaf : This is simple and direct one and next one what we have here is.
+47:16 : Sudarshan Testleaf : Good.
+47:18 : Sudarshan Testleaf : Next one I'll coming I'll come back to the learning multiplier later. Next one is number of reports. So.
+47:27 : Sudarshan Testleaf : Please be watchful here.
+47:32 : Sudarshan Testleaf : So you guys tell me, say for example, if you are learning a new concept or new topic or during your school days or during your college days, if you're learning, learn funny, I mean to say.
+47:45 : Sudarshan Testleaf : At one point or one stretch itself, you'll be able to learn all the concepts. We have some say for example, if you have.
+47:54 : Sudarshan Testleaf : A DSP exam, ok? Digital signal processing exam. So at that point, will you be or any math exam? Will you be able to learn that at one point itself.
+48:07 : Abinaya Prabakaran : Cool.
+48:08 : Sudarshan Testleaf : Some break ok Leave the break whether you will learn the questions one time or one or two times or three or many times to make sure that you're understanding and you are getting the answers.
+48:22 : Sudarshan Testleaf : Multiple times you'll be learning. Okay, Likewise, if you want to train a data, similar train a model.
+48:36 : Sudarshan Testleaf : With the data set.
+48:40 : Sudarshan Testleaf : We define the number of reports, number of reports is nothing but.
+48:45 : Sudarshan Testleaf : How many times.
+48:56 : Sudarshan Testleaf : Data set this.
+49:01 : Sudarshan Testleaf : Trained in the model.
+49:06 : Sudarshan Testleaf : Okay, how many times the each data set is trained in the model. Say for example, yesterday we have kept the.
+49:14 : Sudarshan Testleaf : Four minutes ago, ok? So now my training dot json l file is having how many data sets, how many data sets it's having.
+49:25 : Sudarshan Testleaf : Yesterday's training data training.
+49:28 : Sudarshan Testleaf : So, number of.
+49:31 : Sudarshan Testleaf : Data sets is nothing but ten. So here.
+49:38 : Sudarshan Testleaf : Each data set.
+49:41 : Sudarshan Testleaf : Will be.
+49:43 : Sudarshan Testleaf : Trained four times.
+49:47 : Sudarshan Testleaf : So total will be forty times.
+49:52 : Sudarshan Testleaf : So keeping the airports as higher, it ensures that your data is trained for a number of times. If at all if I'm having some two hundred data set, let's say, two hundred to three hundred data set, you can just keep the ports as two, two, three.
+50:12 : Sudarshan Testleaf : So number of times you want to train the data is nothing but your imports.
+50:21 : Sudarshan Testleaf : And just I understand this hyper parameters.
+50:25 : Sudarshan Testleaf : Syria that is your impose. So now, you guys tell me I'm say for example, I'm just learning for a physics exam.
+50:37 : Sudarshan Testleaf : So the same thing I'm learning for some four to five times, ok? Whether I'll be able to answer all the questions here, whether I'll be able to answer all the questions here in my facing exam.
+50:51 : Suganya G : Yes.
+50:52 : Sudarshan Testleaf : Yes, I'll be able to answer the questions. Now, the same quizzes I'm learning some.
+51:02 : Sudarshan Testleaf : Twenty to twenty five times. All the chapters in physics I have learned from learned for twenty to twenty five times. So at this point what happened.
+51:10 : Sudarshan Testleaf : Tomorrow have chemistry exam. So at that point, whether I'll be able to write the questions correct answers correctly for the questions in chemistry exam or some of the one from the physics that will be there in my mind.
+51:26 : Sudarshan Testleaf : Should be there in my mind, Likewise, while training the model also. So this one goes with your training, when training the model.
+51:38 : Sudarshan Testleaf : If the imports are high.
+51:43 : Sudarshan Testleaf : We call that as over fifteen. So you not, you'll not get the appropriate answer from the model. So give this imports timers two to three when you're having two hundred to three hundred data set, if the greater data sets are there, that would be decided by the team. Your data engineers will be taken.
+52:02 : Sudarshan Testleaf : For the consideration. They will also give their choices and then you'll go for your training. So this is one of the hyper parameters your post. Number of times the data set is trained. Next one is learning rate multiplier. So.
+52:23 : Sudarshan Testleaf : What is.
+52:27 : Sudarshan Testleaf : Warning rate multiplier.
+52:30 : Sudarshan Testleaf : So let's take this exam itself as an example. So I'm learning the exam I'm learning for same math exam. So that particular chatter.
+52:44 : Sudarshan Testleaf : I'm learning for the first time. You guys tell me if you learn for the first time, whether you learn fastly like within thirty minutes or twenty minutes you'll complete the chapter just turning up the pages or you'll just drill down and slowly learn.
+53:04 : Suganya G : Terms.
+53:06 : Sudarshan Testleaf : Which makes you to remember. So you have to understand and we have to slowly learn the things. Okay, what the learning rate multipliers is nothing but rate at which.
+53:21 : Sudarshan Testleaf : The data is trained.
+53:25 : Sudarshan Testleaf : The fine tuning rate data is trained or fine tuned.
+53:29 : Sudarshan Testleaf : So now what happens if I'm keeping the rate, this learning rate multiplier, the value is like they're starting from zero point zero one till one. When it comes for airports I'll just mention that.
+53:46 : Sudarshan Testleaf : Starts with one two maximum of ten. They are not exceeding greater than ten.
+53:53 : Sudarshan Testleaf : Here the learning rate multiplier is coming back to here, rate at which the model is learned. So say for example, first time I'm just.
+54:03 : Sudarshan Testleaf : Making the model to learn. So whether I can just give the learning rate multiplier as one or I can just start anywhere with zero point zero one or zero point one.
+54:15 : Sudarshan Testleaf : Which one would be fine? Yeah.
+54:17 : Suganya G : The one. Yeah.
+54:20 : Anand Prakasam : Zero.
+54:22 : Sudarshan Testleaf : Initially what happens it learns slowly so that once after learning slowly, if at all, if I'm going for a fine tuning for the second time, ok? After a six months or seven months, but the data set is all base data set is already present. So at that point, already that is present now you can increase my learning rate, but.
+54:43 : Sudarshan Testleaf : First time I'm giving the data set I want the model to learn now, it should go at this lower rate. So when I give you keep keeping the learning rate multiplier, very less now, the training time will be high.
+54:58 : Sudarshan Testleaf : Training time is high.
+55:00 : Sudarshan Testleaf : But still, if you're training the model with the data set for the first time, if you're going with high data.
+55:07 : Sudarshan Testleaf : For learning rate multiplier, the high high value for learning rate multiplier, there are chances like not chances, you won't be getting the proper output, required output. So that should be an optimum value set for the learning rate multiplier, even in this point also, your data engineers, they'll be considered for your fine tuning. So predominantly these are.
+55:28 : Sudarshan Testleaf : Important parameters which we use for your fine tuning.
+55:34 : Sudarshan Testleaf : Impose also consumed the training earna. If I say for example.
+55:39 : Sudarshan Testleaf : Let's take this one, airports on there, I have four.
+55:45 : Sudarshan Testleaf : Learning rate multiplier on there.
+55:48 : Sudarshan Testleaf : I have one. So will will my train train time will be high or low?
+55:56 : Sudarshan Testleaf : My training time will be higher low.
+56:01 : Sudarshan Testleaf : Okay, so.
+56:05 : Sudarshan Testleaf : It post four.
+56:09 : Sudarshan Testleaf : Turning rate multiplier.
+56:13 : Sudarshan Testleaf : Zero point zero one. It will be high. So that is what I'm trying to tell you, it will be calculated based on the data set and other things. Your data engineers Yes, data set and other things, your data engineers will also pay the role here for your fine tuning.
+56:38 : Sudarshan Testleaf : So this is all about your hyper parameters which we are using in the fine tuning.
+56:47 : Sudarshan Testleaf : What we can do is I can take few questions and we can move on. Let's say post has import import impact on fine tuning cost. See, directly saying imports doesn't have any impact on the cost here.
+57:06 : Sudarshan Testleaf : Yes, so Canya, please go ahead.
+57:08 : Suganya G : So just for a learning solution, where can we find these parameters list.
+57:14 : Suganya G : For all these AE models? Is there any website available for us to learn.
+57:20 : Sudarshan Testleaf : Okay, you can see it.
+57:25 : Sudarshan Testleaf : Let me check and share you that. Let me check and share the parameters, ok?
+57:37 : Sudarshan Testleaf : So what about batch size now see if I'm having some hundred records now to run it fast, what I'll do I'll just convert that into different batches and run.
+57:47 : Sudarshan Testleaf : Okay, but.
+57:58 : Sudarshan Testleaf : Any other questions?
+58:01 : Sudarshan Testleaf : Just Purima please go ahead.
+58:04 : Poornima G : Sorry to ask this question. I'm I'm not sure if this is the right question. You said that when we go with the dynamic data, we don't go for fine tuning and we use that, right? In the test case generator example, we are doing the Jira implementation. So, even when the user stories are changing.
+58:24 : Poornima G : Time to time, right? We are fetching the dynamic data in that case without the fine tuning we can still use right any model that we integrate.
+58:36 : Sudarshan Testleaf : I'll I'll I'll just clarify your questions clearly. So.
+58:42 : Sudarshan Testleaf : So now before answering your question Punima, you just tell me what type of application is.
+58:50 : Sudarshan Testleaf : Your user stories to test case generated which we saw. It is purely LLM based LLM plus prompt based application character. Yes. Yeah. Here you are giving your.
+59:03 : Sudarshan Testleaf : User stories.
+59:06 : Sudarshan Testleaf : Now what happens here you'll be having the.
+59:11 : Sudarshan Testleaf : APs, just give me a minute. We'll be having the LLM APs here. Okay.
+59:19 : Sudarshan Testleaf : So user stories when you're sending that to LLM APIs, what things we'll send will send prompt.
+59:28 : Sudarshan Testleaf : Let's APA. Now, what happens? It goes to the actual LLM. Here the LLM is. Rock local LLM model and.
+59:40 : Sudarshan Testleaf : And gives you the test cases.
+59:49 : Sudarshan Testleaf : Now, are we now in this case you tell me, what about the existing test cases? Are we having any existing test cases or any existing user stories providing the context here to generate the new test case? Yes, no.
+1:00:07 : Suganya G : And then.
+1:00:08 : Sudarshan Testleaf : All the accuracy would be, that would be proper accuracy. So whatever we are doing here.
+1:00:15 : Sudarshan Testleaf : Is the prompt engineering.
+1:00:18 : Sudarshan Testleaf : Prompt engineering plus LLM. So the in order to get the contacts proper contacts since the data is dynamic, we'll be going for a rack based system, which provides you the context in the user stories, are you able to generate the regression test cases? How will you get the recept of regression test case.
+1:00:39 : Sudarshan Testleaf : Normally when we are doing a manual testing now, we'll be having already the test cases listed based on the model which is based on the feature which is asked addressed for the current sprint, we'll be just taking the existing regression test cases and we'll be executing that correct me, correct?
+1:00:59 : Poornima G : So.
+1:00:59 : Sudarshan Testleaf : Times the existing test cases available first.
+1:01:06 : Poornima G : So.
+1:01:07 : Sudarshan Testleaf : That only you're just going for a vector based data vector database. So I want to mention you that clearly guys, next week we are starting the phase two. Won't be having any break in between. Next week we are directly starting the phase two. Okay, well, so you'll be learning in detail about rag and other things. So.
+1:01:29 : Sudarshan Testleaf : You need a rag. So this rack, ok, gives you the context, the rack number, it has the existing use cases, existing user stories.
+1:01:45 : Sudarshan Testleaf : Plus.
+1:01:47 : Sudarshan Testleaf : Test cases.
+1:01:54 : Poornima G : Clear.
+1:01:58 : Sudarshan Testleaf : Can find tuning parameters differ for a provider to provider common yes it might differ. So here we are going for supervised fine tuning, right? So some some process they follow Lora and Q Laura. They won't train the entire model. They train only the part of model at that point, that.
+1:02:17 : Sudarshan Testleaf : That differs.
+1:02:19 : Sudarshan Testleaf : Okay.
+1:02:21 : Sudarshan Testleaf : Yes, Nanda, please go ahead Nanda.
+1:02:25 : Nanda : So that, this right? So we are giving three or four of that learning curve. So it will go like a iterative process first time we can see the result. So based on that we can tweak it or we have to wait that four iteration to complete.
+1:02:41 : Sudarshan Testleaf : So if you're giving fixing the number of reports now for night complete till four iteration then only it come back. We can't just tweak.
+1:02:49 : Sudarshan Testleaf : It's a complete process.
+1:02:51 : Nanda : Okay. Yes, so what is the optimum we can give? So if you give more also.
+1:03:00 : Sudarshan Testleaf : And that is what I told you. Maximum limit what they have fixed is ten. If the record is up to some ten or twenty records, you can go with three to four reports. We're having hundreds, two thousand more records.
+1:03:15 : Sudarshan Testleaf : The max to maximum max and millions of records, no? Go till five to six, six or seven at the maximu.
+1:03:22 : Sudarshan Testleaf : I think.
+1:03:24 : Nanda : So once if it is done, right, if you're going for a second time, say, it learnt oh multiple times, if you are going for a second time fine tuning, so we'll take that existing record, again, it will do more learning.
+1:03:39 : Sudarshan Testleaf : The existing model other than we can see in the dropdown you can see the nine tuning model, right?
+1:03:45 : Sudarshan Testleaf : The AP dot test group dot com in the dropdown yeah. So you can take it. Okay.
+1:03:50 : Nanda : Look, ok, ok, thanks.
+1:03:54 : Sudarshan Testleaf : Okay. Yes, the data set batch is taken up, or fine tuning.
+1:04:07 : Sudarshan Testleaf : I think so I've answered your question. Any others, any other queries or questions you can tell me?
+1:04:14 : sambath : It's something that data set batches, right? So you're saying it will be trained sequence, right? One by one. Is there any? Yeah, is there any possibility for any parameters to rain the.
+1:04:27 : sambath : Batch data sets parallelly as well? So.
+1:04:29 : Sudarshan Testleaf : But I didn't see that. So, I didn't see that. Okay.
+1:04:36 : Sudarshan Testleaf : These cloud based system that that are provided by the service providers. Okay what in turn they call the APs for fine tuning, you have to understand though they have the UI, they call the APs for fine tuning. So far I saw is they go with the batch sequentially, ok?
+1:04:54 : sambath : Hey sorry actually your voice was breaking. I don't know whether.
+1:04:57 : Sudarshan Testleaf : Put batch processing sequentially.
+1:05:04 : Sudarshan Testleaf : Or let me also check and confirm once, ok?
+1:05:08 : Sudarshan Testleaf : So far I saw this.
+1:05:10 : Nanda : If we go parallel, then it is a problem, right?
+1:05:15 : Sudarshan Testleaf : See they love me decided by the service providers.
+1:05:17 : Nanda : Okay.
+1:05:18 : Sudarshan Testleaf : That's what I told you clearly here, our role we are just going to find just understand what is the fine tuning parallel upon, as she said it training on the get get confused. Model doesn't understand properly to all learn. Okay glad.
+1:05:45 : Sudarshan Testleaf : No questions.
+1:05:49 : Mohan N : I suggestion, one question it is not relevant. I'm not sure but for example we have the data and we want to fine tune is it possible to fine tune like a multiple llmiss at once.
+1:06:06 : Mohan N : We have to.
+1:06:14 : Mohan N : Okay.
+1:06:16 : Mohan N : Maybe, maybe.
+1:06:19 : Mohan N : For example, the same data we used for other teams or something, we want to.
+1:06:27 : Sudarshan Testleaf : See other views are within your organization, Correct.
+1:06:32 : Mohan N : Yes.
+1:06:32 : Sudarshan Testleaf : So why can't you use the same model.
+1:06:36 : Nanda : We do multi.
+1:06:38 : Nanda : We can get the validation right so that also.
+1:06:41 : Sudarshan Testleaf : Multiple models that is a wrong interpretation.
+1:06:45 : Nanda : Okay, so.
+1:06:46 : Sudarshan Testleaf : If the same view is there, that same data set is using now, the clear thing is, already I told you like fine tuning processes quite high when compared to normal cost. At that point with the same model you can go right.
+1:07:00 : Mohan N : Okay, got it.
+1:07:01 : Nanda : So find out which is best to at least once we can do multiple models and then we can decide that.
+1:07:07 : Sudarshan Testleaf : Plane are the best to them, that is what what happened once after fine tuning, you'll be just testing it and checking the inference whether you are able to get the proper output or not.
+1:07:16 : Sudarshan Testleaf : Not will be going for the fine tuning one second. Okay wow.
+1:07:46 : Sudarshan Testleaf : And then what we can do is we can just take a quick break and we can come back early break at the client. I think so I answered all your questions.
+1:07:53 : Shivananda Tipparay Subanappagol : So I have one question.
+1:07:57 : Shivananda Tipparay Subanappagol : Yeah, how we are going to ensure that whatever the output we are getting from that point in LLM like that is the output is valid or it's up to Mark, up to the mark, which.
+1:08:11 : Sudarshan Testleaf : Since you are in the before that you have to ask one more question, not only with fine tuned LM, how we are ensuring that the output is accurate with the test case generator first.
+1:08:24 : Shivananda Tipparay Subanappagol : Yeah.
+1:08:25 : Sudarshan Testleaf : The evaluation tools, you're right, your question is straight. See manually you can say that there's five percentage ten percentage fifty, sixteen numbers of alarm, but we'll be learning about deep available. That the evaluation tools are there, that is for your LLM evaluation. They say that how far it is faithful, they have different metrics based on the metrics that is calculated.
+1:08:46 : Sudarshan Testleaf : Clear.
+1:08:47 : Shivananda Tipparay Subanappagol : Got it.
+1:08:50 : Sudarshan Testleaf : Yes Naveen unfortunately all comes with cost involved, even I tried for fine tuning whether I will be earlier Mister was supporting free fine tuning, but they have stopped that service right now.
+1:09:07 : Sudarshan Testleaf : You can just take early break and we can restore, so please be on time guys what we can do is I'll just show you the rack based system, to take all the clutter or the trackers and how the user stories and test cases are stored and what are the process we are moving on. So people you can just get a clear picture. I think so most of you have just enrolled for phase two.
+1:09:28 : Sudarshan Testleaf : Yes. Yes. No yes.
+1:09:31 : Abinaya Prabakaran : Yes.
+1:09:32 : Nanda : This.
+1:09:34 : Sudarshan Testleaf : So you can see that based on which that will be pretty much useful whatever we learned right now is just a starting initial point. Moving on with the phase two, there are more learnings to come and more implementations. Okay what fine. So time is ten fourteen now we can just exactly restore after twenty minutes, ok?
+1:09:56 : Sudarshan Testleaf : You can see about track, how does it works. I'll show you two demos. First we can move on with the back.
+1:10:05 : Abinaya Prabakaran : So this one yesterday you mentioned about cloud code, right?
+1:10:11 : Abinaya Prabakaran : Like, are we going to see about like writing the cloud and the file in the future sessions?
+1:10:17 : Sudarshan Testleaf : No, no, no, no. We won't be seeing with the cloud. We'll be seeing with copilot best practices but not with cloud. Cloud as a part I have just given you the additional information. So whatever i came across, but it's pretty much good reducing the tokens. If at all any additional info if I'm getting that I'll give you that, but not as a part of your curriculum, you're just going to learn.
+1:10:38 : Sudarshan Testleaf : Okay.
+1:10:39 : Abinaya Prabakaran : I'm just learning the right cloud and I'll just try it out. And if I need any help I'll.
+1:10:45 : Sudarshan Testleaf : Yeah, sure, sure. Thank you. Oh.
+1:11:08 : Sandeep G : Gokul.
+1:11:11 : Sandeep G : Hello.
+1:11:13 : Gokul Radhakrishnan : Yeah, tell me.
+1:11:16 : Sandeep G : I just wanted to know like what other things will be covered as part of phase two phase three, phase four because.
+1:11:22 : Gokul Radhakrishnan : Actually I'm also a student. I think oh you asked for the other other google, is it?
+1:11:30 : Sandeep G : That's why I ask you.
+1:11:34 : Sandeep G : Okay.
+1:11:35 : Gokul Radhakrishnan : Then it is for the other Google.
+1:11:40 : Poornima G : Satish, Satish.
+1:11:48 : Poornima G : Yesterday I've installed Java Satisha, but still I'm not able to run that.
+1:11:54 : Poornima G : Yeah, yeah, you're audible. If I run the java, right? It it just says initiating extension something but I cannot see any results.
+1:12:08 : Poornima G : Hello.
+1:12:11 : Sathish Testleaf : Okay, we'll connect, ok?
+1:12:15 : Sathish Testleaf : Don't worry.
+1:12:16 : Nadeem GM : Okay.
+1:12:19 : Nadeem GM : Breakout.
+1:12:20 : Sathish Testleaf : Since you'll connect.
+1:12:25 : Sandeep G : So this.
+1:12:27 : Gokul Radhakrishnan : Yeah.
+1:12:30 : Sandeep G : That same question like I wanted to understand like what things will be called as part of phase two phase three phase four.
+1:12:37 : Sandeep G : Yeah.
+1:12:44 : Nanda : Rajesh could answer.
+1:12:55 : Sandeep G : What was it.
+1:13:04 : Gokul Radhakrishnan : Satish, you're there.
+1:13:13 : Gokul Radhakrishnan : Or or anyone from the group can answer. I I heard so telling to enroll for phase two. Should we enroll or like we are automatically into the phase two? Yeah.
+1:13:24 : Parvathy : You have to pay there is a field also, like you.
+1:13:31 : Mohan N : Right, it's the same question I had to ask.
+1:13:36 : Parvathy : Yeah, there is one person Sanjay. Okay. Finance team, you can contact him. He will help. So you will be you you will be I should be added like to this.
+1:13:47 : Parvathy : At tech platform and all.
+1:13:51 : Sandeep G : Payment Sanjay contacted me. So I already made the payment for second phase.
+1:13:56 : Parvathy : So that that will be fine. Even I also done the same. I sent him the screenshot of the payment and he told everything is fine, nothing pending.
+1:14:13 : Sathish Testleaf : My audio will.
+1:14:15 : Nanda : Satish.
+1:14:16 : Sandeep G : I think.
+1:14:16 : Sathish Testleaf : It is like we are conducting this program in two phases like a basic foundation and.
+1:14:24 : Sathish Testleaf : The tool developer will be able to generate on our own. So there are two sessions. Mostly people are registering for the full group means the four for the four months, something to have a demo on this. So we are providing a part means the phase one as a starting point.
+1:14:43 : Gokul Radhakrishnan : Okay.
+1:14:44 : Sathish Testleaf : A few people means very few only, they'll be here.
+1:14:49 : Sathish Testleaf : To try how it is being done. So if they are satisfied, they'll be moving to to developer batch. But there is only one batch, but it is continuously running for four months, ok? If you're already regis.
+1:15:03 : Shikha Sharma : Sorry to interrupt. Yeah, sorry. Question is how do we know that we are registered for full phase, like phase one and phase two?
+1:15:11 : Sathish Testleaf : Okay, you are in the in there there's a group right Jenny AAA.
+1:15:17 : Sathish Testleaf : Plus tool developer, if you are in that WhatsApp group, you are paid for full, ok.
+1:15:23 : Shikha Sharma : Okay.
+1:15:24 : Sathish Testleaf : The main group, right? The main group you are in the plus tool developer March twenty sixth group, then you are. Okay, GNA for.
+1:15:36 : Sathish Testleaf : March twenty sixth that means you are enrolled for phase one alone, ok?
+1:15:41 : Parvathy : I have I have a note for both but from in my WhatsApp group is only.
+1:15:48 : Sathish Testleaf : Then it should be a mistake, ok? And let me.
+1:15:52 : Parvathy : I can comment Sanjay.
+1:15:54 : Sathish Testleaf : Yes yes.
+1:15:57 : Sandeep G : Satish and one more thing, like, can we get the like detailed understanding of things will be covered.
+1:16:06 : Sathish Testleaf : There is a.
+1:16:08 : Sathish Testleaf : Share to you.
+1:16:11 : Sathish Testleaf : You can connect with this. Yeah. Yeah.
+1:16:14 : Sachin Korgaonkar : Satish Sachin here I haven't know for all the like both the modules, so it should be which is the main group.
+1:16:21 : Sathish Testleaf : N A plus tool developer, you will be seeing the main group name a plus tool developer master twenty six.
+1:16:28 : Sachin Korgaonkar : Wait I'll check.
+1:16:30 : Dilip : So this yes, I have been part of both groups like two. So now could I know like what all things will be in based on and based two? So in some detail.
+1:16:43 : Sathish Testleaf : We'll I'll we'll be sharing that link too in the groups, ok, you can find it later, yeah? We'll be sharing. So the course content you are asking, right? Yeah.
+1:16:53 : Dilip : Yes yes. And.
+1:16:54 : Sathish Testleaf : I will I will share in the main group will be finally.
+1:16:58 : Sachin Korgaonkar : It is a general foundation plus tooldev, q.
+1:17:01 : Sathish Testleaf : Yes yes yes yes that is the full full content yes. Okay.
+1:17:05 : Sachin Korgaonkar : Thank you. Bye.
+1:17:08 : Praveen Kumar : The group is deny foundation plus tool dev, but subgroup Is that ok?
+1:17:12 : Sathish Testleaf : Yes yes. Yeah. Yeah, that's correct.
+1:17:15 : Praveen Kumar : It's a full course, right? Yeah.
+1:17:18 : Nanda : I don't want to.
+1:17:19 : Sachin Korgaonkar : Subgroup is accordingly Claude and that is a subgroup, right?
+1:17:23 : Nanda : Oh, now I'll move and something.
+1:17:26 : Parvathy : Actually I am still I'm a bit worried. Sanjay is not available. I'm trying to.
+1:17:33 : Sathish Testleaf : He is not available today and you can check Monday now means tomorrow.
+1:17:36 : Parvathy : So how I will make sure that next week I won't be missed out because I.
+1:17:40 : Sathish Testleaf : No, you won't you won't be missed out, ok? Surely you won't be missed out just ping tomorrow or ping any of the mentors tomorrow we'll be connecting someone.
+1:17:49 : Parvathy : Okay Mendo's number I can take from the WhatsApp group, right?
+1:17:52 : Sathish Testleaf : Yes yes in the group itself you can mention our number means the name, you can ping us. That's fine.
+1:18:06 : Sathish Testleaf : Let me just.
+1:18:06 : Parvathy : One more doubt like till when this phase two will be extended or.
+1:18:13 : Sathish Testleaf : Completely this is three months again.
+1:18:15 : Parvathy : Months, right? So when we should be able to develop this.
+1:18:19 : Parvathy : AI tool.
+1:18:22 : Sathish Testleaf : You can develop yes.
+1:18:24 : Parvathy : I mean how long it will take? Three months only be three months we have to wait or can we like get some idea in one month?
+1:18:31 : Sathish Testleaf : Yeah, I will get some idea in one and a half month, ok?
+1:18:38 : Dilip : So this.
+1:18:39 : Sathish Testleaf : There are advanced tools that will be landing that.
+1:18:44 : Dilip : Like if I want to catch up it later so will it be possible because I might have been missed some of the classes due to the project schedules and all. So.
+1:18:53 : Sathish Testleaf : Then you can you can speak to, we are already registered you can speak early to Sanjay maybe you can talk to him and just check that what is the availability and the means changing of the batch.
+1:19:10 : Saravanamathan K : So this one quick thing, this is regarding the assignments, right? So, I ticket but still I think the mentors reviewed it, but still the data shows submitted or you know reasonable I, I already conveyed this from the.
+1:19:27 : Sathish Testleaf : Is there is that another assignment you're asking about.
+1:19:30 : Saravanamathan K : Yeah. Both week two and week three is completed and submit.
+1:19:34 : Sathish Testleaf : I think.
+1:19:37 : Sathish Testleaf : Yeah, give me a second. I think.
+1:19:41 : Saravanamathan K : This keeps it to be reviewed, but we do it's already reviewed, but the status is still submitted. If you can change it because it's been more than a week. Thank you.
+1:19:50 : Sathish Testleaf : So let me check. We have completed everything by last week means that the Thursday or Friday itself.
+1:19:56 : Saravanamathan K : I think it's comments over there. No.
+1:23:58 : Sathish Testleaf : Sarah Dan.
+1:24:06 : Saravanamathan K : Are you there?
+1:24:07 : Sathish Testleaf : Yeah, when you when you submitted your assignment. Okay.
+1:24:14 : Saravanamathan K : Sometime.
+1:24:16 : Saravanamathan K : Week two is not quick.
+1:24:20 : Sathish Testleaf : Completed everything means we cleared everything evening only, but.
+1:24:25 : Saravanamathan K : Yeah, I I was messaging Monday that, you know, the comments but the status of it to be closed telling the the group chat, probably.
+1:24:40 : Sathish Testleaf : Okay.
+1:24:43 : Saravanamathan K : Possibly taken the collected, I guess.
+1:24:47 : Sathish Testleaf : Okay, ok, he will show we'll review it on Monday and then give you a fair break feedback, ok?
+1:24:54 : Sathish Testleaf : Thanks. Thanks. Bye.
+1:25:56 : Saravanamathan K : Satish on the cloud group.
+1:26:02 : Saravanamathan K : Are you there in the clocks subgroup?
+1:26:05 : Sathish Testleaf : Yes yes yes. Okay.
+1:26:09 : Saravanamathan K : Is it like Satish Johnson? Is it? Yes, ok.
+1:27:25 : Sathish Testleaf : Sarona, it's already reviewed but for the means to change the status I also.
+1:27:32 : Saravanamathan K : Okay, thank you.
+1:27:33 : Sathish Testleaf : Yeah.
+1:27:34 : Saravanamathan K : But if he's already changing it now?
+1:27:36 : Sathish Testleaf : Changing it now yes.
+1:27:37 : Saravanamathan K : Thank you, thank you very much.
+1:27:47 : Sathish Testleaf : But week three you have submitted now only, right?
+1:27:52 : Saravanamathan K : Day one I submitted like four or five days.
+1:27:56 : Sathish Testleaf : That's fine, that's fine. We'll give the comments in tomorrow, ok? Yeah.
+1:28:00 : Saravanamathan K : Amazon.
+1:28:03 : Champak Bakthavachalam : Jump back here, like a minus also pending I have submitted a Friday.
+1:28:08 : Sathish Testleaf : Yes yes we we have communicated a few times, right? Yeah, maybe you have resubmitted that we'll review on.
+1:28:15 : Champak Bakthavachalam : I submitted first time only.
+1:28:18 : Champak Bakthavachalam : The week three.
+1:28:18 : Sathish Testleaf : I know I have given a comment for you only Yes, I know that, yeah. I'll come back to you tomorrow, ok?
+1:28:25 : Sathish Testleaf : Yeah fine fine. Thank you.
+1:28:46 : Gokul Radhakrishnan : Satish I missed the last twenty minutes of yesterday's session, so do we have any assignment scheduled for day one for this week.
+1:28:55 : Sathish Testleaf : So far nothing given, ok.
+1:28:59 : Gokul Radhakrishnan : Something is it? Okay then then I'll just do whatever has been asked to do with the yesterday session, I would do it in the APA platform and keep it ready. Yeah.
+1:29:08 : Sathish Testleaf : Yes yes.
+1:29:09 : Gokul Radhakrishnan : Oh, ok. Thank you.
+1:30:47 : Sudarshan Testleaf : You just type back so that you can just get started.
+1:31:07 : Sudarshan Testleaf : Fine.
+1:31:11 : Sudarshan Testleaf : So now I'll be just demonstrating you Prabhaval will be sharing the screen and we can see the demo of drag application first. Then in addition to that I'll also show you that play a play rate no code low code, how it works. I'll show you the demo. So that you can get an idea on phase two. Will that be fine for all? Yes.
+1:31:32 : Sudarshan Testleaf : No.
+1:31:35 : Sudarshan Testleaf : Not ok.
+1:31:39 : Sudarshan Testleaf : Fine. So let me just share my screen. Tell me once my screen is visible.
+1:31:49 : Sudarshan Testleaf : So let me quickly go here.
+1:31:55 : Sudarshan Testleaf : So my screen visible.
+1:31:59 : Kishore : Yes.
+1:32:00 : Sudarshan Testleaf : Let me just start the record resume the recording. So before going to that, so many of you have pinged me one on one also, like, can I just let me.
+1:32:14 : Sudarshan Testleaf : Can you just tell me what are the scenarios at least one or two scenarios where that can be a chances for using a fine tuning or where we can use the rack? So let me just tell that in QA perspective.
+1:32:27 : Sudarshan Testleaf : So let's say in your team, ok? You have your team, new members are onboarding. So at that point when the new members are onboarding, you'll be having a set of documents and a senior member will be guiding the person to get all the onboarding formalities along with the the software installation and other things to be get resolved. Correct.
+1:32:48 : Sudarshan Testleaf : Yes, no.
+1:32:51 : Suganya G : It's.
+1:32:52 : Sudarshan Testleaf : Usually, that happens, right?
+1:32:55 : Sudarshan Testleaf : Guys can you answer my question?
+1:32:59 : Shivananda Tipparay Subanappagol : Yes yes.
+1:33:00 : Anand Prakasam : Yes or.
+1:33:02 : Sudarshan Testleaf : Point you guys tell me the documents.
+1:33:05 : Sudarshan Testleaf : Will that.
+1:33:08 : Sudarshan Testleaf : Going to change frequently.
+1:33:14 : Sudarshan Testleaf : Smooth. So you need often a senior person or a team member to.
+1:33:20 : Sudarshan Testleaf : Guide a new new joiners, new joiners can be any, any numbers or any numbers. It can be four or five or ten or fifteen. So at that point, what I'm just building a QA board so that whatever the onboarding documents are required or whatever queries are there, new joiners can.
+1:33:41 : Sudarshan Testleaf : Use this bot and proceed. So at this point tell me, you already told that the document is a tatic one and it is going to be a one time activity. At this point, whether I can just go for a fine tuning Yes, no.
+1:33:59 : Sudarshan Testleaf : Fine tuning can be done. So it saved the cost of a person that is a one member or two members who is going to instruct the N number of employees whomsoever is new boarded newly, they can use this. So that their time can be seen. This is point one. Let's take another example. Task example which I gave with the user stories itself I'm telling you.
+1:34:19 : Sudarshan Testleaf : So for a sprint.
+1:34:25 : Sudarshan Testleaf : Say you're getting some five user stories, ok? In which you might write test cases that end up with, let's say one twenty five. Now.
+1:34:39 : Sudarshan Testleaf : It is a sprint one.
+1:34:41 : Sudarshan Testleaf : For the next sprint, whether you'll get a new user stories or not.
+1:34:48 : Nadeem GM : Yeah.
+1:34:50 : Sudarshan Testleaf : So at this point if you are getting the new user stories, you have to write the new test cases. So once after other sprints, what you will do, you need a regression test cases, let's say. Now, at this point, what I have to do often update my database or knowledge source for user st.
+1:35:11 : Sudarshan Testleaf : Test cases, correct?
+1:35:13 : Sudarshan Testleaf : It should be often updated. So at this point I should not go for a fine tuning. So here, when it is a dynamic one.
+1:35:24 : Sudarshan Testleaf : I'll go for a bag based system.
+1:35:35 : Sudarshan Testleaf : Making sense is the scenario clear? Accordingly, just identify the scenarios based on whether that is static or dynamic and proceed with your fine tuning or rack based system.
+1:35:51 : Sudarshan Testleaf : Fine. Now let's quickly show, I'll go with the demo on phase two, ok? Rabago you can just share your screen and proceed with the application along with the MongoDB.
+1:36:17 : Sudarshan Testleaf : So, before, going to your rack based system, the point which you have to note here is first I have to save my data that can be a user stories or that can be a test cases that can be any of the documents which is frequently changing, that can be in from your confluence or any other documents that should be stored in.
+1:36:38 : Sudarshan Testleaf : Knowledge base. So here we are just storing that in a vector database for rack. So why we are going for a vector database vector database gives you the meaningful search. Do you all remember, you have searched in Amazon as a no phone but it gave the products. Yes, no.
+1:37:00 : Sudarshan Testleaf : So how that product is given? That goes for a meaningful search and gives you the output. We are going for a normal straightforward keyword search, it doesn't give. So we'll be learning those things in detail. Yes red color shoes with the red dot pink color shoes with the age group we have searched. So these things, when you're storing in a ra.
+1:37:21 : Sudarshan Testleaf : Vector database that that gives you the meaningful search. So here we are stored in one of the vector databases MongoDB, wherein all the test cases probably other test case files, we have around six thousand five hundred test cases we'll be sharing you all these in details when you're interface two. So we have around some.
+1:37:41 : Sudarshan Testleaf : Six thousand test cases and one twenty user stories that is stored in the rack.
+1:38:08 : Sudarshan Testleaf : So these these test cases sources can be anything. We are using as an Excel. We will be just ingesting that into the rack database and then we go for a search and do that. Whether confluence or browser stack links can be feeded here yes, but you have to extract the content. On friends you can.
+1:38:29 : Sudarshan Testleaf : Can just go that with the API calls browser stack links. You can use it or you have to accept the contents and feed it. Okay, what? So this vector database will be inserting. So we'll be learning about this detail. I can show you the application, a rack based application, which we are going to learn in phase two, probably you can just.
+1:38:50 : Sudarshan Testleaf : Make the.
+1:38:51 : Prabakaran TestLeaf : Yes.
+1:38:52 : Sudarshan Testleaf : Your front end application. So what we are doing here is first.
+1:38:56 : Prabakaran TestLeaf : Yes.
+1:38:57 : Sudarshan Testleaf : Just converting to Json and other things and we'll be just.
+1:39:01 : Sudarshan Testleaf : Going and ingesting that to the rack database. We'll be learning that in detail how the drag entire process is done, how we are just going to insert the data completely into the database, that is done. After that, we have will be having a vector search, we'll be learning what is a vector Search i told you I can just give you a brief introduction now what is a vector search.
+1:39:21 : Sudarshan Testleaf : That goes for a meaningful search based on the meaning that gives you the answer. So here, as a user, I what I'm doing here.
+1:39:31 : Sudarshan Testleaf : Put a faster room, so as a user we are just giving a query. This is nothing but all these test cases, once again go to the test cases. We made this as a synthetist, but this is the real data of one of the hospital domain test cases, we have around six thousand five hundred test cases. This is purely with.
+1:39:52 : Sudarshan Testleaf : Healthcare domain.
+1:39:54 : Sudarshan Testleaf : Already we have the user stories, we'll be sharing this when you are moving on to phase two in your learning. So going back to the application Prabhakar.
+1:40:09 : Sudarshan Testleaf : Parker pool when you're searching, it gives you all the test cases related to this particular search based on the meaning Scroll down probably Scroll down.
+1:40:23 : Sudarshan Testleaf : These are the different test cases scroll on scroll down. Scoring and other things will be learning that in detail.
+1:40:30 : Sudarshan Testleaf : So likewise, what we can do, we can just search for the test cases along with the prompt and you can also get the existing test cases which are linked. That is here, we are not only going to go with the.
+1:40:45 : Sudarshan Testleaf : Normal test case generation from the LLM. The context here is given from the rack. We are not just giving or using only prompt, prompt to plus the context from the rack database, your existing test cases, your existing user stories, all those things are given, and the test cases will be generated. Now you guys tell me whether this will give you a.
+1:41:05 : Sudarshan Testleaf : Proper context than your user stories to test case converter. Yes, no.
+1:41:14 : Sudarshan Testleaf : Character, it's not hundred percentage, it gives you the context, that's what I can tell you, when you're learning, you know, how it's going to work. Okay, well, so this is done. So finally, go to the last menu or you can skip the other steps as of now, go to the last menu.
+1:41:34 : Sudarshan Testleaf : Now, let's go to test and previe.
+1:41:36 : Sudarshan Testleaf : Here I'm just going to give one of the user stories and the user stories on the just show that user stories description in a notepad or the previous code, can you just show that user stories description? So close that explorer. Explorer close one. Just click on that first option.
+1:41:55 : Sudarshan Testleaf : So this is your user story.
+1:41:59 : Sudarshan Testleaf : For this user story, let's take that this user story is not available in the at all. This is a new user story. When you're searching with this new user story, you will be getting the newly generated test cases along with the linked test cases. That is what are the test cases existing test cases that are linked. That is what we are going to see.
+1:42:19 : Sudarshan Testleaf : Just go probag. Go with that.
+1:42:27 : Sudarshan Testleaf : Scroll down.
+1:42:33 : Sudarshan Testleaf : So now, internally, it will be going for.
+1:42:38 : Sudarshan Testleaf : Different processes will be learning that from the vector database, whatever we ingested the user stories and also the test cases, it gets the context along with the prompt that is what I told you, prompt is predominant along with the prompt, you can see the test cases. Croll down.
+1:43:03 : Sudarshan Testleaf : The Buggle.
+1:43:04 : Prabakaran TestLeaf : No, no, no. It's not showing the test case I'm running it again.
+1:43:11 : Sankar TestLeaf : Sometimes.
+1:43:12 : Sudarshan Testleaf : Model model sometimes context because we are using rock here, right? That might impact.
+1:43:28 : Prabakaran TestLeaf : I think now we will get it. Let's see.
+1:43:32 : Sudarshan Testleaf : Scroll down.
+1:43:46 : Sankar TestLeaf : Organization or that.
+1:43:48 : Prabakaran TestLeaf : I think it is summarization done and from testing it is using. So we'll wait for.
+1:43:53 : Sudarshan Testleaf : This part with here we are using MongoDB as a vector database, we are having different vector databases. We can learn that later.
+1:44:09 : Sudarshan Testleaf : Usually it won't take this much time, but I don't, ok. Okay scroll down. So here we have limited the test cases. We got around some ten test cases. These are newly generated test cases along with your ten step test steps and your expected result. So these test steps.
+1:44:30 : Sudarshan Testleaf : Can you just zoom in Probaga.
+1:44:34 : Sudarshan Testleaf : It says that select the patient, click the medication orders and other things. So this menu and other context that will be taken by the taken from the rack, which makes your test cases appropriate, ok? So these are the new regenerated test cases along with that.
+1:44:53 : Sudarshan Testleaf : Just croll up scroll up.
+1:44:59 : Sudarshan Testleaf : So you also have an option to.
+1:45:02 : Sudarshan Testleaf : See the oh, this is the reference test cases. Sorry.
+1:45:05 : Sudarshan Testleaf : Reference test cases are nothing from there, nothing but their retrieved from the database, that is already for this user story. If I'm just giving this user story, there will be some impacted test cases. So these are nothing but the reference test cases which are impacted according to that module and retrieved. So.
+1:45:25 : Sudarshan Testleaf : The along with these reference test cases, we also have generated test cases, that is nothing but your new test case. Okay, just scroll down.
+1:45:44 : Prabakaran TestLeaf : We have only six new test cases in generated for this case.
+1:45:48 : Sudarshan Testleaf : That is your configuration only, right? That's.
+1:45:50 : Prabakaran TestLeaf : Yes.
+1:45:54 : Sudarshan Testleaf : So this is how a rag system can.
+1:45:58 : Sudarshan Testleaf : Interact with your vector database, get the context along with the context, it goes with prompt for the generation.
+1:46:06 : Dilip : So I think so now.
+1:46:09 : Sudarshan Testleaf : Should be clear for you. Yes, please go ahead.
+1:46:13 : Dilip : So let's say there is a user story where previously generated test cases has been affected. Let's say that test cases had to be removed or it had to be modified. So in that case, how will the rack system I mean, how will it be.
+1:46:28 : Sudarshan Testleaf : They'll come to your point. So previous I'll just brief this will be learning in detail. If all the previous test cases to be up update or deleted now, that comes under your data cleansing, right? So let's take this scenario. Sprint two level four four or five user stories are added now. What you'll do you should add those user.
+1:46:48 : Sudarshan Testleaf : Once again to your vector database. Likewise, here, if at all you feel that there are some duplicates, you have to remove it now, there are different processes that is, if you want to modify it specifically a particular test case, you should do that before for each and every sprint. Say for example, every fourteen days.
+1:47:09 : Sudarshan Testleaf : Every two days print, every two sprints that can be optimum value where you can just maintain your databases if at all the cleanup is required, you can clean up.
+1:47:18 : Sudarshan Testleaf : Okay well.
+1:47:21 : Sudarshan Testleaf : Is your question answered Dilip?
+1:47:23 : Dilip : Yes yes. Okay.
+1:47:25 : Sudarshan Testleaf : Any other questions.
+1:47:29 : Sudarshan Testleaf : Or queries? Existing test cases which are already stored in the DAV which is created with the pre trained data already.
+1:47:38 : Sudarshan Testleaf : See here, the existing test cases already stored in the database that can be two ways. First and foremost fine. So now, how we are writing your test cases you are just writing your test cases manually or with the upload, you are storing it in any of the test management tool. Or with jira, you can go with the x ray or zafar, or with the ADO also.
+1:47:58 : Sudarshan Testleaf : The test cases are there. So these test cases will be reviewed and uploaded, right? Or anyways it will be uploaded in any of the data source. So you can just download those test cases and keep it as a.
+1:48:14 : Sudarshan Testleaf : Knowledge base. Existing test cases. Now, if you didn't implement the rag at all, before the implementation, if you are having some test cases now those five thousand test cases are just downloading it and.
+1:48:27 : Sudarshan Testleaf : Interesting into the rack point number one. Point number two, once after generating the test cases, here, what you can do with the API call, you can insert it, but we are seeing how to generate if at all, this generated test cases once after review and proper things, you can also ingest back into the Jira or.
+1:48:47 : Sudarshan Testleaf : Your and also ingest the same back to your vector database. Why? Because your knowledge source is getting updated offered on frequent. Is that clear Rubini?
+1:48:59 : Roobini Murugan : So this and yeah, thank you.
+1:49:02 : Sudarshan Testleaf : Fine.
+1:49:11 : Sudarshan Testleaf : Yes, I think so. I've answered your question and Nanda have answered your question, you have raised your hand once again. Yes.
+1:49:22 : Nanda : The rack is like, so it's kind of a standalone right in this case then it will not go to LLM in this case, correct?
+1:49:30 : Sudarshan Testleaf : Flag will not go to the LLM, the data from the rack which we are taking will be just sending that to LLM for processing. Before that we follow some few of the processes. So I need to send the context right, the context i'm fetching from the rack.
+1:49:49 : Sudarshan Testleaf : I'm just read, we'll be learning that.
+1:49:54 : Nanda : So this rack we need any dedicated system to do this or only databases.
+1:50:01 : Sudarshan Testleaf : The see it's it can be it can be a cloud. If you're taking with Mongo they're just giving that with the cloud or in your local infra also you can have the PG vector and other things they are giving that in your local infra. Mean to say you can have that locally or deploy in the Azure and you can proceed. Okay, so see how we.
+1:50:20 : Nanda : Of the, yeah.
+1:50:22 : Sudarshan Testleaf : Good question.
+1:50:23 : Nanda : The conversion is like Jason format, is it? Everything should be.
+1:50:29 : Sudarshan Testleaf : Conversion is like I'm just extracting all the data and inserting that into the vector database. That's it. That can be a JSON format better to go for JSON format. Whatever data you're extracting from Excel or any other thing, you're going with Json format, that would be a better kind of job, ok?
+1:50:47 : Nanda : We can store image as well in this database.
+1:50:51 : Sudarshan Testleaf : Field yes that can be stored. Okay.
+1:50:54 : Sudarshan Testleaf : That is passing. Legacy existing test cases won't be having Jira ID, user stories. Jira ID or user stories is mandatory to store in database. Legacy test cases on the Jira ID or at least we'll be having your test cases IDs right.
+1:51:10 : Sudarshan Testleaf : Test cases IDs.
+1:51:13 : Sudarshan Testleaf : Based on which you can just store that, ok? And one more thing, obviously you know that all whatever the data, the garbage in that will be a garbage out. So the date that is where we are doing the data cleansing process and other things and then we are going for an ingestion into database. Okay what?
+1:51:35 : Sudarshan Testleaf : Yes Mohan, please go ahead Mohan.
+1:51:40 : Mohan N : Actually it is same question as.
+1:51:44 : Mohan N : Actually if the test case is not proper like in the existing test cases, so can we use in the rack like are we have to clean.
+1:51:53 : Sudarshan Testleaf : We have to clean up the data, we have to clean up the data for the better results, ok?
+1:51:58 : Mohan N : Okay, ok.
+1:52:03 : Sudarshan Testleaf : Yes somebody, please go ahead Samberth.
+1:52:07 : sambath : So in the rack system, right? So while generating the test cases, we are setting the more amount of data from rack to the LLM as a context, right? So will that affect the context window.
+1:52:21 : Sudarshan Testleaf : Thing that we will be seeing that before sending to the LLM, what are the contexts we have retrieved from the rack before sending that to the LLM, we'll just compact that and send it, ok? So that the core token.
+1:52:34 : sambath : Directly everything, ok.
+1:52:37 : Sudarshan Testleaf : Send that directly.
+1:52:39 : sambath : Okay. Got it.
+1:52:43 : sambath : Fine.
+1:52:45 : Sudarshan Testleaf : Far with you, please go ahead.
+1:52:47 : Parvathy : Okay, I have two questions. One, do we need to follow any specific test case format? So like our team is following a specific test case template, so.
+1:53:00 : Parvathy : Is it ok to follow the same or we have to convert that to any other specific template for rack?
+1:53:07 : Sudarshan Testleaf : There is no specific template followed in. So here.
+1:53:11 : Sudarshan Testleaf : The format which you already have across the projects that can be used.
+1:53:16 : Parvathy : Okay.
+1:53:16 : Sudarshan Testleaf : We'll be adding few metadatas and other things you'll be learning that in detail when you're moving. Okay.
+1:53:22 : Parvathy : Another question suppose if I am trying to implement this.
+1:53:27 : Parvathy : Test case generator with drag on my sprint hundred so if I'm in sprint hundred cycle is print hundred, so should I feed all the test cases till sprint ninety nine?
+1:53:43 : Sudarshan Testleaf : User stories and test cases still sprint in sprint ninety nine should be fed. Okay. Test case.
+1:53:47 : Parvathy : Yeah.
+1:53:48 : Sudarshan Testleaf : I'll tell you an example. So here the proper context will be there, right? The problem predominantly with the, these things are test data data which we are feeding. So more context you provide to the LLM, that would be a proper accurate one. So in order to provide that context, these.
+1:54:09 : Sudarshan Testleaf : These test cases which are specific to your organization, that is not known by the LLM, Correct.
+1:54:15 : Parvathy : Yes, so.
+1:54:17 : Sudarshan Testleaf : But that providing that context you are using the rack here. Okay.
+1:54:20 : Parvathy : That itself is a huge task, like we have to fit a lot of data.
+1:54:26 : Sudarshan Testleaf : Practice well, see, I told you start in the starting itself probably with the white coding whether you can just start with now you can start but actual process does different pipelines, you have to go with the data from the different sources you can collect the data and you can proceed.
+1:54:42 : Parvathy : Okay so.
+1:54:44 : Sudarshan Testleaf : Be seeing how to collect the data and convert that into Excel, not convert that into Excel. We will just share you the Excel with three different set of test cases. Likewise, you can also have your Excel, if you're using this application, other process will be following and ingested into the rack and then you can go for your generation, ok?
+1:55:03 : Parvathy : Liama thinking like if we can download the test cases from ADO and we can directly feed it without changing anything. That would be fine.
+1:55:13 : Sudarshan Testleaf : Do that. Okay. Yes.
+1:55:18 : Sudarshan Testleaf : Any other questions?
+1:55:24 : Sudarshan Testleaf : Somebody.
+1:55:28 : sambath : Yeah, sorry, I yeah, yeah. Sorry I forgot to that.
+1:55:32 : Sudarshan Testleaf : So one is with drag which you're going to learn in phase two. Okay, I think so.
+1:55:40 : Sudarshan Testleaf : Predominantly most of you are waiting for your implementation. Let's see another one also what you're going to learn. Shankar you can share your screen.
+1:55:49 : Sudarshan Testleaf : Oh, let us complete this I'll clarify your notes. So here what I'll just give you a brief intro like what you're just going to learn, learn me to say C right now. So we are just going to see about a play rate, no code low code. Just by feeding a feature file, it generates the test scripts, it executes the test scripts and.
+1:56:09 : Sudarshan Testleaf : Also along with your video and other generation. So Shankar go ahead Shankar. So you'll be learning this also in phase two. Okay.
+1:56:19 : Sudarshan Testleaf : So in first step, what we are just doing here is we are in the feature file alone. So once the feature file is fed, ok? You can just execute, just click on proceed further Shankar, proceed further.
+1:56:38 : Sudarshan Testleaf : So click on the run.
+1:57:25 : Sudarshan Testleaf : Can see that the browser is launched and all the fields are completely filled. And once after that.
+1:57:32 : Sudarshan Testleaf : The execution is completed and you can see that.
+1:57:37 : Sudarshan Testleaf : The test results it is passed along with all the steps, and then the scripts are also generated.
+1:57:50 : Sudarshan Testleaf : The player needs to generated, you can use the script and go for your automation. Will that saves your time? This is all done with your layer rate MCP, we'll be loading in phase two. Time savor. Yes, no.
+1:58:04 : dk : Yes, obviously.
+1:58:07 : dk : So.
+1:58:08 : Sudarshan Testleaf : You'll be learning this clearly in based in detail in phase two. So not only these two agents, you'll also see how we'll be having a part of hackathon and then you'll, you'll also be having you'll be see learning, you'll be learning about how to create a visual this thing with lang flow, all.
+1:58:28 : Sudarshan Testleaf : These things are done with your phase two. You'll be learning in detail with your phase two. Along with your long graph launching.
+1:58:38 : Sudarshan Testleaf : Is it codes and play rate? Actually here we are using MCP play rate here. Okay, with the MCP play rate, we are just creating an application and generates the test scripts. Fine. So how many of you feel that there's worth for going to phase two? There's just twenty or two agents along with that lots of learning of that. How many of.
+1:58:58 : Sudarshan Testleaf : Feeling that it's worth going to phase two?
+1:59:05 : Sudarshan Testleaf : Okay.
+1:59:09 : Sudarshan Testleaf : Exactly be with this.
+1:59:11 : Sudarshan Testleaf : Into we are having lots of loading from the upcoming weeks. Upcoming week itself we are going to start. We will we won't be having any break here. And one more thing, people who haven't registered for phase two, for a better learning and extending from phase one, that is what I can tell you. Don't just don't consider this as a sales pitch. Whatever we demo.
+1:59:32 : Sudarshan Testleaf : Here we are just going to learn that. So if you have learned phase one now that is going to be a startup star starting thing, all the dots will be connected in phase two and once after four months you'll be able to generate or you'll be able to develop your agent on your own. Okay.
+1:59:52 : Sudarshan Testleaf : So that's.
+1:59:53 : Vijaya Lakshminarasimhan : One question, what sort of expectation or prerequisite is there for the phase two? Is there any specific tools and anything that we are attending that?
+2:00:05 : Sudarshan Testleaf : Questions are required. Installations are required, that's it. Okay. Apart from installation.
+2:00:11 : Vijaya Lakshminarasimhan : So nothing that we need to.
+2:00:14 : Sudarshan Testleaf : Yeah, go ahead, go ahead. I'll answer your question. Go ahead.
+2:00:18 : Vijaya Lakshminarasimhan : Anything specific that we are supposed to know is what I was just wanting to know from.
+2:00:24 : Sudarshan Testleaf : And Nothing like.
+2:00:25 : Vijaya Lakshminarasimhan : The clinical.
+2:00:28 : Sudarshan Testleaf : Thank you.
+2:00:30 : Sudarshan Testleaf : Point. So apart from that, the tools installation and other things, one more thing is required.
+2:00:37 : Sudarshan Testleaf : Attend all the sessions. Please be attentive in these sessions follow the assignments, do that. We are here to help you. That would be useful for you. With the panamatum board.
+2:00:47 : Sachin Korgaonkar : Okay.
+2:00:49 : Sudarshan Testleaf : Yes, there will be a lot of white coding, we'll be learning with best practices and there will be a lot of white coding in phase two.
+2:00:57 : Sudarshan Testleaf : Is, please proceed with your patient.
+2:01:04 : Vijaya Lakshminarasimhan : So just for the phase two, is there any other batch that is running or.
+2:01:09 : Vijaya Lakshminarasimhan : The timing for the there is only one batch which is runs from nine.
+2:01:13 : Sudarshan Testleaf : Getting it immediately we are starting it immediately right now. That is by next week itself we are starting. Yeah.
+2:01:19 : Vijaya Lakshminarasimhan : Timing.
+2:01:22 : Vijaya Lakshminarasimhan : Thank you.
+2:01:24 : Sudarshan Testleaf : Okay, sure. Can we also learn to create a agent connecting with databases run and back in test? So that can be done with the MCP. Once you're knowing MCP, you'll get an idea Kishore. Okay, well.
+2:01:38 : Sudarshan Testleaf : That's quite possible.
+2:01:42 : Sudarshan Testleaf : Yes Sachin, please go ahead Sachin.
+2:01:46 : Sachin Korgaonkar : In the demo you have shown right now, it is like is it specific to playwright or we can use for selenium or other two like for API testing? So.
+2:01:55 : Sudarshan Testleaf : This is specific to play, right? We have returned this no code local automation. Okay.
+2:02:01 : Sachin Korgaonkar : Then it for Selenium or like. So.
+2:02:05 : Sudarshan Testleaf : Here we have used player item CP, the problem is serenium MCP is not that much good. So what you can do is once after learning this, we'll be giving you this playwright code. Once after learning and practicing, what I will suggest to you is you can just convert this playwright code to Selenium.
+2:02:31 : Sudarshan Testleaf : So MCP stands for your model context protocol.
+2:02:37 : Sudarshan Testleaf : Planning that in detail. Right now number yes, Punima, please go ahead with your questions.
+2:02:51 : Sudarshan Testleaf : So.
+2:02:53 : Sudarshan Testleaf : One second one second Prabaga, no code is already there in the company, if you want to build a self healing framework, is it possible to tell MCP landship? See self healing, you have to check, are you using play rate now already they are giving the agents? You can go with those agents killer agent.
+2:03:13 : Sudarshan Testleaf : Any other way to leverage rag without MCP? The first one we saw, the rag is without using MCP only.
+2:03:21 : Sudarshan Testleaf : Next one what we saw with play rate is with MCP play rate MCP we have done that. It's all organization allowed using MCP, most of the organization they are allowing it.
+2:03:36 : Sai Kiran : These are not allowed in my organization, so to kind of generate the scripts automatically apart from MCP we do, do we have any, anything else.
+2:03:47 : Sudarshan Testleaf : So in that case, if you don't have any MCP kind of stuff, you have to go with template based LLM or fine tuning. Okay.
+2:03:57 : Sai Kiran : Okay.
+2:04:00 : Prabhakar P : So Sudashan, this is so I have two questions, ok. First one I heard from my supervisor there are two things. One is grad and gafrack. So what is the main difference between that one?
+2:04:15 : Prabhakar P : Graphrat. So.
+2:04:18 : Sudarshan Testleaf : It's all, types of different types of rack. At this point I don't want to tell that Prabagan if you're moving on first, we want to learn what is. Okay, for knowing that then you can just see what is crafter, ok? Okay.
+2:04:34 : Prabhakar P : So second question is I'm from no coding background, ok. So the still now where we did for basics only from where giving the prompt in VS code the appropriate.
+2:04:48 : Prabhakar P : Values are appropriate assignments we have completed. So in phase two, whether I can able to understand the deep learning on how this code is generated or I can able to identify the generated code works fine without any issues or those type of stuff can be added.
+2:05:07 : Sudarshan Testleaf : Once you are proficient with core pilot, that is quite possible. So that is generating code alone with copilot doesn't give you many things. You have to analyze the code at least using the ask mode and other things. For that only, the phase one itself I told go with analysis first, at least get an understand, get the summary, then mo.
+2:05:28 : Sudarshan Testleaf : So hundred if you ask me, all implementation, what we are going to do in phase two is it is purely going to be with your whiteboarding. Once learning the core pilot best practices, we'll be having a practice session where you will whiteboard and then you'll be just creating the agent. Okay.
+2:05:50 : Sudarshan Testleaf : Yes Sarah, attending the corporate best practices would be an add on for you. You can attend that.
+2:05:58 : Sudarshan Testleaf : Thank you. Closing about two things for phase two. So you can give a brief on what is the difference between rag and MCP. So I'll just give you a thing Rag is nothing but in order to provide the context, we are giving the vector database, that is what I told you Rubini, the test cases and other user stories that will be provided as a context to your llm.
+2:06:19 : Sudarshan Testleaf : When it comes to MCP in general MCP is nothing but a plugin. What I can tell you is in order to connect your agent and LLM we are using the MCP here to connect to any resources with LLM. So how I can tell you that is, so here when it comes to MCP, predominantly, we are going to use.
+2:06:39 : Sudarshan Testleaf : That is LLM for generation for that is this script which is generated by a playwrators done with the llm. So in order to connect my agent with the LLM I'm just going and using my playwright MCP, and you can also do all those things, the same MCP also comes with predefined set of tools. When it comes to play rate MCP, it comes with some predefined set of tools.
+2:06:59 : Sudarshan Testleaf : So you don't want to write any specific code here. Using the plugin play play, you are just going to plug it and connect to the LLM for generation. That is what your MCP is.
+2:07:11 : Sudarshan Testleaf : For better understanding of it, any learnings are available, please, please in the phase two, you just come you will be learning that other than I will also.
+2:07:19 : Sudarshan Testleaf : Syria. Two of my colleagues are joined to planning to join phase two, is it mandatory to complete phase one? Yes. Without phase one, if they are joining phase sooner, that is not a proper process at all. First two point I will tell them not to join at all. Phase one is mandat.
+2:07:39 : Sudarshan Testleaf : And that basics is mandatory mandatory. People say that I know the basics and they will start, but still when you're coming with the practice and other things, once you are moving on with the phase one, there will be struggling. So please Avinash tell them clearly that phase one is mandatory. Sure.
+2:07:58 : Poornima G : The very true Shanna I wanted to just add one point here. I have already gone through the concepts but you have talked many new things in the.
+2:08:10 : Poornima G : In phase one course and I've learnt many new things apart from the concepts I have learned theoretically, right? There are many topics that have been covered.
+2:08:23 : Poornima G : Yeah, go ahead.
+2:08:25 : Sudarshan Testleaf : No, no, no, please go ahead.
+2:08:27 : Poornima G : My question is regarding the Mongo database. So when we already are using the Mongo database, right, for the streaming data that we are getting, so do we need any access or permission to upload the test cases as part of rag or how it works?
+2:08:44 : Sudarshan Testleaf : The Permission first, we need the DB credential. It is similar to the SQL database, but going for a vector search all the DB credentials and other things are required. Once after having that and proper permission, you will be able to ingest that into the Mongo database. Okay.
+2:09:04 : Sudarshan Testleaf : See the permissions are required.
+2:09:08 : Poornima G : I will be access but I'm not sure if I will in broad it is read only but in lower environments we can still I'm not sure if I will be able to upload the test cases.
+2:09:20 : Sudarshan Testleaf : The Main thing, right? You should have right access.
+2:09:28 : Sudarshan Testleaf : Testing environment it is that that is fine. You can just implement and proceed further, right? Yeah.
+2:09:35 : Sudarshan Testleaf : Yeah Fine.
+2:09:38 : Nanda : But how is the latency of the MongoDB based on your experience at somewhat better or if you load more test cases than performance impacted?
+2:09:48 : Sudarshan Testleaf : So you'll be seeing that.
+2:09:51 : Sudarshan Testleaf : So we have MongoDB free version is giving around one GB three and moreover when going into this compared now the search is pretty much fast. Okay. Okay.
+2:10:03 : Nanda : So, can we combine both these things rag as well as the fine tuning.
+2:10:11 : Sudarshan Testleaf : That is what, what is the use case based on which you can go? Why I should go for both rack as fine tuning.
+2:10:17 : Sudarshan Testleaf : The problem use case where it should go for both. See I clearly told you what are the use cases. Okay well.
+2:10:25 : Sudarshan Testleaf : You should decide with which one you should go for fine tuning and which one you should go for rack or rack plus fine tuning. There is a they are calling that as raft rag and fine tuning.
+2:10:37 : Sudarshan Testleaf : Okay ok.
+2:10:40 : Sudarshan Testleaf : This, please go ahead Vamsi. Yeah.
+2:10:44 : Vamsi K Saraswathi : Solution so we are using Amazon Kilo in my company, so we are also planning to integrate Bitbucket the confluence, Jira into the MCP and stuff. So my question is by end of this second phase two, will I be in a position to create autonomous agents and other things and do the automation around it.
+2:11:02 : Sudarshan Testleaf : Previous.
+2:11:06 : Sudarshan Testleaf : Any more content that you will be covering in class today or just question and answers for the rest of the class? So rainwa that much interested to leave the class session, right? See, I'll just go with the recap next and then I'll just move on with the knowledge check that will be conducted by Prabhav. Please wait I'll just close it by twelve, ok?
+2:11:28 : Renuka Selvaraj : No, it it's early morning for me Sudash and I'm joining from UK, so I was just wondering if it is only question and answers then I can drop off.
+2:11:35 : Sudarshan Testleaf : That is for the problem I understand that is your early morning but still I'm some other points. You might miss that I told you clearly like I'll be just stopping the bitward itself, right?
+2:11:49 : Renuka Selvaraj : So I understand.
+2:11:49 : Sudarshan Testleaf : That's.
+2:11:50 : Renuka Selvaraj : Confirmed yeah.
+2:11:51 : Sudarshan Testleaf : No problem. We are just going with the knowledge check and I'll just I'll be just giving you a quick recap. That's it.
+2:12:00 : Sudarshan Testleaf : Fine. Yes, Nadine, please go ahead Nadim, the questions.
+2:12:05 : Nadeem GM : The answer. Currently I'm working on in my office, currently I'm working on to ready the dashboard for the test case result.
+2:12:17 : Nadeem GM : Currently it's supposed to show when I click a particular test case.
+2:12:23 : Nadeem GM : It elaborate where the script particularly failed but the thing is in a white coding.
+2:12:31 : Nadeem GM : I, it stuck I think.
+2:12:34 : Nadeem GM : It didn't proceed further.
+2:12:37 : Nadeem GM : Ah.
+2:12:39 : Nadeem GM : And the clickpond repo on the where you mean the thermo and then ah correct information.
+2:12:50 : Nadeem GM : Sudarshan.
+2:12:51 : Sudarshan Testleaf : So the predominant problem first and foremost problem here is when you're going for generating the tested results now on the test results alone is displayed in the dashboard, Correct.
+2:13:03 : Nadeem GM : Our test the result on the other one that click on dropper in detail on the particular test case on the cardinal other on the XML today. Now under the readable format of the.
+2:13:19 : Sudarshan Testleaf : Pilot level in a good thing what give a given co pilot context a good thing la, before that.
+2:13:28 : Sudarshan Testleaf : Console or checkpoint, what are the API calls are going and what are the things we are doing? Did you check that?
+2:13:37 : Nadeem GM : I don't care to check other screenshot in the feedback.
+2:13:40 : Sudarshan Testleaf : Screenshots see here, you have to understand one thing. APA when they in a request for the responsible.
+2:13:47 : Sudarshan Testleaf : What is your intent into the player is for technical good thing now.
+2:13:52 : Nadeem GM : I'm sorry, I will try to.
+2:13:56 : Sudarshan Testleaf : Capturing.
+2:14:03 : Sudarshan Testleaf : Much learning in week four, so.
+2:14:06 : Sudarshan Testleaf : So this is what the content is with the four, so we are fine tuning is done.
+2:14:17 : Sudarshan Testleaf : It is not about wasting our CMR, that is I can understand your point of view is like it is wasting hours for you, but others manyone came to know what other things that are there in drag and play rate and other things. So the beautiffers. So guys, are you feeling comfortable or ok with the things what you're going to learn and what we are telling right now?
+2:14:40 : Hema Chandra Mohan : Sudashan, my concern is like all the content can be covered first and then the questions can be taken later because.
+2:14:47 : Sudarshan Testleaf : Long coverage, yeah. That is what i'm telling you I took the hyper parameters clearly and I'm just going I'll just given you the roadmap for what we are just going to do on phase two. People want to understand what is. You know, fine tuning that they are having many queries, the content of fine tuning hyper parameters is covered. And I told you that.
+2:15:08 : Sudarshan Testleaf : I'm just going to have a quick recap from week one to week four because knowledge check should be there at least. Once after that we'll be having a knowledge questions for twenty five to a knowledge check with twenty five questions. That will not be recorded.
+2:15:25 : Sudarshan Testleaf : So going with the only content under that is that is completed, that is what I.
+2:15:29 : Hema Chandra Mohan : Not about like not like that, right? So, maybe.
+2:15:33 : Sudarshan Testleaf : I'm telling you clearly because you're saying that some hours are wasted now, I really understand in your perspective in your point if you're feeling that it is wasted, ok. But you can see others. So I can't go with one or two people's views alone. I have to check for all the others. Anyways, that has been taken into account hema. The contents are completed, we are going to have the knowledge check.
+2:15:53 : Sudarshan Testleaf : And quick recap, ok?
+2:15:58 : Hema Chandra Mohan : There's still I'm not convinced with the answer Sudarshan, maybe we can take it offline. There are certain ways we can handle this so that everybody is interested in the session, right? So, so certain people.
+2:16:12 : Hema Chandra Mohan : It matters the time matters for everybody just because everybody need to have their questions. I cannot waste my time, time matters for me, right? So yeah, we can take it offline, but I'm still not convinced with the answers. Yeah. Okay, sorry to say that because yesterday also it wasn't that effective for me.
+2:16:33 : Hema Chandra Mohan : Absolutely I have given all my transparent feedback in the past session. So also, but yesterday I didn't feel it is very effective and today as well it is not that many content, ok? Which could have been shared in a few one or two hours, it could have been winded up and then the questions can be clarified, provided it, see.
+2:16:52 : Hema Chandra Mohan : Certain things you are repeating over and over again. That distracts my focus, correct? When there are so many things held up for me, that distracts, ok? So those questions can be handled in, different ways. So yeah, we can take it offline, I can give you suggestions as well, but.
+2:17:10 : Sudarshan Testleaf : Yeah.
+2:17:10 : Hema Chandra Mohan : Should be, addressed. That's.
+2:17:13 : Sudarshan Testleaf : Suggestions in the form, that is fine, ok.
+2:17:15 : Hema Chandra Mohan : Definitely yes yes. I will do.
+2:17:16 : Sudarshan Testleaf : And thanks for your honest feedback. Thank you. Yeah.
+2:17:20 : Sudarshan Testleaf : Fine. So anyways guys yes, I'll answer your questions who has any please go ahead Suhasi.
+2:17:29 : Suhasini : Yes Michelle, so as we understand, you said would you please.
+2:17:35 : Suhasini : Sources from which will retrieve data, right? So.
+2:17:40 : Suhasini : What, what other sources can retrieve data from.
+2:17:43 : Sudarshan Testleaf : There are different databases similar to your relational database, we have MSSQL server, MySQL oracle. We have different database. Once you are into the rack I'll just tell you what are the different databases available. That is not only.
+2:17:59 : Sudarshan Testleaf : Resource yes. Please go ahead.
+2:18:05 : ChinnaBabu : Hi Sudashan, so this phase one is completed now. So if any of the class after watching recording, if you do not understand, can we attend the other batch also like those classes?
+2:18:18 : Sudarshan Testleaf : No, no, no. What you can do is just watch the recordings. If not you can just connect with us, get it resolved. You're not giving that option to attend to the other batches, ok?
+2:18:31 : ChinnaBabu : Okay, ok, got it. Thank you.
+2:18:37 : Sudarshan Testleaf : Yes yes I can please go ahead.
+2:18:41 : Sai Kiran : Yeah, sure. So, so to give some idea like I basically come from a business background Sean, like, kind of a BA I work most of the times and partially into testing. So I wanted to continue in this testing domain going forward along with BA activities. So for that reason, I'm trying to learn.
+2:19:01 : Sai Kiran : This automation and then all these things. So I just came, I just thought like we could create a sheet or some group where we can share the ideas like all of us like most of us are in the same automation space and then working so that's what I get to know. So, so if they can share like in, in this domain, like in this.
+2:19:22 : Sai Kiran : Testing domain, what all areas, what are the automations we are doing using these agents and all so that it will help people like me to understand more that that's what I feel. So.
+2:19:32 : Sudarshan Testleaf : Whatever you're telling us right cyclean, we are having that thing because when you are moving on to phase two, what we will do is we'll be just getting your hackathon ideas. All the hackathon ideas will be taken and you will be grouped into team so that say for example one twenty members when the ten dinner group one now you'll be having twelve now, you'll be get all the ideas will be listed out.
+2:19:53 : Sudarshan Testleaf : So you can get more ideas. Okay what and if you are involved in a team, you can just involved with them and you can proceed with your ideas also.
+2:20:01 : Sai Kiran : Sure.
+2:20:02 : Sudarshan Testleaf : In phase two we are doing that.
+2:20:04 : Sai Kiran : And also.
+2:20:07 : Sai Kiran : So I have a bit of, hands on on the Selenium as well, but it's been a while since my priority like majority of work is into the requirements and discussions with business only. So is it possible to kind of arrange or give me some recording access so that I can just refer the framework part like if if I am awa.
+2:20:27 : Sai Kiran : The framework that I think I can develop the scripts for using this.
+2:20:31 : Sudarshan Testleaf : Check on this, we have to check on this. Just connect offline with the guide you, not here, ok?
+2:20:37 : Sai Kiran : Yeah, sure.
+2:20:39 : Sudarshan Testleaf : Fine guys, please please once and again our period discussion regarding she gave me feedback, I took that ok no problem please please don't take this as a conversation in chat.
+2:20:53 : Sudarshan Testleaf : Don't, don't take this as a big deal, ok? So.
+2:20:58 : Dilip : Came back. Yes, it is not a counter questions and all.
+2:21:04 : Sudarshan Testleaf : Understood, understood. Just leave that please.
+2:21:09 : Sudarshan Testleaf : I'm not just controlling you, but let's let's give the conversation Leave that conversation, ok? Well, she told she just gave me the feedback and I just took that no problem. Okay, let's see that in the upcoming classes, ok?
+2:21:23 : Sudarshan Testleaf : So all feedback should be addressed. So don't make it here in the chat. See, ok. What we can do is I'll just pause the recording. I'll just send the feedback form in the WhatsApp group or prabag that you just send the feedback in the WhatsApp.
+2:21:41 : Sudarshan Testleaf : And here you send that feedback form, you can fill the feedback form after that you can just directly go for a knowledge check. You'll be having twenty five questions for your knowledge check, you can just go for a knowledge check and then we can just find them, ok? Just take another two or three minutes to fill up your feedback form and then we can just move on.
+2:22:03 : Prabakaran TestLeaf : Team form is shared, can you take a minute and fill the form.
+2:22:52 : Sudarshan Testleaf : Mute meanwhile, if you have any queries you can ask me.
+2:23:00 : Sandeep : I have one query Alina this is not technical. So, someone said like there is some session by Babu related to copilot. So do we need to separate the register for that or will we be getting more.
+2:23:17 : Sudarshan Testleaf : Like you can go for the session before that, if you are understanding what a scope pilot in phase two, that would be fine. You can learn that and then you can move on with the session you can get more idea.
+2:23:36 : Sudarshan Testleaf : If you want, you can just start on that webinar also, that's not a problem.
+2:23:44 : Sandeep : Okay, thank you.
+2:23:46 : Sandeep : Thank you.
+2:23:55 : Sudarshan Testleaf : Any other questions.
+2:23:58 : Sudarshan Testleaf : So go on hesitate to ask me questions. Yeah.
+2:24:02 : Sai Kiran : General question from like let's say every organization have some license for a particular llm, right? But in the market we have a lot many. So like you during the hands on and the day to day work, so we'll be working on one LLM like whatever the company allow.
+2:24:22 : Sai Kiran : But going forward, will there be like maybe during a company shift or something like that in the future? So, and the company follows the other, other llmiss like would there be any difference in relating the content or or do we have to consider exploring that model again and then coming back and implementing it?
+2:24:43 : Sudarshan Testleaf : The two points here. The implementation that is ok. The purpose for which you're using the LLM, ok? Say for example, one of our client, they didn't use any of the.
+2:24:55 : Sudarshan Testleaf : Publics. What they did is they were using when they are deploying Quin in their own GPU and they're using that. So here, when you switch over from company to company or project to project, the concept behind the LLM remains same, but model you have to understand the models capacity and other things. Say for example, GPD five point four it has more reason.
+2:25:16 : Sudarshan Testleaf : Than other models. So you should know that comparison and recently Germany has released one model which is which is a multimodal. That's supports all the images texts and other things. Likewise, you should know the capacity of the model.
+2:25:30 : Sudarshan Testleaf : If you're knowing that that is pretty much enough. See, I can give you a simple example. If you are in a automation celenium or play rate. So play rate version on the older version will be having some features. If you're moving on to new version now, it has some features which you have to update, correct? Likewise, if you're trying to the model also, just get updated with the version.
+2:25:51 : Sudarshan Testleaf : And also predominantly see how the model works, what are the API keys and other thing API deployment and other things in within the organization or organization to organization that differs. Those things you have to know where to implement in which part of the AP, in which part or which file the AP is called. We're knowing that that would be pretty much enough, ok.
+2:26:11 : Sudarshan Testleaf : Okay.
+2:26:12 : Sai Kiran : Okay. And also like let's say if the company is giving access to multiple models and.
+2:26:20 : Sai Kiran : We are kind of joined in between. So where using copilot or something the already prompting or the framework or this test case automatic agents are already in place. So now if I want to, if I feel like I feel more valid using cloud and I have cloud access, like can I.
+2:26:40 : Sai Kiran : Pick the cloud model, on the existing copilot implementation. So will that be suggestible or.
+2:26:50 : Sudarshan Testleaf : Organization whatever they're following, you have to follow that. Correct.
+2:26:54 : Sai Kiran : Okay.
+2:26:56 : Sudarshan Testleaf : What is the predominant thing. So this is like I'll tell you an example. You are proficient with the ADO in all the test management, but your organization is asking you to use the x rays another thing. So at that point, you have to add it to the organization, right? Or your personal learning, you can do that. And you can also suggest.
+2:27:14 : Sudarshan Testleaf : Saying that when I'm using cloud code that is better than a core pilot can we proceed with that? One more thing if you are allowing in your organization to use that now you can proceed. It's all based on the rules that is followed in the organization, ok?
+2:27:34 : Sudarshan Testleaf : Yes Kamali, please go ahead Kamali.
+2:27:38 : Kamali Rathnam : Your suggestion, can we follow the same set of procedures for AP test case generation, right? We can follow the same thing steps and same model selection and all the things what we are following for.
+2:27:52 : Kamali Rathnam : UI automation, we can follow the same process of procedures for AP automation, right?
+2:27:58 : Sudarshan Testleaf : Yes.
+2:27:59 : Kamali Rathnam : Okay, ok.
+2:28:05 : Kamali Rathnam : And that's it.
+2:28:07 : Sudarshan Testleaf : Fine.
+2:28:10 : Sudarshan Testleaf : Please go ahead Sampak, after answering your question, you can just move on with the knowledge check.
+2:28:15 : Sudarshan Testleaf : Just taking us through the knowledge check.
+2:28:18 : Champak Bakthavachalam : Yeah. Hi.
+2:28:22 : Champak Bakthavachalam : To, to get started, right? In, in every organization from scratch for this implementation, right? So we need, we will be needing API key and some some details. Do we have any template for anybody like who is going to start from scratch or who is going to start from like in between somewhere.
+2:28:41 : Champak Bakthavachalam : Okay, do we have any template? What other questions do we, do we need to ask with the.
+2:28:46 : Champak Bakthavachalam : Management or somebody else.
+2:28:49 : Sudarshan Testleaf : It's not a general template, but I gave you all the details what is required. You need.
+2:28:54 : Champak Bakthavachalam : Yeah I agreed it's bits and bits here and there like API key we have to ask them a few more things like you you have given that the extression first we have to check the whether that is acceptable by our organization or else is there any other similar type of thing is that so like that any at least any not template just.
+2:29:14 : Champak Bakthavachalam : Like one one type of artifacts so that we can, for example, if I'm moving to some other ok like testing somewhere, ok, initially I can initiate a mail requesting the team this are available or not, if yes, please share or else I will I have the tool with me. Can I bring it up?
+2:29:32 : Sudarshan Testleaf : That is purely based on your requirement, first point number one and also that comes from your learning. So here if I'm going for a normal LLM based application, what are the things which is needed for me? If at all I'm which test management tool I'm just going to use, I need those APs for test management tools, point number one and APA keys and point number two, which.
+2:29:53 : Sudarshan Testleaf : I'm just going to use LLM and LLM keys.
+2:29:57 : Sudarshan Testleaf : Okay well if I'm going for ragna, I want the rag details. So I can't say that this is the same template is followed across. The templates might, maybe different from but somewhere learning you can just list down the things and you can send it. Okay what?
+2:30:13 : Champak Bakthavachalam : Okay, so Shananda just one more question like so from when we can start exploring the opportunities from which week Cause currently.
+2:30:26 : Sudarshan Testleaf : Please focus on your implementation when you're moving forward, I'll be just telling you on that, ok?
+2:30:30 : Champak Bakthavachalam : So, ok. Yeah. Thanks. Okay.
+2:30:34 : Sudarshan Testleaf : Case this is already done. Okay TTS Arabic model that is for converting your sound, we have already seen that for text to audio. This is also a text to audio model I suppose. Okay.
+2:30:49 : Sudarshan Testleaf : Yes Pavitra go ahead. I'll just finish off with Youthran and then move on yes, please go ahead.
+2:30:55 : Pavithran : Yeah today's topic. So I want to ask a general question. So regarding since I'm working in incidents industry, so for example I have been covering all the test cases and then my application is synced with the third parties applications like Salesforce and.
+2:31:16 : Pavithran : DB, so with respect to automation, so in order to.
+2:31:22 : Sudarshan Testleaf : This is sorry to interrupt you to your question. Just connect to this offline. We can discuss on detail because I need some detailed information. So we can connect offline, ok?
+2:31:34 : Pavithran : Okay.
+2:31:35 : Sudarshan Testleaf : Take it offline.
+2:31:40 : Sudarshan Testleaf : Prabhav, you can just go with the instructions for the quiz. Just pass the recording.
+2:31:48 : Sudarshan Testleaf : You guys will be having some twenty five questions. So you should log on to your APA dot com and you have to proceed with that. So Prabaga will be giving you the instructions, you can proceed further, ok?
+2:32:02 : Prabakaran TestLeaf : Position when I share my screen.
+2:32:10 : Sudarshan Testleaf : The first on the just tell the steps, the entire steps, then you paid our testing dot com once after all are registering, you can just start the quiz.
+2:32:21 : Prabakaran TestLeaf : Team login, ok, I'll just go and login once I'll show you, ok.
+2:32:29 : Prabakaran TestLeaf : Okay login into the leaf account, ok, the flat from dot com I'll share you anyway platform dot testliff dot com. Once you logged in, ok, let me sign in.
+2:32:50 : Prabakaran TestLeaf : Hello.
+2:33:02 : Prabakaran TestLeaf : Okay once he logged in, just expand the side panel, ok? You'll be getting this board option, ok? Whisperboard option. So here you have to enter the quiz key, quiz key I'll share you the quiz key and enter and submit then you will be joining the quiz, ok? So after that I'll just present the question one by one. The question will be displayed to your displayed to your.
+2:33:22 : Prabakaran TestLeaf : In the website, then you can answer, ok? Every question will have a thirty seconds of time, ok? Within thirty seconds you have to answer the question. Unlike whoever has answering the first and correct answer will be getting the more code. So the scoreboard will be there, so each totally twenty five questions we will be displaying, so each five questions, every five questions we will check this core board.
+2:33:41 : Prabakaran TestLeaf : Whoever is topping the table. So you have to answer the question fastly and correctly, ok? Because most of the members answer the same question correctly, but whoever is answering the first within thirty seconds, those will be getting the highest score, ok? So this is the one. I'll just share you the code, ok? Just log in into platform dot testif dot com. Then go to this board I'll share you the.
+2:34:02 : Prabakaran TestLeaf : Now you can enter, ok? I'll share it in the chat now. Just give me a minute let me stop it now.
+2:34:17 : Prabakaran TestLeaf : Okay, I just shared in the WhatsApp.
+2:34:28 : Prabakaran TestLeaf : Also chat I have shared it. We'll take other like two more minutes to log in and join the quiz. So once we once.
+2:34:36 : Praveen Kumar : The same questions expired.
+2:34:38 : Srinivasan Varatharaj : The expand. So.
+2:34:40 : Naveen Kumar C : The same form.
+2:34:40 : Shivananda Tipparay Subanappagol : Getting expired.
+2:34:42 : Praveen Kumar : Expired quiz this expired?
+2:34:44 : Prabakaran TestLeaf : Okay, one minute twelve minute.
+2:34:49 : Prabakaran TestLeaf : Let me start the session.
+2:34:55 : Prabakaran TestLeaf : Okay, now retry again.
+2:34:56 : Sachin Korgaonkar : It's working now. Yeah.
+2:34:59 : Praveen Kumar : Yes yes, it's working yeah.
+2:35:05 : Praveen Kumar : So we.
+2:35:05 : Prabakaran TestLeaf : One like one or eight members, so sixty seven seventy members have joined. Please join soon. We'll take other one or two minutes, ok? Start.
+2:35:19 : Prabakaran TestLeaf : I just share the question, I'll just share a screen and show the question, but don't look at here, look at your screen and answer, ok? Anyway, so seventy six, we have other thirty members to join. Please join soon.
+2:35:36 : Sachin Korgaonkar : If you're answering this board only, right? Yeah.
+2:35:39 : Prabakaran TestLeaf : Not only same same. Once you submit the quiz, I'll present the question from here, ok, from my admin ID, the question will be displayed on your screen. You have to look at your screen, you have to answer, ok?
+2:35:48 : Parvathy : Cisco objective.
+2:35:50 : Prabakaran TestLeaf : It's in MC key question yes.
+2:35:53 : Praveen Kumar : It's not displayed it, right?
+2:35:55 : Prabakaran TestLeaf : No I have not presented it. I'm waiting for the for all to join. Eighty eight members still not joined. We are the twenty members. Please join, we'll take other one more minute, not much time, ok? We'll just.
+2:36:07 : Prabakaran TestLeaf : We'll.
+2:36:16 : Prabakaran TestLeaf : Question properly and then answer some questions will be like all two or three answers will be similar to you, so don't get confused, but answer try to answer fastly, ok? Just a knowledge check, ok? Whichever the topic you have a strong knowledge whichever topic like you want to brush up, ok? That we will check, you can check your own knowledge, that's it. For entire four weeks.
+2:36:34 : Nanda : Radio pretend one option we get selected or it has a checkbox to select multiple.
+2:36:39 : Prabakaran TestLeaf : No, no, only one option, only one option.
+2:36:45 : Prabakaran TestLeaf : Okay ninety members joined so we have other like fifteen plus members. Yes, these others are waiting, please join soon. Okay eleven forty two will start anyway, ok? Because others are waiting.
+2:36:59 : srikanth : With this social dashboard I've not able to proceed further.
+2:37:04 : Prabakaran TestLeaf : No, no, no.
+2:37:06 : Prabakaran TestLeaf : Site Expand it. Site will get a quiz option, third one.
+2:37:11 : srikanth : The one daily challenge you are asking?
+2:37:14 : Prabakaran TestLeaf : No, no left side side panel you are getting the option, right? Okay let me show you wait. Show you. Not in the social dashboard about that you'll have a crisp board option.
+2:37:25 : Prabakaran TestLeaf : Let me show you.
+2:37:31 : Prabakaran TestLeaf : Is visible. Just look at it here, expand the site panel, you will be getting quizz four. Once you log in, you will be directly taking into social dashboard, expand this, you'll be getting a quiz board, can you say this?
+2:37:43 : srikanth : Okay got it. Yeah.
+2:37:46 : Nanda : So.
+2:37:46 : Prabakaran TestLeaf : Eighty nine, so.
+2:37:56 : Prabakaran TestLeaf : Eleven forty three anyway, ok? Because we need other fifteen members but anyway, we wait for other thirty seconds forty, we'll start at eleven forty three sixty.
+2:38:06 : Prabakaran TestLeaf : Don't look at it here, ok? Look at your screen and answer, ok? And within thirty seconds you have to answer in case if you missed to answer the question, that will not be calculated, ok?
+2:38:18 : Prabakaran TestLeaf : Okay I'm going to start the quiz anyway, we have a ninety participants, ok? I'm going to start. Okay, so I'm going to proceed look at your screen and i'll set. Okay, the first question greedy search in LLM output generation selects. This is the first question. What is greedy search? So we have discussed with one.
+2:38:40 : Prabakaran TestLeaf : So we'll have a four option, anyone you have to select and submit, ok? You have to select the option and submit, ok. So most of you started answering good good. We have other eight more seconds, seven, within thirty seconds you have to answer I think like most of you not answered it, but please do it from the next question. So greedy search is the most likely word, ok? This is.
+2:38:59 : Prabakaran TestLeaf : So forty three members are answered correctly and twenty three members are wrong. Okay, this is what we are to brush up with ok. And ok I'm going to present the next question ok within thirty seconds try to answer.
+2:39:16 : Prabakaran TestLeaf : There's a token in LLM, so this is we have discussed a lot and today also like we have discussed this. So what is the token? Token is involving only one thing. So.
+2:39:30 : Prabakaran TestLeaf : Minutes everyone answered but good good.
+2:39:38 : Renuka Selvaraj : Yeah I can't find the submit button, is it just you select the option, is it?
+2:39:44 : Srinivasan Varatharaj : Yes.
+2:39:45 : Prabakaran TestLeaf : Select you'll be getting it.
+2:39:48 : Renuka Selvaraj : I'm not getting anything. Even last question that's like you know I selected but I couldn't find the sub sub submit option at all in my browser.
+2:39:55 : Pavithran : Yes, same here, yeah.
+2:39:56 : Mohan N : Yeah, for me also I selected but it's saying you are not answered for me.
+2:40:02 : Renuka Selvaraj : Yeah, I have the same issue.
+2:40:04 : Nanda : Already explain within thirty seconds we have to answer.
+2:40:08 : Mohan N : I answered it already.
+2:40:11 : Naveen Kumar C : Zoom out I think probably we'll get the submit better at the botto.
+2:40:15 : Sudarshan Testleaf : See, as one second.
+2:40:17 : Pavithran : Maybe.
+2:40:18 : Sudarshan Testleaf : Screens says this is sometimes this might not be.
+2:40:25 : Sudarshan Testleaf : And just minimize your browser and uncheck it, control minus or command minus and check it once.
+2:40:31 : Vignesh ramamoorthy : And just for the information, I'm using Chrome and I'm able to see the option. So just switch to Chrome.
+2:40:40 : Abinaya Prabakaran : Same with me I'm also using Chrome and I have no issues. I with Chrome then.
+2:40:46 : Prabakaran TestLeaf : This is worried.
+2:40:52 : Sudarshan Testleaf : It's also won't be any problem with the edge also.
+2:40:55 : Prabakaran TestLeaf : There are many problems just many ways of screen, just minimize.
+2:40:57 : Suhasini : Yeah, I'm using Edge doesn't have any problem.
+2:41:01 : Renuka Selvaraj : Okay.
+2:41:06 : Prabakaran TestLeaf : Shall we go with the next one.
+2:41:10 : Baburaj Rao : Yeah.
+2:41:16 : Prabakaran TestLeaf : Okay, we'll go with the hard phone.
+2:41:21 : Prabakaran TestLeaf : Okay, the question is, why is defining a persona in a prompt import of a generated persona. So this and all we discussed in the second week, week two when you're saying about the prompt engineering, high spot framework. Why persona is important? That is what we discussed.
+2:41:43 : Kamali Rathnam : Zoom out in Chrome we can able to get the summit button.
+2:41:48 : Prabakaran TestLeaf : Thank you. Yeah, please.
+2:41:54 : Renuka Selvaraj : As well in Edge.
+2:41:56 : Prabakaran TestLeaf : Thank you, thank you. I hope like everyone is comfortable now. Okay.
+2:42:03 : Prabakaran TestLeaf : We'll move on with the other one. Okay, so.
+2:42:08 : Prabakaran TestLeaf : Which algorithm predicts numerical evaluation supervised learning. Numerical values. So this we discussed with the I can say an example it's a land prediction land rate and housing rate and all this. If you're able to recall, you will answer correctly what it could be. When numerical value prediction, right? The week one.
+2:42:30 : Prabakaran TestLeaf : Let's see like how many of you will answer correctly.
+2:42:34 : Nanda : I'm.
+2:42:35 : Prabakaran TestLeaf : Either one second to something.
+2:42:38 : Prabakaran TestLeaf : So obviously it's a linear regression algorithm, ok? So only seven members or goes wrong but fine. Okay, most of the answer correctly, good one, ok? When it comes to a numerical thing numerical value prediction, it's a linear regression algorithm, ok? We'll move on to the next one. Okay, this is the fifth question after this we'll see the leaderboard, ok?
+2:42:58 : Prabakaran TestLeaf : So what is the primary output of the Chrome extension based LLMF? Okay, last week we discussed about the extension, right? The code generator A code generator extension. So what are the things we have generated?
+2:43:12 : Prabakaran TestLeaf : We generated the any Jira tickets, obviously no, we are not generating any Jira tickets and all or any test report PDF format test report. So answer will be either one or two. So which one we'll see either one or two. So obviously it's a future file, so in extension like what I'm discussed page class we discussed.
+2:43:32 : Prabakaran TestLeaf : Future file we discussed, ok? So obviously the kukumar future file. So we are not discussed about JavaScript, the second option, twenty five members answered but please the extension we discussed about the primary future file and page class. Okay, so we'll see the data board now stopping the table.
+2:43:55 : Prabakaran TestLeaf : Because having this one, ok.
+2:44:05 : Prabakaran TestLeaf : Like we'll hold on this for a while because it is showing the, the screen is now, ok.
+2:44:11 : Prabakaran TestLeaf : Meeting share it again. One minute.
+2:44:34 : Srinivasan Varatharaj : Can you please keep me also.
+2:44:42 : Prabakaran TestLeaf : No like there is a issue with the leaderboard it seems ok we'll go with the other question, ok? Then we'll update you. Okay, I'm going to present the other one.
+2:44:52 : Prabakaran TestLeaf : Temperature used in ll.
+2:45:01 : Prabakaran TestLeaf : What is temperature and why it has been used.
+2:45:04 : Srinivasan Varatharaj : Hello.
+2:45:08 : Prabakaran TestLeaf : So what temperature we are not going to use to format the output, obviously the fourth option we can eliminate, ok? So token cost and all will not be reduced by the temperature. So third also we can eliminate. So obviously the second one because the control the randomness, ok? So we are discussed about the temperature, the range.
+2:45:26 : Prabakaran TestLeaf : Zero to two and for coding we can mention zero point one zero point two one for creativity, we use more temperature zero point eight more than that one after, so that our zero to two.
+2:45:38 : Prabakaran TestLeaf : The other one.
+2:45:42 : Prabakaran TestLeaf : Two about the fine tuned model.
+2:45:47 : Prabakaran TestLeaf : Until this week we discussed yesterday and today also.
+2:45:51 : Prabakaran TestLeaf : The four optional answer like which is true because obviously one is true, so other three would be a false one. It's a wrong statement about the fine tuning. When you go for a fine tuning, they are listening more obviously no because it is not.
+2:46:08 : Prabakaran TestLeaf : Text two image the fourth and that also we can eliminate, ok? Obviously the faster third one will be the correct answer. So.
+2:46:18 : Prabakaran TestLeaf : Members who are answered B you need to refresh, ok? Refresh on this, ok, we'll go with the other one.
+2:46:25 : Prabakaran TestLeaf : Okay, this and all we discussed yesterday and today the hyper parameter. What is the ideal count for fine tuning with less than hundred examples? Hopefully we will be getting hundred percent correct answer for this. What are the equal counts we have given yesterday when we are doing a fine tuning.
+2:46:40 : Srinivasan Varatharaj : Anyone.
+2:46:41 : Prabakaran TestLeaf : We discussed about three hyper parameter today, back size learning rate multiplier and it postponed. So what is the post count we have used it and why just if you remember, ok, you can answer correctly. So obviously it could be the third one, three to four.
+2:46:58 : Prabakaran TestLeaf : Hey Hopefully one is meeting members answered one and post all this actually three four to five to four, that is the correct answer. Okay.
+2:47:14 : Prabakaran TestLeaf : This question will see like how many will answer correctly because most of it will get confused. So.
+2:47:18 : Prabakaran TestLeaf : Next method is an example of unsupervised learning in recommended system.
+2:47:23 : Srinivasan Varatharaj : How we are.
+2:47:24 : Prabakaran TestLeaf : Just learning the system.
+2:47:29 : Prabakaran TestLeaf : What is learning so we can eliminate the option three. So press filtering, we can eliminate.
+2:47:33 : Srinivasan Varatharaj : Created.
+2:47:35 : Prabakaran TestLeaf : Regression or content based filtering or collaborative.
+2:47:39 : Prabakaran TestLeaf : Regression is not gonna come either content based or collaborative, which will not be expected. Okay.
+2:47:46 : Prabakaran TestLeaf : The fourth one would be the character answer because most of it will get the one and fourth ok.
+2:47:50 : Srinivasan Varatharaj : So.
+2:47:56 : Prabakaran TestLeaf : It wasn't good you please meet.
+2:48:05 : Prabakaran TestLeaf : To go with the ten question now.
+2:48:08 : Prabakaran TestLeaf : What LLM technique was used to convert down into test steps.
+2:48:13 : Prabakaran TestLeaf : Okay try to understand the question clearly.
+2:48:17 : Prabakaran TestLeaf : You're converting Dom into a test. So which means you're giving Dom to the LLM, that is the meaning, so what it could be the answer, either it's a prompt injection, obviously it is slow prompt injection it is not there. Either it's a zero shot or few short prompting. So if it's an.
+2:48:36 : Prabakaran TestLeaf : Example means obviously it is few short prompting.
+2:48:41 : Prabakaran TestLeaf : Yeah, so.
+2:48:43 : Prabakaran TestLeaf : Almost of the members are answered correctly rest and we'll go to the next one.
+2:48:51 : Prabakaran TestLeaf : Okay, what does it benefit of structured from it? Okay, why we have to write a prompt in a structured way? What is the benefit? That is the question actually.
+2:49:08 : Prabakaran TestLeaf : Model parameter, obviously no because model parameter will not be reduced when you're writing a structure to prompts, ok? Either it could be B or C second or third, either determinesting output or generation accuracy. Obviously the accuracy of the output generation accuracy, why? Because we write a detailed prompt and other thing the accuracy will.
+2:49:27 : Prabakaran TestLeaf : Will be good. So most of the answer correctly, ok?
+2:49:32 : Prabakaran TestLeaf : Move on to the next one.
+2:49:35 : Prabakaran TestLeaf : Okay, the prompt injection.
+2:49:42 : Prabakaran TestLeaf : What is the major risk of prompt injection?
+2:49:59 : Prabakaran TestLeaf : It's a slower execution or scripted errors obviously no. So prompt injection is to.
+2:50:08 : Prabakaran TestLeaf : Bypassing the things obviously the bypassing the safety. The third one will be the correct one. Okay, most of the answer correctly, good, ok? So I think like compared to the first few questions, that part is correct answer is getting interested, ok. We'll move on to the next one. Okay, topic parameters, controlling text generation, what.
+2:50:29 : Prabakaran TestLeaf : What is top P So we have discussed about the other parameters top P top P and all of the things. Just come down and answer. So first one, like set the maximum number of tokens in the output. Obviously maximum number of tokens we can have a max tokens max tokens, right? So we can eliminate the first one. So randomness, the third one.
+2:50:49 : Prabakaran TestLeaf : It is related to the I mean, before a few questions we discussed about temperature, so obviously it's a probability. Okay, seventy three members. So we'll see the probability, ok, the fourth and most of our.
+2:51:03 : Prabakaran TestLeaf : We'll move on to the.
+2:51:12 : Prabakaran TestLeaf : What is the reward functioning RLHF?
+2:51:18 : Prabakaran TestLeaf : Reward function.
+2:51:22 : Prabakaran TestLeaf : Reinforcement learning with the human feedback. So this we discussed with the example of pet, dog, and other things. So when you are giving rewards and penalty for the correct answer, we can give rewards and for the wrong answer we can give a penalty, ok? So what is the reward function? Obviously it could be the correctness and.
+2:51:40 : Prabakaran TestLeaf : Preference code. Yeah, second one. Okay.
+2:51:48 : Prabakaran TestLeaf : Most of the answer correctly move on to the next one.
+2:51:55 : Prabakaran TestLeaf : Yeah, so funny it's a feed forward neural networks. What is the main purpose of it and layers?
+2:52:01 : Prabakaran TestLeaf : Why it is required, the neural network because we discussed with the GPT model example also the reason model have a more neural the old one has a less neural networks, so that all we discussed in the week one, ok?
+2:52:16 : Prabakaran TestLeaf : So it is storing the input values hidden layers. So obviously first it would not be, so second one would be the to learn complex pattern. So the will be helpful. Okay, so the second one will move on to the next one.
+2:52:37 : Prabakaran TestLeaf : Transformers. Okay, which component of transformers enables the context understanding.
+2:52:44 : Prabakaran TestLeaf : Okay, this question most of all get confused, which one could be either it could be FML feedback or it could be a embedding layer or self attention block or decoder block. Obviously we can eliminate two among these three, one, three and four, one of could be one could be a right answer. So just think an answer.
+2:53:04 : Prabakaran TestLeaf : Might be most lets see. Yes, expected ok obviously the self attention block, ok? Not the FFL or the place, ok? Okay fine. I'll move on to the other one. This seventeenth question we have other eight more questions to do. Okay, where your tok.
+2:53:25 : Prabakaran TestLeaf : Important in LLM? So we have seen about one of one more question about this token, what is token and other things. And why it is important tokens.
+2:53:38 : Prabakaran TestLeaf : So they define the network architecture obviously no the fourth we can eliminate.
+2:53:44 : Prabakaran TestLeaf : So model size, I don't think it's not relevant to this question so we can eliminate. So two or three that could be the correct one. So token, whenever we discussed about the token, the only one thing that comes to your mind is cost, obviously the second would be the answer ok whenever you discuss about token cost is the main thing when it.
+2:54:06 : Prabakaran TestLeaf : We want to question number eighteen, ok. Context window.
+2:54:17 : Prabakaran TestLeaf : Few of the members you may face it like last week when you're doing with the integration whiteboarding, you may have this issue a few other members context window and llmiss.
+2:54:29 : Prabakaran TestLeaf : What is context window? Training efforts is obviously it is not the fourth we can eliminate, ok? Usuals are relevant, so.
+2:54:39 : Prabakaran TestLeaf : Dom, so it is relevant ok prompt and less phones, ok, most of it, ok? It's a response length of the tokens, ok. The next one.
+2:54:52 : Prabakaran TestLeaf : It's like a comparison. What is the advantages of few short prompting over zero short?
+2:54:59 : Prabakaran TestLeaf : If you should prompties referred, what is the advantage? Zero short, we can go with that, ok? If you go with the few short obviously it will have a more token when you're an input token, that's a possibility, but obviously it's not an advantage, so we can eliminate first one. So when you're giving an example to the LLM, it will give you the.
+2:55:20 : Prabakaran TestLeaf : Better results, obviously we can go with the four improve accuracy, obviously, because without example, if you're asking anything the LM will response on this pre trained data, but if you're giving example, it's a few short prompting you will get a better response, so obviously it's a fourth one.
+2:55:36 : Prabakaran TestLeaf : Twenty percent.
+2:55:39 : Prabakaran TestLeaf : What file format is used for open a fine tuning.
+2:55:44 : Prabakaran TestLeaf : Okay, yesterday only we like we have seen about the fine tuning. What format we have used it.
+2:55:50 : Prabakaran TestLeaf : So we had given the data sets, ok, and then we have converted into a format. I think I hope like everyone should answer correct for this. Only one file format use we are not used to CSV, we are not used YAML file.
+2:56:05 : Prabakaran TestLeaf : So we have converted all ten plus data set into JSON, ok? So the fourth one will be the correct, ok.
+2:56:13 : Nanda : So.
+2:56:14 : Prabakaran TestLeaf : Yeah, the last five questions, ok? We'll finish it soon anyway.
+2:56:20 : Prabakaran TestLeaf : Fixed soon.
+2:56:22 : Prabakaran TestLeaf : Which of the following is the limitation of public llmiss in enterprise use, ok? Public LLM private llmiss we discussed the comparison of the first week itself we have discussed, ok? What is the limitations and what is the risk and all other things? Okay, they cannot support multilingual tasks, so obviously fourth one we can eliminate this it won't be.
+2:56:44 : Prabakaran TestLeaf : Limited scalability, they cannot process a lot better one or two.
+2:56:53 : Prabakaran TestLeaf : Obviously there is still be there publics and data exposure, ok? Because when you go with the private, that is ok, but public element data security, you need to take care, ok? That is the thing.
+2:57:06 : Prabakaran TestLeaf : Rock.
+2:57:08 : Prabakaran TestLeaf : What is rock and primarily known for because we have used it block last year, I mean last week used and second week you started last week classes we have used clock. When you are using a user story test case and extension also. Then APIs.
+2:57:27 : Prabakaran TestLeaf : What is the drop? We are discussed about block volumer, everything. So.
+2:57:37 : Prabakaran TestLeaf : It's in hardware softwares, ok. Almost. So the other one. Okay, next question is about the.
+2:57:49 : Prabakaran TestLeaf : What is the primary purpose of.
+2:57:55 : Prabakaran TestLeaf : Okay if you know our difference between the groc and you will be answered correctly. So how groc will be there and how volama can be deployed in your system?
+2:58:09 : Prabakaran TestLeaf : Large model obviously first one person will not be the right answer. It's not replacing GPA third one we can eliminate. Second or fourth. Obviously can be running your local. It's a local deployment, ok? It's not block will be a cloud.
+2:58:28 : Prabakaran TestLeaf : Okay again one more question for fine tuning. Which tool validates the open a fine tune JSON L format.
+2:58:37 : Prabakaran TestLeaf : So we have discussed only one thing, obviously, everyone should answer correctly.
+2:58:47 : Sudarshan Testleaf : Think an answer about this.
+2:58:49 : Sudarshan Testleaf : Weren't discussed, can be formatted that is switched to validates opening.
+2:58:58 : Prabakaran TestLeaf : Discussed about the TikTok and JQ and also it's an open. Okay postman also, ok, fine. Because what happen is the only thing, ok, the final question.
+2:59:14 : Prabakaran TestLeaf : What is the purpose of vector embeddings? Okay, this we will see deeper into when you go for a phase two, but like we are discussed it on first week, ok? The embeddings and other things. Why embeddings is used? What is the purpose? To convert text into images to compress, second one we can eliminate because it's not compressing with.
+2:59:35 : Prabakaran TestLeaf : Files to generate random numbers bandwidth text and image, obviously not only thing, first one also we can either three or four, which will not be the character, three obvious two, it's a random number. Okay, so.
+2:59:53 : Prabakaran TestLeaf : Okay let me stop.
+2:59:56 : Sudarshan Testleaf : Find Probagar.
+2:59:59 : Sudarshan Testleaf : Guys hope so. We had a good knowledge check with these twenty five questions for you. Is that fine? Is that ok?
+3:00:10 : Anand Prakasam : Yes, ok.
+3:00:13 : Sudarshan Testleaf : Meanwhile I just went through all your feedback and thanks for your honest feedback going forward. You can just take it up predominant problem is because of the application fine tuning that was down. Anyways, we'll just take care of that.
+3:00:26 : Sudarshan Testleaf : Not to worry.
+3:00:33 : Sudarshan Testleaf : So meet you all next week in phase two before that if at all, if you have any prerequisite, we'll be sending you the prerequisite, ok?
+3:00:43 : Sudarshan Testleaf : Just try to install and you can just meet.
+3:00:47 : Sudarshan Testleaf : Yes Steve hear. If you have any questions, you can stay back or else you can leave for the day we are done.
+3:00:54 : Dhivagar : Frequent, business like this will help us, so.
+3:00:59 : Dhivagar : Frequent fees like this can help us.
+3:01:01 : Sudarshan Testleaf : Sure sure noted, noted the sure we'll be having that.
+3:01:10 : Naveen Kumar C : Session and.
+3:01:11 : Champak Bakthavachalam : So let.
+3:01:12 : Naveen Kumar C : Would like like assignments will be updated, right? Like, like based on the fine tuning that we had yesterday, and today also. So.
+3:01:22 : Sudarshan Testleaf : In order to proceed with that, you need these things, right? That is the application should be up and running.
+3:01:29 : Sudarshan Testleaf : With respect to fine tuning I'm getting, we are just working on that many.
+3:01:32 : Naveen Kumar C : Sure sure once let us know so that we'll work on that. Yeah, thanks.
+3:01:42 : Champak Bakthavachalam : Like do we have like any like we would have like if you complete four weeks means we'll be having one dedicated day.
+3:01:51 : Champak Bakthavachalam : In week days to recap all like act like a hackathon type we will have been we'll having something in times. So anything planned means can you please.
+3:02:03 : Sudarshan Testleaf : Not for Jenny, you have already the courses meant to say you are you have already the classes, doubt clarification session and other things.
+3:02:11 : Champak Bakthavachalam : No, not doubt clarification like same other time also doubt was there, but like similar like three hours or something session.
+3:02:20 : Sudarshan Testleaf : No, no, no, no, no, no, no, they're not planning for that. We're not planning, that is not a part of course, ok?
+3:02:26 : Champak Bakthavachalam : Okay, ok.
+3:02:29 : Sudarshan Testleaf : This onesie, please go ahead, you have raised your hand.
+3:02:33 : Vamsi K Saraswathi : Yeah, one question actually. So we are using the LLM with these models rag and other systems, right? Even MCP. So once the code is generated, like, how about the code review process? Should it be done by other developers or we should give it to another LLM to review it and find the quality.
+3:02:49 : Sudarshan Testleaf : Either ways that can be done. You can just create a code review agent, right? Yeah.
+3:02:55 : Vamsi K Saraswathi : So will that.
+3:02:56 : Sudarshan Testleaf : You can.
+3:02:56 : Vamsi K Saraswathi : Take to another model and should we configure the same LLM model and review it.
+3:03:01 : Sudarshan Testleaf : Anything is fine. But once done you have generated with the higher end model and going with the lower end model, say for example GPD five point four you have generated and you are reviewing with GPD three point five now that won't be a good one, ok?
+3:03:14 : Vamsi K Saraswathi : Okay, ok, ok. Thanks.
+3:03:16 : Sudarshan Testleaf : Okay, so.
+3:03:19 : Sai Kiran : It's like this code review agent like on a higher level, these would also need a prompt, good prompting on the standards which companies follows, and then the coding practices all should be feeded in the prompt, right? If.
+3:03:33 : Sai Kiran : Any data sets like previous review comments or.
+3:03:39 : Sudarshan Testleaf : That you can have that in the rack.
+3:03:41 : Sai Kiran : Okay, I mean the agent will anyhow will be consuming the rag data and everything, right? That's.
+3:03:48 : Sudarshan Testleaf : That the context comes into picture side, ok?
+3:03:54 : Sudarshan Testleaf : That will consume and then it will be sending based on your prompt plus context. It will be sent to the LLM for evaluation.
+3:04:02 : Sudarshan Testleaf : Okay.
+3:04:10 : Sudarshan Testleaf : So fine, guys.
+3:04:13 : Sudarshan Testleaf : Let us make next saturday. Thank you all. Thank you. Thanks for your time.
+3:04:20 : Anand Prakasam : I'm.
+3:04:25 : Sudarshan Testleaf : Thank you.
+

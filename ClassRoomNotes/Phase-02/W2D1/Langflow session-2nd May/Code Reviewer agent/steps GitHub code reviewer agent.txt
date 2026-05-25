@@ -1,0 +1,21 @@
+GitHub code reviewer agent
+
+1.API Request
+
+url:
+
+Actual GitHub URL:
+https://github.com/testleaftrainings/Sel_28Feb_2026/blob/main/Week5/Day1/LearnNestedFrame.java
+
+
+Modified URL:
+https://raw.githubusercontent.com/testleaftrainings/Sel_28Feb_2026/main/Week5/Day1/LearnNestedFrame.java
+
+Note: Modified URL to be used to extract the code from github
+
+Method:Get
+
+2.Parser
+3.Prompt Template
+4.Groq(To review the code)
+

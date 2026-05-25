@@ -1,0 +1,12 @@
+--Chain of Thought Prompting
+1) Automation
+Context-As a Automation Architect generate me playwright framework structure
+Instruction
+-ASK me 5 questions one by one for framework creation
+-Ask me the next question after me providing the answer
+-Framework should be Entrperise following the industry standard
+Step by step implementation
+
+2) Testing Example
+Generate Testplan , take 5 questions step by step once after answering proceed with
+next question

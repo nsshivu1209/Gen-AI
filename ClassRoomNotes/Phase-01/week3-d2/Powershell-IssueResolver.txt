@@ -1,0 +1,8 @@
+Open PowerShell as Administrator
+Press Start
+Type PowerShell
+Right-click on Windows PowerShell
+Click Run as Administrator
+
+Type the command:
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser

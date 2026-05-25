@@ -1,0 +1,82 @@
+# Jira CSV Import – Step-by-Step Guide
+
+## 1. Open Jira Settings
+
+* Navigate to the **top-right corner** of Jira.
+* Click on the **Settings (⚙️ gear icon)**.
+* Select **System**.
+
+---
+
+## 2. Access CSV Import Option
+
+* In the left sidebar, scroll down.
+* Click on **External System Import → CSV**.
+
+---
+
+## 3. Upload Your CSV File
+
+* Click **Choose File**.
+* Select your file: `UserStories_sample.csv`.
+* Click **Next**.
+
+---
+
+## 4. Configure Project Details
+
+* **Select Jira Space**: Choose **Software Space**.
+* **Template**: Select **Scrum**.
+* **Project Name**: Enter your desired project name.
+* Click **Next**.
+
+---
+
+## 5. Map CSV Fields to Jira Fields
+
+Map the fields as follows:
+
+| CSV Field                   | Jira Field                                  |
+| --------------------------- | ------------------------------------------- |
+| Summary                     | Summary                                     |
+| description_with_acceptance | Description                                 |
+| acceptance_crieteria        | Create custom field → "Acceptance Criteria" |
+| issue_id                    | Work Type                                   |
+| Story point estimate        | Story point estimate                        |
+| Start date                  | Start date                                  |
+
+### Notes:
+
+* For **Acceptance Criteria**:
+
+  * Create a **custom field** if it doesn’t exist.
+* Ignore any **unmapped fields** for now.
+
+---
+
+## 6. Proceed with Import
+
+* Click **Next** after mapping.
+* Review the configuration.
+* Click **Import**.
+
+---
+
+## 7. Verify Import
+
+* Once completed:
+
+  * Check your project backlog.
+  * Ensure stories, descriptions, and fields are correctly imported.
+
+---
+
+## Tips
+
+* Ensure CSV format is clean (no missing headers).
+* Date format should match Jira expectations (e.g., `DD/MM/YYYY` if configured).
+* Validate sample rows before full import.
+
+---
+
+✅ Your Jira project should now be populated with user stories from the CSV file.

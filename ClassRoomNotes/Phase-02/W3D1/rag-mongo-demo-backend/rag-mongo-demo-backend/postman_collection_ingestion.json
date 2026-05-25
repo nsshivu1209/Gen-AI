@@ -1,0 +1,345 @@
+{
+  "info": {
+    "name": "RAG MongoDB - Data Ingestion",
+    "description": "Complete data ingestion workflow: Upload Excel → Convert to JSON → Create Embeddings → Store in MongoDB",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "version": "1.0.0"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3001",
+      "type": "string"
+    },
+    {
+      "key": "outputFile",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "jobId",
+      "value": "",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/health",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "health"]
+        },
+        "description": "Check if the backend server is running and healthy."
+      },
+      "response": []
+    },
+    {
+      "name": "2. Upload Excel - Test Cases",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "// Save the output file name for next requests",
+              "if (pm.response.code === 200) {",
+              "    var jsonData = pm.response.json();",
+              "    if (jsonData.outputFile) {",
+              "        pm.collectionVariables.set('outputFile', jsonData.outputFile);",
+              "        console.log('Output file saved: ' + jsonData.outputFile);",
+              "    }",
+              "}"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "/path/to/your/testcases.xlsx",
+              "description": "Excel file containing test cases"
+            },
+            {
+              "key": "dataType",
+              "value": "testcases",
+              "type": "text",
+              "description": "Type of data: 'testcases' or 'userstories'"
+            },
+            {
+              "key": "sheetName",
+              "value": "Testcases",
+              "type": "text",
+              "description": "Name of the Excel sheet to convert (optional, defaults to first sheet)"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/upload-excel",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "upload-excel"]
+        },
+        "description": "Upload an Excel file containing test cases and convert it to JSON format.\n\n**Required:**\n- file: Excel file (.xlsx)\n- dataType: 'testcases'\n\n**Optional:**\n- sheetName: Name of the sheet to convert (defaults to first sheet)\n\n**Expected Columns for Test Cases:**\n- module\n- testCaseId\n- preRequisites\n- title\n- description\n- steps\n- expectedResults\n- automationManual\n- priority\n- createdBy\n- createdDate\n- lastModifiedDate\n- linkedStories\n- risk\n- version\n- type"
+      },
+      "response": []
+    },
+    {
+      "name": "2. Upload Excel - User Stories",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "// Save the output file name for next requests",
+              "if (pm.response.code === 200) {",
+              "    var jsonData = pm.response.json();",
+              "    if (jsonData.outputFile) {",
+              "        pm.collectionVariables.set('outputFile', jsonData.outputFile);",
+              "        console.log('Output file saved: ' + jsonData.outputFile);",
+              "    }",
+              "}"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "/path/to/your/userstories.xlsx",
+              "description": "Excel file containing user stories"
+            },
+            {
+              "key": "dataType",
+              "value": "userstories",
+              "type": "text",
+              "description": "Type of data: 'testcases' or 'userstories'"
+            },
+            {
+              "key": "sheetName",
+              "value": "stories",
+              "type": "text",
+              "description": "Name of the Excel sheet to convert (optional)"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/upload-excel",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "upload-excel"]
+        },
+        "description": "Upload an Excel file containing user stories and convert it to JSON format.\n\n**Required:**\n- file: Excel file (.xlsx)\n- dataType: 'userstories'\n\n**Optional:**\n- sheetName: Name of the sheet to convert\n\n**Expected Columns for User Stories:**\n- storyId / Story Key / ID\n- summary / Summary / Title\n- description / Description\n- status / Status\n- priority / Priority\n- assignee / Assignee\n- reporter / Reporter\n- createdDate / Created\n- updatedDate / Updated\n- storyPoints / Story Points\n- components / Components\n- labels / Labels\n- fixVersions / Fix Versions\n- acceptanceCriteria / Acceptance Criteria\n- businessValue / Business Value\n- risk / Risk\n- dependencies / Dependencies\n- notes / Notes\n- Sprint\n- Team"
+      },
+      "response": []
+    },
+    {
+      "name": "3. List Available Files",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/files",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "files"]
+        },
+        "description": "Get a list of all JSON files available in the data directory.\n\nUse this to see which files are available for creating embeddings."
+      },
+      "response": []
+    },
+    {
+      "name": "4. Create Embeddings (Single File - Slow)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "// Save the job ID for tracking",
+              "if (pm.response.code === 200) {",
+              "    var jsonData = pm.response.json();",
+              "    if (jsonData.jobId) {",
+              "        pm.collectionVariables.set('jobId', jsonData.jobId);",
+              "        console.log('Job ID saved: ' + jsonData.jobId);",
+              "    }",
+              "}"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"files\": [\n    \"converted-1770988313558.json\"\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/create-embeddings",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "create-embeddings"]
+        },
+        "description": "Create embeddings for selected JSON files (processes one document at a time).\n\n**Note:** This is slower than batch processing. Use batch endpoint for better performance.\n\n**Request Body:**\n```json\n{\n  \"files\": [\"filename1.json\", \"filename2.json\"]\n}\n```\n\n**Process:**\n1. Reads JSON files from src/data/\n2. Generates embeddings using Mistral AI\n3. Stores documents with embeddings in MongoDB\n4. Returns a job ID for tracking progress"
+      },
+      "response": []
+    },
+    {
+      "name": "4. Create Embeddings - Batch (Test Cases - FAST)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "// Save the job ID for tracking",
+              "if (pm.response.code === 200) {",
+              "    var jsonData = pm.response.json();",
+              "    if (jsonData.jobId) {",
+              "        pm.collectionVariables.set('jobId', jsonData.jobId);",
+              "        console.log('Job ID saved: ' + jsonData.jobId);",
+              "    }",
+              "}"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"files\": [\n    \"converted-1770988313558.json\"\n  ],\n  \"scriptName\": \"create-embeddings-batch-mistral.js\",\n  \"jobType\": \"testcases\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/create-embeddings-batch",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "create-embeddings-batch"]
+        },
+        "description": "Create embeddings using batch processing (MUCH FASTER - recommended).\n\n**For Test Cases:**\n```json\n{\n  \"files\": [\"converted-1770988313558.json\"],\n  \"scriptName\": \"create-embeddings-batch-mistral.js\",\n  \"jobType\": \"testcases\"\n}\n```\n\n**Process:**\n1. Launches batch processing script\n2. Processes multiple documents in parallel\n3. Uses Mistral AI batch embeddings API\n4. Much faster than single-file processing\n5. Returns job ID for tracking\n\n**Advantages:**\n- 10-50x faster than single processing\n- Batch API calls reduce costs\n- Parallel processing\n- Better error handling"
+      },
+      "response": []
+    },
+    {
+      "name": "4. Create Embeddings - Batch (User Stories - FAST)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "// Save the job ID for tracking",
+              "if (pm.response.code === 200) {",
+              "    var jsonData = pm.response.json();",
+              "    if (jsonData.jobId) {",
+              "        pm.collectionVariables.set('jobId', jsonData.jobId);",
+              "        console.log('Job ID saved: ' + jsonData.jobId);",
+              "    }",
+              "}"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"files\": [\n    \"stories-1770988363821.json\"\n  ],\n  \"scriptName\": \"create-userstories-embeddings-batch-mistral.js\",\n  \"jobType\": \"userstories\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/create-embeddings-batch",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "create-embeddings-batch"]
+        },
+        "description": "Create embeddings for user stories using batch processing (MUCH FASTER).\n\n**For User Stories:**\n```json\n{\n  \"files\": [\"stories-1770988363821.json\"],\n  \"scriptName\": \"create-userstories-embeddings-batch-mistral.js\",\n  \"jobType\": \"userstories\"\n}\n```\n\n**Process:**\n1. Launches user stories batch script\n2. Processes multiple stories in parallel\n3. Uses Mistral AI batch embeddings\n4. Optimized for user story format\n5. Returns job ID for tracking"
+      },
+      "response": []
+    },
+    {
+      "name": "5. Check Job Status",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/jobs/{{jobId}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "jobs", "{{jobId}}"]
+        },
+        "description": "Check the status of a background job (embedding creation).\n\n**Response includes:**\n- status: 'in-progress', 'completed', or 'failed'\n- progress: Number of files processed\n- total: Total number of files\n- results: Array of results for each file\n- currentFile: File currently being processed\n- startTime: When the job started\n- endTime: When the job completed (if finished)\n\n**Poll this endpoint** to track progress of long-running embedding jobs."
+      },
+      "response": []
+    },
+    {
+      "name": "6. Get Active Jobs",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/jobs/active",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "jobs", "active"]
+        },
+        "description": "Get a list of all currently active (in-progress) background jobs.\n\nUseful for monitoring multiple embedding creation jobs running simultaneously."
+      },
+      "response": []
+    },
+    {
+      "name": "7. Get Metadata (Verify Ingestion)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/metadata/distinct",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "metadata", "distinct"]
+        },
+        "description": "Get distinct metadata values from the MongoDB collection.\n\n**Use this to verify:**\n- Data has been successfully ingested\n- What modules are available\n- What priorities exist\n- What risk levels are present\n- What types are available\n\n**Response:**\n```json\n{\n  \"success\": true,\n  \"metadata\": {\n    \"modules\": [\"Login\", \"Dashboard\", \"Reports\"],\n    \"priorities\": [\"High\", \"Medium\", \"Low\"],\n    \"risks\": [\"High\", \"Medium\", \"Low\"],\n    \"types\": [\"Automated\", \"Manual\"]\n  }\n}\n```\n\nIf the collection is empty, you'll get empty arrays."
+      },
+      "response": []
+    }
+  ]
+}

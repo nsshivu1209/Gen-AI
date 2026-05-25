@@ -1,0 +1,15 @@
+Steps to Access LangFlow API (Rephrased)
+Open your flow in LangFlow
+Click Share → API Access
+Copy the generated API URL
+Copy the sample payload provided
+Update the input_value field with your query
+
+Example:
+Generate the test cases for fund transfer
+
+Open Postman
+Create a POST request using the copied API URL
+Add required headers (X-api key)
+Paste the updated payload in the body
+Send the request and verify the response

@@ -1,0 +1,34 @@
+1.API Request :
+
+
+http method:post
+jira url
+Body:
+
+
+    jql: "key = "QEAG-22",
+    fields: [
+        "key",
+        "summary",
+        "description",
+        "status",
+        "reporter",
+        "Acceptance criteria"
+       
+    ]
+
+Header:
+
+Authorization:Basic auth key
+
+2.Parser 
+3.Groq (filtering the required fields)
+4.Prompt template
+5.Groq(To review the user story)
+6.Save file(To save the report in localpath)
+
+Note:
+
+Use the below website to encode the apikey and email id of jira 
+https://www.debugbear.com/basic-auth-header-generator
+

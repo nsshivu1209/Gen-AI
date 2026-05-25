@@ -1,0 +1,125 @@
+Agenda
+
+Supervised Fine tuning
+
+Generate the testscripts --AI Extension
+
+Aligning to the Framework--No
+
+LLM -Generates Scripts --Pretrained dataset
+
+Train the LLM with the dataset of my framework
+
+RAG
+Fine tuning 
+Context
+
+RAG --dynamic 
+
+Login with valid credentials
+Login with valid username and password
+
+Fine tuning --static dataset
+sendKeys
+fill
+
+Train the model with dataset --Testscript --
+Labelled/structured data
+
+GPT 5.4 ---Generates testcases  from pretrained data set
+-----dataset--------training
+GPT 5.4_Fine tuned --Generates the testscripts according to the framework
+
+Prompt defense/injection
+System Prompt:Context/Background
+
+API ---User prompt --
+jsonl
+json line
+
+Jsonl --minium requiremnt testdata-10
+
+Data Preparation:
+
+1)Extract the files 
+2)Import in Vscode
+3)Configure the input and output path for trainingdata
+4)Execute the Java main program (TrainingDataConverter.java)
+
+Fine tuning
+1)Login to api.testleaf.com
+2)Fine tune-menu --supervised fine tuning
+3)Select base model
+4)upload jsonl 
+5)Give teh hyper parameters 
+epochs-4
+Learning rate multipler -0.1
+Batch size-1 
+
+
+https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference
+
+https://code.claude.com/docs/en/slash-commands
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

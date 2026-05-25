@@ -1,0 +1,4 @@
+Debug --Extension
+Dev tools for extension
+1)Right click on you extension
+2) Network tab, element and console\

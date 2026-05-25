@@ -1,0 +1,47 @@
+📢 *Assignment – Retrieval Pipeline Implementation*
+
+Hi Team 👋,
+
+Please complete the following tasks as part of the assignment:
+
+1️⃣ *MongoDB Setup*
+
+* Either delete the existing documents from your current MongoDB collections
+  **OR**
+* Create/setup a new MongoDB account using a different email ID.
+
+2️⃣ *Data Ingestion*
+
+* Ingest *50–100 test cases* and *5–10 user stories* into separate collections, similar to the implementation done in the Ingestion Pipeline session.
+* Preferably use *domain-specific* test cases and user stories relevant to your area/domain.
+* If possible, include:
+
+  * Abbreviation expansion
+  * Synonym expansion
+
+3️⃣ *Retrieval Pipeline Implementation*
+Implement and test the following search mechanisms:
+
+* Vector Search
+* BM25 Search
+* Hybrid Search
+
+4️⃣ *Post-processing & Optimization*
+Implement the following components:
+
+* Reranking
+* Deduplication
+* Summarization
+
+5️⃣ *Analysis & Understanding*
+Manually analyze and understand:
+
+* How reranking works
+* How duplicate results are identified and removed
+* How Vector Search, BM25 Search, and Hybrid Search retrieve results
+* How hybrid search weightages impact the final output
+
+✅ Ensure the implementation is properly tested and validated.
+
+Thanks! 🙌
+

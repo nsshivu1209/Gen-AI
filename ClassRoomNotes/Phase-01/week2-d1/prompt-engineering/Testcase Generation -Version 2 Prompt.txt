@@ -1,0 +1,66 @@
+Testcase Generation -Version 1 Prompt
+Context
+As a Expertise tester with BFSI domain you are required to generate testcases
+
+I-Instructions (user input/user))
+Generate testcases for Payment (Fund Transfer) module
+Generate Only for UPI and IMPS
+[IMPORTANT]-Generate only P1 and P2 testcases only functional as category
+[CRITICAL]-Generate only for Happy Path scenarios  E2E testcase
+[IMPORTANT] -Generate ONLY total of 5 testcases each for UPI and IMPS
+
+
+E-Examples
+1. Testcase ID: TC_UPI_001
+   Title: Successful UPI Fund Transfer
+   Description: Verify that a user can successfully transfer funds using UPI.
+   Pre-conditions: User is logged in and has sufficient balance.
+   Steps:
+     1. Navigate to the UPI fund transfer section.
+     2. Enter the recipient's UPI ID.
+     3. Enter the amount to be transferred.
+     4. Confirm the transaction details.
+     5. Authorize the transaction using OTP or biometric authentication.
+   Expected Result: The fund transfer is successful, and a confirmation message is displayed.
+
+Output
+[STRICT] Generate testcases in Json Format only .Add the review commemnts separately
+as a table format for generated testcases
+
+Json output Format
+
+{
+  "testcaseId": "TC_UPI_001",
+  "title": "Successful UPI Fund Transfer using Valid UPI ID",
+  "priority": "P1",
+  "category": "Functional",
+  "description": "Verify that a user can successfully transfer funds using UPI with a valid recipient UPI ID.",
+  "preConditions": [
+    "User is logged in to the banking application",
+    "User has an active bank account linked for UPI transactions",
+    "User has sufficient balance in the source account",
+    "Recipient UPI ID is valid and active"
+  ],
+  "testSteps": [
+    "Navigate to the Payment or Fund Transfer module",
+    "Select UPI as the transfer mode",
+    "Enter the valid recipient UPI ID",
+    "Enter a valid transfer amount within allowed limits",
+    "Review the beneficiary and transaction details",
+    "Confirm the transaction",
+    "Authorize the payment using valid OTP or UPI PIN"
+  ],
+  "expectedResult": [
+    "UPI fund transfer is completed successfully",
+    "Success confirmation message is displayed",
+    "Transaction reference number is generated",
+    "Updated balance is reflected correctly",
+    "Transaction is recorded in transaction history"
+  ]
+}
+
+Tone :
+Give the output in Professional tone only
+
+Persona:
+Review the generated testcases a Domain Expertised Team lead and give teh review comments

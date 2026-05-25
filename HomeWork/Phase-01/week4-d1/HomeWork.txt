@@ -1,0 +1,5 @@
+Homework
+
+Prepare the training_data_file(JSONL) for fine turning.
+
+Upload the file to GitHub. 

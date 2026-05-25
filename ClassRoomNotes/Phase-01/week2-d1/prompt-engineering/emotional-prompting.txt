@@ -1,0 +1,69 @@
+*Emotional Prompting*
+
+*Prompt 1*
+My resume isn’t just a piece of paper—it’s the key to unlocking your next career opportunity. 
+
+A poorly structured resume can cost my dream job with Amazon. 
+
+Recruiters make hiring decisions in seconds, and my resume must instantly communicate my skill and value. 
+
+Generate an ATS-friendly Selenium Test Automation Engineer resume that highlights technical skills, achievements, and measurable impact, ensuring maximum hiring potential.
+
+1. Emotional Stakes (Fear + Aspiration)
+
+“My resume isn’t just a piece of paper—it’s the key to unlocking your next career opportunity.”
+“A poorly structured resume can cost my dream job with Amazon.”
+
+Fear of loss (missing Amazon)
+High aspiration (dream job)
+Personal importance
+
+2.Time Pressure & Consequence
+Recruiters make hiring decisions in seconds…
+
+Urgency
+High consequence
+Real-world realism
+
+
+*Prompt 2*
+I — INSTRUCTION
+Create Selenium Java + TestNG automation for the steps below.
+Generate Testcases for Login
+Generate Testcases for all scenarios with SSO and MFA
+Treat every [P0] step as critical. Use Page Object Model, WebDriverWait only (no Thread.sleep), stable locators, and real business assertions.
+
+C — CONTEXT
+If these [P0] steps fail in production and the tests did not catch it, I will be blamed.
+There will be questions about why the automation missed it, why it was flaky, and why there was no clear evidence.
+Write this as if you will have to defend every decision in a review meeting.
+
+E — EXAMPLE
+Example only:
+[P0] User opens login page and sees username and password fields
+[P0] User logs in and lands on the home page
+[P1] User logs out successfully
+(Replace with the actual steps provided below.)
+
+P — PERSONA
+You are a careful, experienced automation engineer who has been in these situations before.
+You assume the UI is slow, elements go stale, and clicks get intercepted—and you guard against all of it.
+
+O — OUTPUT
+Return only:
+Code Only without markdown or any notes in downloadable format
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

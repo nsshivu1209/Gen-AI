@@ -1,0 +1,93 @@
+ Langflow API RESPONSE BODY (parameters)
+
+session_id
+- Unique identifier for this flow execution.
+- Same ID used in the request URL.
+
+outputs[]
+- List of results produced by the flow.
+- Each entry represents one execution path.
+
+outputs[0].inputs
+- Echo of the user input actually consumed by the flow.
+
+outputs[0].outputs[]
+- Results emitted by output components (e.g., Chat Output).
+
+results
+- Container holding the main execution result.
+
+results.message
+- The generated message object.
+
+results.message.text_key
+- Key name used for the main text field ("text").
+
+results.message.data
+- Core payload with content + metadata.
+
+data.timestamp
+- UTC time when the response was generated.
+
+data.sender
+- Source of the message.
+- "Machine" means AI-generated.
+
+data.sender_name
+- Display name of the sender ("AI").
+
+data.session_id
+- Same execution session ID.
+
+data.text
+- FINAL GENERATED RESPONSE (this is the actual AI output).
+- This is the field you should read/use.
+
+data.files
+- Any files produced by the flow (empty here).
+
+data.error
+- false = success, true = failure.
+
+data.edit
+- Indicates whether the message was edited.
+
+properties
+- Metadata about how the message was generated.
+
+properties.source.id
+- ID of the model component used.
+
+properties.source.display_name
+- Model provider name (Groq).
+
+properties.source.source
+- Actual model identifier (openai/gpt-oss-120b).
+
+properties.state
+- Execution state ("complete").
+
+category
+- Message type ("message").
+
+id
+- Unique identifier for this message instance.
+
+flow_id
+- Flow execution identifier (usually same as session_id).
+
+artifacts
+- Export-friendly duplicate of the generated message.
+- Same content, structured for reuse.
+
+logs
+- Runtime logs (empty means no issues).
+
+messages[]
+- Final chat messages rendered by Chat Output.
+- Mirrors UI chat output.
+
+IMPORTANT:
+- The same response text appears multiple times by design of Langflow API
+- Always extract the answer from:
+  results.message.data.text

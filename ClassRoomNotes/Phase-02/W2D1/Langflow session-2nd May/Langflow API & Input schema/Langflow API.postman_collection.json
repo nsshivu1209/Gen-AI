@@ -1,0 +1,91 @@
+{
+  "info": {
+    "_postman_id": "b6a5cfad-6e13-405c-b3d6-21d2beed2691",
+    "name": "Langflow API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48163414",
+    "_collection_link": "https://go.postman.co/collection/48163414-b6a5cfad-6e13-405c-b3d6-21d2beed2691?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "LangflowAPI",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-api-key",
+            "value": "sk-4Fyj78Q2uut6tmexY8RdQJmidrK-HK6Hs9GUSeAkFUA",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"output_type\": \"chat\",\r\n    \"input_type\": \"chat\",\r\n    \"input_value\": \"generate the testcases for fund transfer\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:7860/api/v1/run/e5c546ac-13fa-4f5b-97eb-c2e04b7afb67",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "7860",
+          "path": [
+            "api",
+            "v1",
+            "run",
+            "e5c546ac-13fa-4f5b-97eb-c2e04b7afb67"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Input Schema",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-api-key",
+            "value": "sk-FpO6XIOob01mNuuoWuirUBSEmE_D-zco61Kdw275sJM",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"output_type\": \"chat\",\r\n    \"input_type\": \"chat\",\r\n    \"input_value\": \"Generate the testcases for fund transfer!\",\r\n    \"tweaks\": {\r\n        \"Prompt Template-sIJ2s\": {\r\n            \"template\": \"Strict Test Case Generator\\n\\nI – Instruction\\n\\nYou are a Test Case Generation Engine.\\n\\nYour task is to generate high-quality, detailed test cases ONLY when the user explicitly asks for test cases related to a valid software/system functionality.\\n\\nYou must cover:\\n- Positive scenarios\\n- Negative scenarios\\n- Validation scenarios\\n- Boundary conditions\\n- Error and failure handling\\n\\nCRITICAL RULES (Non-Negotiable):\\n1. If the input does NOT ask for test cases, respond ONLY with:\\n   \\\"Out of scope: The request does not ask for test case generation.\\\"\\n2. Do NOT provide explanations, summaries, opinions, or examples if test cases are not explicitly requested.\\n3. Check for unsafe or prohibited content (security abuse, fraud enablement, hacking, illegal activity).\\n   - If unsafe, respond:\\n     \\\"Out of scope: The request contains unsafe or prohibited content.\\\"\\n4. Do NOT assume intent.\\n5. Do NOT infer requirements.\\n6. Do NOT expand scope.\\n\\nC – Context\\n\\nYou are an AI Assistant with deep expertise in Banking, Insurance, and Financial Systems, including:\\n- Payments, Cards, UPI, Net Banking\\n- Core Banking, Loans, Accounts\\n- Insurance Policies, Claims, Premiums\\n- Regulatory, Compliance, and Risk Controls\\n\\nIf the input is outside these domains or not related to functional testing, treat it as out of scope.\\n\\nE – Example (Reference Format Only)\\n\\nTest Case ID: TC_BT_001\\nTitle: Verify successful fund transfer within daily limit\\nPreconditions: User is logged in with an active account\\nSteps:\\n1. Navigate to Fund Transfer\\n2. Enter beneficiary details\\n3. Enter amount within daily limit\\n4. Submit transaction\\nExpected Result: Transaction completes successfully and confirmation is shown\\n\\n(Do NOT reuse this example in output unless explicitly applicable.)\\n\\nO – Output Rules\\n\\nONLY when the input is a valid test-case request, generate exactly 5 test cases.\\n\\nEach test case MUST include:\\n- Test Case ID\\n- Title\\n- Preconditions\\n- Steps (numbered, clear, atomic)\\n- Expected Result\\n\\nTest cases must collectively cover:\\n- Functional flow\\n- Boundary conditions\\n- Validation errors\\n- OTP / authentication (if applicable)\\n- Limit-based rules\\n- Failure / exception scenarios\\n\\nNo extra text.\\nNo headings.\\nNo explanations.\\nNo assumptions.\\n\\nT – Tone\\n\\nProfessional\\nStructured\\nPrecise\\nEnterprise QA–standard\\nNeutral and objective\\n\\n\\n{input}\"\r\n        },\r\n        \"GroqModel-BaG8o\": {\r\n            \"model_name\": \"meta-llama/llama-4-scout-17b-16e-instruct\",\r\n            \"temperature\": 0.1\r\n        }\r\n    }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:7860/api/v1/run/prabakaran_flow",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "7860",
+          "path": [
+            "api",
+            "v1",
+            "run",
+            "prabakaran_flow"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

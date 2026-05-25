@@ -1,0 +1,1153 @@
+1:23 : Niraj kumar : Hi Anil. Good morning.
+1:27 : Prabakaran Testleaf : Manage, good morning Praveen.
+1:30 : Anil Kumar TestLeaf : Not about that.
+1:33 : Praveen Kumar : Hang on.
+5:55 : Prabakaran Testleaf : Hi team, good morning. Any questions?
+5:58 : Prabakaran Testleaf : I'll wait for other ten minutes to others to join. Any questions before that?
+7:22 : Sachin Korgaonkar : If she agree against.
+8:51 : Ramesh : I Remember good morning.
+8:55 : Ramesh : Yeah.
+8:55 : Prabakaran Testleaf : Mesh.
+9:00 : Prabakaran Testleaf : Ian, good morning. Do you have any questions before we start? We'll wait for other five to five minutes more then start any questions before that.
+9:16 : Prabakaran Testleaf : Okay no one have any questions fine.
+9:32 : Divya Babu : Prabhakar I actually have.
+9:35 : Divya Babu : It's not a question, it's more like a doubt. This ingestion part, right? So whenever I try it, I get failed to process batch in in the rack. I'm not sure because I have given all the details correctly in my environment file and all that.
+9:50 : Divya Babu : When I tried it.
+9:51 : Prabakaran Testleaf : You're trying to ingest the file, it is showing what was the error.
+9:55 : Divya Babu : Build the two process the.
+9:59 : Prabakaran Testleaf : Share your screen.
+10:39 : Divya Babu : You're able to see my screen Rebecca.
+10:41 : Prabakaran Testleaf : Yes again able to see.
+10:45 : Divya Babu : One minute I'll.
+12:00 : Divya Babu : Was actually trying for the UI backend I was able to do for UI when I tried I got this.
+12:38 : Divya Babu : I can directly give NPM rundev and run it, right?
+12:42 : Prabakaran Testleaf : Yes for the ENV file is not yet saved. Okay.
+12:56 : Divya Babu : Yeah I saved it.
+13:00 : Prabakaran Testleaf : I know what is already there, so.
+14:11 : Prabakaran Testleaf : Cases converted over.
+14:23 : Divya Babu : Gave this and given help, create embedding the.
+14:38 : Divya Babu : It's working because yesterday when I was trying, I was getting failed to process batch. Must be because I.
+14:44 : Prabakaran Testleaf : You're the unified was not saved earlier. Maybe.
+14:47 : Divya Babu : Skills. Okay, ok.
+14:49 : Prabakaran Testleaf : Give me file was not served earlier, that was the reason.
+14:52 : Divya Babu : Okay, got it. Thank you for yeah.
+15:03 : Prabakaran Testleaf : Items I will wait for other four minutes to others to join, ok? Any questions or doubts.
+15:11 : Prabakaran Testleaf : Start.
+15:22 : Prabakaran Testleaf : The question, how come it is.
+15:26 : Prabakaran Testleaf : Either you understood everything or you understood nothing, then only you will not have any questions.
+15:33 : Niraj kumar : Didn't get time to practice.
+15:37 : Prabakaran Testleaf : Sorry.
+15:39 : Niraj kumar : I haven't got time to practice.
+15:44 : Prabakaran Testleaf : Sorry I didn't get you I mean you didn't practice. Okay. So.
+15:48 : Ramesh : I haven't got the time to be practiced especially for these topics that I know.
+15:52 : Niraj kumar : Yeah.
+15:53 : Ramesh : So I was stuck for the last week and this week, so I need to spend some time to practice it. So then only I can able to get some questions.
+16:03 : Niraj kumar : Same.
+16:04 : Prabakaran Testleaf : Wait wait, maybe like, ok, we'll just discuss many things as a thirty part then we'll very less practice. Maybe in the next two weeks, ok, when you start with the you will have more practice session because theory will be very very less. You are going to implement. And from next week itself will start it, ok? So don't worry. I have more time.
+16:20 : Ramesh : To wind up before starting the next week, you know, the pending classession. Yeah.
+16:30 : Prabakaran Testleaf : No, no tell me again Ramesh.
+16:31 : Ramesh : We we decided just a planning to be completed these all pending sessions before the next week Covid will start. Okay.
+16:39 : Prabakaran Testleaf : Okay fine fine yes, yes, of course you should.
+16:41 : Ramesh : Usually what happened right we are working with different ship and also they have a planning internally and managing both it will be too much stuff and work from home right kids also will be there. They won't be allowed after ten. They want to always get there.
+16:57 : Ramesh : There are some challenges right now.
+16:59 : Niraj kumar : I had production release yesterday and tied six hour on call after our session.
+17:06 : Prabakaran Testleaf : Okay then the entire day you were busy, not the weekend actually it was working day for you then.
+17:12 : Sachin Korgaonkar : So we haven't.
+17:13 : Ramesh : Even you guys can able to see my message that midnight over twelve thirty one o'clock that time i'm practicing actually.
+17:20 : Niraj kumar : Require one week vacation.
+17:23 : Ramesh : To Do weak is required to be completed all four sessions.
+17:28 : Prabakaran Testleaf : The new ones ok ok.
+17:32 : Prabakaran Testleaf : We'll take obviously needs some break, ok? Or a vacation, ok? Because like your.
+17:39 : Prabakaran Testleaf : Right eight or nine weeks, it seems.
+17:41 : Ramesh : This is the ninth week. So.
+17:43 : Prabakaran Testleaf : Doesn't with the I know that, but anyway like we are committed to learning, ok, we'll try for the possibility but not sure like normally we'll not give a break because like you'll have a, you'll not have a continuity, so continuous practice will be there, but anyway.
+18:00 : Champak Bakthavachalam : Previous.
+18:01 : Ramesh : One suggestion, one by one and.
+18:04 : Prabakaran Testleaf : Yeah.
+18:05 : Ramesh : So we have a long training sessions going on. So in between at least one session is breakout and we were handful time to be, you know, I mean we'll get the practice for the all pending classes. It will be really, you know, help us actually. So we are all working people, right? I know everybody's seventeen years experience, people are there. You know right what are.
+18:25 : Ramesh : The response they might be having. So.
+18:29 : Ramesh : Requesting at least one week break session it really helped us to know backlog to get clear. Yeah. So getting more by week by weekend actually. Even don't have don't have time to be you know go back and see what is going on.
+18:47 : Niraj kumar : Next week for the same first.
+18:49 : Ramesh : I better know I'm guessing ok given one week break this is really help us a lot actually.
+18:55 : Prabakaran Testleaf : Okay, ok, so you're saying your request will be taken into consideration, but I'm not the authorized person. I'm not a decision maker.
+19:01 : Ramesh : No, just to be just giving the obligation, so this.
+19:04 : Niraj kumar : Passed this message.
+19:06 : Prabakaran Testleaf : Sure, sure, sure. I'll just speak to bobber's there, ok, and then to our respective management teams. So then.
+19:11 : Ramesh : It will be it will be no it will be more meaning actually, you know, people also be ready with all pending, I mean all the sessions it will be more meaningful because.
+19:22 : Ramesh : It is a value added to the students as well.
+19:28 : Prabakaran Testleaf : Sure sure so it's only ok tomorrow. We'll speak. Yeah.
+19:33 : Ramesh : Actually psychologically right psychostically you're not getting sleep as well. The session is sleep and we have to be ready with it before the session gets started. What we need to do no time. So kind of pressure is getting actually. So office also pressure and also learning time also getting pressure.
+19:50 : Poornima G : One thing I just want one thing I just want to add, I'm not sure about your time or availability. I've been joining most of the clarification sessions. I can't see more than ten people I have Punima here. So last class also I know how Satish is helpful even.
+20:10 : Poornima G : Sometimes I cannot catch up with the nose I'll tell you sometimes right I feel the class is too fast but Satish, he will guide step by step. So if you have some time try to join the doubt clarification session.
+20:25 : Ramesh : Clarification when will we join, right? Once we started practicing, we'll be getting a doubt. I hope you get back. So.
+20:30 : Anil Kumar TestLeaf : So.
+20:31 : Poornima G : You can still join the session and you can When someone else's getting clarified, right? I have done that many times. So when someone else is getting clarified I will try meanwhile I will start only at five PM or six PM in the class starts, I will start by no parallelly and I and then if you.
+20:52 : Poornima G : Where you got stuck, you can ask them.
+20:57 : Anil Kumar TestLeaf : Thanks for the kind words punima. Yesh I understood your problem but to start with your solution is practice daily for at least one hour, start with one hour in the morning after you woke up and finishing your coffee and.
+21:12 : Anil Kumar TestLeaf : Spend one hour daily morning, that will give you good results. That is what I do in the morning.
+21:18 : Ramesh : Celine even we are doing so what they are warning is not possible, so because I'm working with.
+21:23 : Anil Kumar TestLeaf : Any time anytime in a day one hour should be there for for your personal learning.
+21:29 : Anil Kumar TestLeaf : But.
+21:29 : Ramesh : When the session the query session you guys are repeating, right? Usually that time I will have the peak calls that time. So I could not be able to focus as well.
+21:41 : Anil Kumar TestLeaf : One thing I want to say not only you can directly ping Satish or any Prabhakar or myself, you can arrange we'll be able throughout the day from Morning AM to seven AM seven PM in the evening, we'll be available in the office, just you can doubt just ping us. We'll support.
+21:57 : Ramesh : And even one day I've been Ashok responded that time morning we saw the issues the morning itself. So that support is there. So usually.
+22:10 : Ramesh : We need to start night midnight, so that time immediately assistance will not get it, right? And morning only respond. So and then morning we will be busy with other things. So.
+22:22 : Anil Kumar TestLeaf : Let's see i'll speak to Bob regarding this for a break for let's see how it works.
+22:27 : Niraj kumar : Here it was ok, it doesn't mean that we haven't practiced, we have practiced up to dated but after rag actually required one one week gap because.
+22:38 : Anil Kumar TestLeaf : Topic, yeah. Yeah.
+22:40 : Ramesh : Probably not.
+22:41 : Niraj kumar : So you are teaching that we are.
+22:44 : Ramesh : Talking my.
+22:46 : Ramesh : Those as well is always three hours will be so again you know two hours party will spend also we require three days to complete the recording itself. So.
+22:54 : Niraj kumar : Basically, personally, I what I need to, I I'm doing, I go entire three hour session, preparing handwritten notes, then along with that practice, so it takes five to six hours.
+23:09 : Niraj kumar : It is missing and that's why we are looking for a break.
+23:14 : Anil Kumar TestLeaf : Which I let me speak with management, ok? I'll take this as a concern from your batch. Let's take the poll from other members also, ok.
+23:22 : Prabakaran Testleaf : Yeah.
+23:24 : Sachin Korgaonkar : Everyone we haven't started language, right?
+23:27 : Prabakaran Testleaf : Yes, we'll have also, ok?
+23:33 : Vignesh ramamoorthy : And are we recording the Q and A sessions by any chance, whatever happening in the weekdays?
+23:39 : Prabakaran Testleaf : We are recording, ok, the most famous recording it is.
+23:44 : Vignesh ramamoorthy : That we can see that in the portal.
+23:46 : Prabakaran Testleaf : Same where you are seeing the normal sessions, right? On the particular doubt which is wednesday or Thursday, those dates, you can see the recordings.
+23:53 : Vignesh ramamoorthy : So, ok, all good. I'll check and come back.
+23:56 : Prabakaran Testleaf : One more thing like ok, first and foremost like instead of waiting for the outlier position other things you're all busy like I guess, ok, working in the ships and other things I can't understand. But whenever you have a free time on the working hours, ok, just come and torture us or mentors, myself, Anil Shankar, Satish, everyone, come and torture us, ask for many questions, ok? Ask.
+24:17 : Prabakaran Testleaf : Ask many questions many doubts connect with us, ok? We'll support you. Don't like fingers, they come and talk to us, that's what I can say, ok?
+24:25 : Prabakaran Testleaf : It's fine. Okay, so anyway, sorry.
+24:30 : Vignesh ramamoorthy : We check the videos, it's not there, maybe I'll I'll connect with you separately and I'll get some information. Is it it will be available for everyone, right? Not only those who attended the.
+24:42 : Prabakaran Testleaf : No, no, no, no, no. It's not like it's available for everyone only, ok?
+24:46 : Vignesh ramamoorthy : Okay cool.
+24:50 : Prabakaran Testleaf : Told like spend a one hour or like half an hour based on your time she'll learn other things, ok? Spend daily basis, then only you'll have a key practicing and learning all, all the things, ok? So.
+25:01 : Niraj kumar : After this support will be available after our course completion.
+25:06 : Prabakaran Testleaf : Yes yes, it will be available, ok, till your lifetime and recording also will be available and WhatsApp group also will be actively, ok? After a program also, whenever you want, you can ping us and then we'll support you.
+25:18 : Niraj kumar : Okay, thank you.
+25:22 : Prabakaran Testleaf : Yeah, I will share you this list, ok? Wait today or tomorrow we'll share you though, ok? Week waste Topics topics will share you.
+25:34 : Prabakaran Testleaf : Most of your supporter for a break. It seems ok. Anyway. Okay yes we'll start. Okay, let me record the session and share my screen.
+25:59 : Prabakaran Testleaf : Okay, just quick recap like whatever we discussed yesterday.
+26:05 : Prabakaran Testleaf : Okay, this is what we discussed retrieval pipeline. So rewrite semantic search and other things, ok, just quickly tell me like why we go for a rewrite, the query expansion query pre processing, quickly tell me what are the three steps pipeline.
+26:21 : Prabakaran Testleaf : So API wise or anything is fine.
+26:24 : Abinaya Prabakaran : Normally.
+26:26 : Prabakaran Testleaf : Normalization, ok? Then.
+26:28 : Abinaya Prabakaran : Expansion.
+26:29 : Prabakaran Testleaf : Expansion then the synonymic.
+26:32 : Prabakaran Testleaf : Okay, why we are doing this, anyone tell me? Type it or anything is fine. Just a quick recap, maybe like others also will get an understanding.
+26:44 : Prabakaran Testleaf : Anyone can tell me based on your understanding or else he'll just repeat it in another two minutes anyway. At least I just want to.
+26:50 : Nanda : Decision is kind of a conversion of lowercase to uppercase and removal of some special characters.
+27:01 : Prabakaran Testleaf : Not only that because like in ingested pipeline MongoDB, ok, the vector database, when we are injecting the data, so we have not done this like operational expansion and other things. Okay yesterday I showed you the code base rate, the dictionary files. So whatever the domain specific terms obviation or synonym mapping other things and all. So we will be making rack to understand.
+27:22 : Prabakaran Testleaf : Before going for a search pipeline, before doing the search, it will understand to get the more relevant result based on semantic. Yes, somebody yes you're to get the more relevant result. So obviously these are not something will be a domain specific. It is not a common one other thing. Yesterday we have discussed about the example of IP and then the ID. IP stands for many things, internet protocol and other things.
+27:43 : Prabakaran Testleaf : Yes. So it's a constant predictable format yes, all correct in a different way, ok? So there's for the reason only we are going with the query pre processing. In case if without query pre processing if you go means we'll get a result anyway, it will be retrieved from. But obviously it will not be a something domain specific. Sometimes when you are generating the test cases, sending to the LL, it'll.
+28:03 : Prabakaran Testleaf : Today like we didn't send it to the LL contacts, we didn't send. Before sending to the LLM may not understand the specific domain terms, that is possible. That is the reason we are going with the query reprocessing organization. Okay, so why BM twenty five will be helpful? What is the difference between BM twenty five and.
+28:23 : Prabakaran Testleaf : Vector where to use the comparison? Just quickly tell me.
+28:28 : Prabakaran Testleaf : When to use VM twenty five.
+28:34 : Bharathi : Phase the exact keyboard search whereas vector is a semantic search.
+28:39 : Prabakaran Testleaf : Obviously BM twenty base for the keyword search, like that is the semantics. Okay and BM twenty base score was calculated based on this three parameters. One was the term frequ.
+28:49 : Abinaya Prabakaran : And.
+28:51 : Abinaya Prabakaran : Invoice that frequency and the document.
+28:55 : Prabakaran Testleaf : Yes, thanks. Okay term frequency is nothing but how many times the word was repeated in the entire document. Okay an invoice document, how rarely it is defined? That was we are discussed with the metal right the gold one, ok? Very rare if it is a very rare one, it's a more value, and then document length, so we have discussed.
+29:15 : Prabakaran Testleaf : The comparison of the exam and PPT slide. So if the two persons are writing the same answer for the same question, ok, if some answer can be maybe like eight or ten lines, that is totally more than sufficient, but if the person is unnecessarily filling the words and then expanding the pages, that is not required, it's not a meaningful, not all record so obviously if the more document lengthments, it is not a mean.
+29:35 : Prabakaran Testleaf : It will be a least preference. Sometimes no preference also when calculating the.
+29:40 : Prabakaran Testleaf : And moreover, like we are not going to do anything with this BM twenty five. It will be automatically return algorithm in inside the database MongoDB. So score will be considered automatically, and then like only one thing like you have to keep it in mind when you go for a vector search normally the score will be zero to hundred. It is normally the normaliest one zero to hundred. But we are twenty five.
+30:00 : Prabakaran Testleaf : It may go beyond hundred also because of this term frequency. So that is the reason we have to go for a normalization before go for the.
+30:12 : Prabakaran Testleaf : Score normalization we have to do that is what the formula, so we discussed vector is already normalized, you don't need to do anything with this. But for a BM twenty five, you have to do a normalization. So with the basic formula, nothing else, ok? This one. Score minus this one you have to do that. Normally VM code will come from mongodp, but when you normalizing with hybrid, you have to do this. Anyway. You're not going.
+30:33 : Prabakaran Testleaf : To do manually write the calculations and numbers and all, ok? But still you just need to need to know this concept. Okay Once we normalize VM twenty five vector in the equal level, then we can go for the hybrid. Hybrid is nothing but it's a combination of both.
+30:47 : Prabakaran Testleaf : It's a combination of both, nothing else. So and initially like when we can use this zero point I mean keyword heavy or the semantic heavy, we have discussed last time. For example, in your project if you started with, you ought to go with the balance level, ok? Initially you should not go with the semantic AV or a keyword av. Okay in case if you're implementing a rack.
+31:08 : Prabakaran Testleaf : First you have to go with the balance level. Keyword level is fifty and eh vector level is fifty. So once you after some sprint, ok, for us like it took around like six to seven prints, ok, to get the better results. So till the time maybe three to four months once I implemented that, right? So till then, like we'll analyze and all the things we have done it, then only we have to switch to the either keyword or.
+31:28 : Prabakaran Testleaf : Semantic based on your project specific domain specific, ok? So this one we have discussed yesterday, so this is what the comparison we have discussed BM twenty five is perfect for the exact term match, hundred percent match, but there is mainly useful for the semantic wonder, meaningful one and handle the synonyms. And hybrid it will work both.
+31:49 : Prabakaran Testleaf : Okay and based on the weightage and other things, ok? So this is what we discussed.
+31:59 : Prabakaran Testleaf : We will see anyway, ok, after the pilot sessions lang chain we will cover it, ok? Then after we will compare and then i'll tell you what are the custom custom normalization we have done it like weight tuning and other things now. So like when you go for a line chain, there is a pre built packages libraries are available through that we can do that.
+32:22 : Prabakaran Testleaf : We'll go with the other things. Okay, before going into a re ranking, there was a topic.
+32:29 : Prabakaran Testleaf : Let me open the code base.
+32:50 : Prabakaran Testleaf : This we discussed yesterday BM twenty five and vector. Okay, Till now like we had to see the dimension and similarity, and then this one, ok. So we just discussed about this filters ID module title, ok, the standard and keyword difference we discussed, and then here.
+33:10 : Prabakaran Testleaf : So please tell me please repeat after please tell me like why we have chosen this field alone because in excel, ok, let me open the Excel.
+33:23 : Prabakaran Testleaf : Okay here you have multiple ways multiple columns, which means the headers, but we took the specific one here.
+33:29 : Abinaya Prabakaran : Because the remaining twos doesn't have any principle.
+33:34 : Abinaya Prabakaran : Considering them doesn't make any difference.
+33:37 : Naveen Kumar C : The semantic search and those fields are.
+33:39 : Prabakaran Testleaf : We need to speak louder, I'm not.
+33:41 : Naveen Kumar C : And takes this will be the app field for that we use.
+33:45 : Prabakaran Testleaf : It is obviously it's an off field, ok? Other fields under it's not a meaningful one and so.
+33:50 : Abinaya Prabakaran : Going slot.
+33:51 : Prabakaran Testleaf : Happening anyway.
+33:51 : Abinaya Prabakaran : I think.
+33:54 : Abinaya Prabakaran : Add any value to the search.
+33:57 : Prabakaran Testleaf : Correct yes, hundred percent right. Other fields are not needed, not meaningfully yes all are correct. Because like I want to have a test case, ok, with the semantic one means obviously these fields and I don't need to record automation version this under not required. Same way in a BM twenty five also. The BM twenty five it's heavily works on the keywords. Keyword search, ok? It's not a meaningful search.
+34:17 : Prabakaran Testleaf : Here also whatever I want ID I want as a exact match, ok? And then module and other things. So this one I required, but other things it is not at all required and not more meaningful. Okay, now tell me in case if I want to search in a traditional search, forget about MongoDB and other things, if you want to search anything manually, ok, if you want to search anything manually, whether I need to go.
+34:37 : Prabakaran Testleaf : To the specific this kind of a field steps or expected results, those this fields, one like this specific fields alone, if you want to have specific test cases or should I search everything among the six thousand, which one you will prefer.
+34:54 : Prabakaran Testleaf : The primary.
+34:56 : Prabakaran Testleaf : Anyway, it is an additional field also it is not required, ok? So let me go with an example. For example, you just parked your car in the park, you just parked your car in the parking lot, ok? Maybe you when you go for an outstation.
+35:10 : Prabakaran Testleaf : In vacation you meant, ok? Unlike you gave your car key to car key to your friend or to a neighbor, ok? So and it's a new car new car just can say it's not doesn't have a registration number, ok? It's a new car. So it is parked in somewhere in the mall, just like Mary number or PVR model, anywhere you parked it, ok? So which is having a multiple four, two.
+35:30 : Prabakaran Testleaf : Basements, ok? And then more pillars and other things. That's a parking lot just consider parking. Maybe you all went to the mall, right? When you go for a movies and other things. So in case it doesn't have any registration number of your car. So what are the things you will tell to your friend or to your neighbor to pick up your car to identify for the car, to identify the car? What.
+35:51 : Prabakaran Testleaf : What are the things? What are the things you will tell to identify, ok, this is what my identification of my car, go and pick it. Floor and pill and number, ok.
+36:00 : Prabakaran Testleaf : Brand ok floor number.
+36:03 : Naveen Kumar C : The car car.
+36:05 : Prabakaran Testleaf : Okay then.
+36:07 : Abinaya Prabakaran : Any unique, I.
+36:08 : Prabakaran Testleaf : Remember we don't have it actually leave about the card number yes it's big speak, sorry.
+36:13 : Niraj kumar : Listen.
+36:19 : Abinaya Prabakaran : Which I have added to the form.
+36:22 : Prabakaran Testleaf : Customization record, right? Yeah.
+36:25 : Prabakaran Testleaf : Customization ok parking slot number, ok, what are the other things Car futures? Futures like, can you please tell me Jyothi futures means maybe like which one you are.
+36:35 : Jyoti Ashtankar : Features like, like how the car condition.
+36:40 : Prabakaran Testleaf : Conditions. Okay ok ok Mileage, by the mileage how we identify the.
+36:47 : Prabakaran Testleaf : When you drive only we'll find a mileage right obviously it's part somewhere I just want to find out like because lot of cars are parked there, right? Maybe the for example my car is red color, ok? Same way, same identical, same brand, same model, maybe part next to me, next to my car, is it possible, right? In a parking lot, obviously is it possible.
+37:08 : Prabakaran Testleaf : Stickers if applicable yes any stickers, maybe like baby on board orphra or your child names exact place where you called row numbers like that. Okay.
+37:18 : Prabakaran Testleaf : Anything else.
+37:21 : Prabakaran Testleaf : Colors.
+37:22 : Abinaya Prabakaran : Maybe I if there are any.
+37:26 : Prabakaran Testleaf : How do you know.
+37:27 : Prabakaran Testleaf : Yes, I mean this is sorry.
+37:30 : Abinaya Prabakaran : Are there any unique model card paths around my car? Maybe that's an extended data like exactly where we can he can find the surrounding location.
+37:41 : Prabakaran Testleaf : That is the possible yes. Maybe like any other like.
+37:44 : Shivananda T S : And what we also.
+37:47 : Prabakaran Testleaf : Remote ok remote key you have it, ok? Maybe three floors are there and two basements, maybe it's a parking tall parking. Will you go every floor and then you will use the remote key? Where is my car is. Is it not a right option, right? Maybe just ok remote key is an option, but anyway, what are the other things, ok. These are all the things, whatever you told color brand, maybe.
+38:08 : Prabakaran Testleaf : Apartment and tech park stickers, ok. Okay, so this are all the information you can provide to your friend, ok? This all the information you can provide to your friend to identify your car. So based on this information, maybe first time you gave like my car is red color, ok? And then it is a maybe a BMW, any serious, it can be BMW, any serious. Okay, we'll take.
+38:28 : Prabakaran Testleaf : Normal one. Okay Tata. Okay it's a data punch, maybe the version, it doesn't have any registration number, if registration number is also that's the first priority, it doesn't have a registration number, maybe temporary one or if it is a brand new card, we'll go with the other one. So where the floor number pillar number and which basement basement one or basement two, those are the exact information you are providing to search your card.
+38:49 : Prabakaran Testleaf : In case, ok, unique modification or yes, any customization maybe you've done it in the unique modification Yes, that's also. In case if you're not providing any, those kind of information, whatever you want given me now, ok? If you don't provide any information to your friends, how your friend will go and search. Anyway, the single, maybe three basement and.
+39:09 : Prabakaran Testleaf : Two flows, maybe, ok? How you are going without remote key, ok, without remote. How we are friend will go and search for your card normally.
+39:21 : Prabakaran Testleaf : Maybe you just gave the brand name alone. It's a Tata pench or whatever. How we will go and find out.
+39:33 : Abinaya Prabakaran : With the remo.
+39:33 : Prabakaran Testleaf : Maybe at least, how.
+39:37 : Abinaya Prabakaran : Has to go and check each of the unregistered parts with the remote and checks whether it's unlocked.
+39:44 : Prabakaran Testleaf : Perfect yes that is what ok because without knowing any specific we want to find a specific among this almost hundred plus thousand plus cars, I need to have some specific information. Those are called filter fields, ok? Those are called filter fields. Key proximity sensors, ok, anything, everything else is all. So whatever you gave those.
+40:05 : Prabakaran Testleaf : That is for the attributes, ok? For example, my brand name that's attribute car color, that is an attribute, and if he customization stickers pillar number four number, this, those each and every information called, it's an attributes, ok? And combination of all of these attributes, ok, in every attributes, it's all combination of all of this it's called a metadata.
+40:25 : Prabakaran Testleaf : Metadata is primarily used to filter the search and sorting, ok? Filtering and sorting. That's it. For example, in case if you don't have any information about the guard only you have a basic information means you have to find every basement, maybe three basement is there, two basement is there, you have to go every basement and you have to find everyone like every tata car Tata model car, ok? And then you.
+40:45 : Prabakaran Testleaf : Or like you have to go every floor with your remote key, you have to find out where the car is part so that is what. Okay, this is what is happening without metadata also. In case if you don't have this metadata, look at come to here, look at vector. In case this role called metadatas, ok? This is all metadatas in case we don't have this metadata, so when you go for a search, it's internally go.
+41:05 : Prabakaran Testleaf : And search entire six thousand test cases with the all these fields in linked to stories loss modified, whichever is even not relevant, it will go and search entirely. That is happening internally, ok? It's not visible for you anyway, but it's happening internally in the vector database. So in order to have a specific field, ok, in case if you want mess you can add this field also.
+41:26 : Prabakaran Testleaf : That's totally up to you, but in case if you want everything, you want to narrow the searches, ok? You want to narrow the searches, for example, how many fields I have, maybe like ten plus ten thirteen fields I have it here, ok? Thirteen, fourteen fifteen, sixteen, ok. Sixteen fields I have it here. Instead of sixteen, I just want to have only those five, those six. I'm just.
+41:46 : Prabakaran Testleaf : Narrowing the searches filtering the searches. I don't want this to be searched and I don't want to waste my time. Version type automation manual link to stories and all. I want to have a search among this ID module title, ok? So that is the reason the metadata will helpful for you, ok? Only to filter your searches and to sorting, ok? So this is.
+42:07 : Prabakaran Testleaf : All about the metadata. Is that understandable now? Yes, no, that is the reason we gave this. Okay. This is customizable up to your based on your project, based on your domain, and whatever the test case you are having and user story also. Let me open user story and then show you.
+42:25 : Prabakaran Testleaf : Okay, user story, ok, we have a status dot name priority dot name, ok? This are all the filters. Can you see this? This is a filter, name itself we have it's a filter it's a metadata, ok? ID is in one of the attribute module is the one of the attribute title is one of the attribute, this all combined together is called as a metadata.
+42:45 : Prabakaran Testleaf : Okay, is that understandable thing? Yes, this is what is about the metadata.
+42:57 : Prabakaran Testleaf : So metadata product context and structure. For example, this is a test case metadata. So these are all the fields I can take in. Okay, the fields you can customize it's totally up to this is for the test cases and this is for the user story. Okay, what are the fields I want based on my search, I can customize it, I can do a filter. It's not ex.
+43:17 : Prabakaran Testleaf : It is do it is helpful to improve your recall filtering and other things. When you're doing a searches, instead of searching everything and then like giving the results, go and search this alone. For example, go and search on basement two alone and the pillar number four, there you can find my car among maybe two or three cars apart, go to pillar number four basement two, just.
+43:36 : Prabakaran Testleaf : Just find my car. Maybe if two identical cars also part there, this is my temporary registration number or this is my car registration number, go and find it. So how we are giving instruction to your friend to find a specific one car among the entire thousand plus car in the parking lot or the entire building in the mall, same like or the entire amount of these thousand test cases you are giving, you are just narrowing the searches, you.
+43:57 : Prabakaran Testleaf : Just narrowing the searches by using a metadata, ok? So this is what, is it understandable? So this is what will happen, ok? We thought metadata filtering you will be getting it, but unnecessarily will sometimes you will get a generic or other things for metadata, you will get a better recall and better searches.
+44:17 : Prabakaran Testleaf : Is it understandable team? Can we move forward? This is the reason we use this field, ok? When we are doing the injection itself. Any questions on this?
+44:28 : Prabakaran Testleaf : We'll have other five minutes, we'll have questions if any or else we'll move forward.
+44:33 : Suhasini : Yeah.
+44:36 : Janardhanan Narayanan : That's.
+44:42 : Prabakaran Testleaf : Voice is breaking actually not able to hear you.
+44:53 : Janardhanan Narayanan : Shall I go on?
+44:55 : Suhasini : You.
+44:55 : Prabakaran Testleaf : This is Jonathan and please.
+44:56 : Janardhanan Narayanan : Blah, so this is similar to the even in our projects for each of the databases they have a they create the indexes. So there's similar, this is the same as that.
+45:07 : Prabakaran Testleaf : Yeah, it is similar to that it's similar to that only, but it is narrowing your searches here, ok? It is just narrowing your searches in the metadata dB based on for example vector dB, if you go for a semantic one, it will go and say semantic meaning only on this fields, not everywhere, ok?
+45:24 : Janardhanan Narayanan : Even that includes the, I mean the the timing for the query searches, right? So by adding the indexes, that's what happened in our projects like.
+45:33 : Prabakaran Testleaf : Is like to narrow your searches, ok? Instead of searching in the entire, that's what I gave example. Instead of searching in the entire parking lot, you go to the specific filler and then you just find the car, ok? Just narrowing the searches by using the filtering, that's it. Because if we just want to have something ok now up among hundred we have only ten minutes we can filtering it, right? The same way metadata will help you to.
+45:53 : Prabakaran Testleaf : To filter the query based, I mean filter the searches based on your query, ok?
+45:59 : Janardhanan Narayanan : What a password.
+46:01 : Prabakaran Testleaf : So has the Yes yes, please go ahead.
+46:04 : Vignesh ramamoorthy : So when this.
+46:05 : Suhasini : You haven't any.
+46:08 : Prabakaran Testleaf : Minutes, Vignesh, when you're doing a searches only, the filtering will be helpful, ok? Not with injection, when you're doing searches vector vector to vector or BM twenty five. This is what the index I showed you, right? That is for the vector and BM twenty five, only with the success. When you're searching the result, it will go and search the entire MongoDB, ok? Instead of searching entire fields, it will go and n.
+46:29 : Prabakaran Testleaf : Only those five fields or six fields, then it will give you the research, ok?
+46:33 : Vignesh ramamoorthy : Okay, ok. Yeah.
+46:36 : Prabakaran Testleaf : Please go ahead.
+46:39 : Suhasini : Yes, so when we have a different kind of right other than the test cases, say for example only the confluence page, in that case, how will I decide what filter do we used?
+46:52 : Prabakaran Testleaf : It's totally up to you. What are the headers you have it, ok? Based on either by the page or headers, that's totally up to you, you can decide it. There is no standard, that's totally up to you. Okay. Here we took it as a text test cases like ID model we took it. It's totally up to you, you can.
+47:12 : Suhasini : Okay.
+47:15 : Prabakaran Testleaf : Okay team can I think no one else can we move forward? Okay.
+47:31 : Prabakaran Testleaf : Dimensions, ok. For example, normally just tell me.
+47:38 : Prabakaran Testleaf : Tomorrow like ok maybe tomorrow or after few days or few weeks we are going to implement rag in your organization. So what are the first question they will ask you? Maybe just tell me, it can be any questions. You are telling that like, ok, I just found a drag will be a helpful to generate the test cases for our project instead of writing manually, ok?
+47:58 : Prabakaran Testleaf : It will act as a regression suit and then like it will generate a test cases ok you are telling everything and then what are the questions they will ask you for implementation? Just tell me, maybe like you have submitted return on investment yes, ok. What data source you have used? Okay, then.
+48:16 : Prabakaran Testleaf : Tech stacks Yes. Cost yes cost obviously backend. Back end in since text text or what I mean database. Okay, security, yes.
+48:29 : Prabakaran Testleaf : Then anything else deployment, ok, who will do the maintenance? Obviously yes, data scalability, ok, then what are the other questions they will ask you? Maybe like you had submitted either POC and other thing maybe in automation would have faced it license, time to impro improve it, ok. Usage, how.
+48:47 : Ramesh : What existed system.
+48:50 : Prabakaran Testleaf : Sorry Ramesh.
+48:51 : Ramesh : Prefer rag will be better than exist existence.
+48:55 : Prabakaran Testleaf : Yes yes that's obviously what problem solve and the occurrence, ok. Any other things duplications? Duplication in the sense? I didn't get it. Accuracy ok.
+49:09 : Yuvaraj S : We are injecting now so there will be any kind of duplications right?
+49:15 : Prabakaran Testleaf : That will talk today, ok? They'll talk today that we can remove it, yeah. It's possible. Okay, so in case if you want to implement anything, ok, this domain and domain also yes. Yes. So all are these other questions should be raised, ok? So in case when it comes to a rack, ok, they will ask you the first and foremost, any new implementation, they will go with the cost in.
+49:34 : Prabakaran Testleaf : In company perspective, they will go for the cost, ok? How much cost is involved? Cost is based on, ok, the mongodp cost maybe like when you are set set up in a MongoDB, you are seeing free tire one M three sorry M one M M three M thirty ok that there is a cost involved. Cost based on what in MongoDB itself, how many have you noticed the cost based on what.
+49:56 : Prabakaran Testleaf : How many of you noticed in body files setting up.
+49:59 : praveen kumar : Based on storage.
+50:01 : Prabakaran Testleaf : Storage, obviously it's a storage, ok? Yes. Usage it's different but storage actually when you're sending a database the data storage obviously because in order to store a data, ok, I mean in order to store the data, the cost will differ. For example, even if we are buying a mobile also based on the storage and other things.
+50:19 : Prabakaran Testleaf : Other configuration, the price will be different, right? Even a single mobile. For example, one day GP will be somewhat like twenty five thousand or thirty thousand. Maybe if you go for two fifty GB and other things, the price may higher. So based on this storage, the price will differ. So when it comes to a storage, the dimension will play a vital rule, ok? So we are done with the what was the dimension we have used.
+50:39 : Prabakaran Testleaf : Mysterl, it was one zero two four.
+50:43 : Prabakaran Testleaf : Yeah, it's one zero two four yes. Here, mister we have used since it is open source. Look at the opening, ok, the wide used embedding models in an enterprise level. So there is a two models are available text embedding three small, which is having the one five three six dimension and another one more text embedding, three large model, which.
+51:03 : Prabakaran Testleaf : Double time of the dimension, three zero seven two one five three six and three zero seven two. These are the other models, which was a bird, ok, it has on Azure opening. Azure opening has nothing but inside the Azure opening is deployed, ok? The same dimension. Model is open only LLM is open A only nothing no difference. Okay, this is the dimension numbers. Okay, can.
+51:24 : Prabakaran Testleaf : Anyone tell me like what is the embedding number like one zero two four we stored it right in MongoDB based on your understanding and we'll go back to week number one, the transformers embedding under we discussed, right? It will be converted into a meaningful word and then it will be stored. Okay, so just.
+51:40 : Prabakaran Testleaf : Understanding tell me. Okay.
+51:43 : Ramesh : Token ID.
+51:45 : Prabakaran Testleaf : And I say ok that is the ok afternoon embedding will be.
+51:49 : Naveen Kumar C : Probably will probably be word that is stored in stored in the form of.
+51:55 : Naveen Kumar C : Vector form or a dimension where the nearest word will be.
+52:00 : Naveen Kumar C : Stored in that number. So the nearest number I mean each and every time for a word it is stored in a form of a number and it is in a form of a stored in a dimension we cannot imagine that dimension currently only three dimension we are able to imagine, but it is stored in all values.
+52:20 : Naveen Kumar C : Stored in different different parts so that whenever we search for a specific word that possible value will be coming up. Based on the previous word.
+52:29 : Prabakaran Testleaf : I obviously you're correct, ok? What it will get but just closely slides few things as to say whatever you told almost close, ok? Wait let me show it in the MongoDB. This is what we all have done it.
+52:55 : Prabakaran Testleaf : Okay, just take the Myster model and then the opening model both now. Okay, this was the embedding we stored it, ok? What was this embedding? It was the specific one or entire test cases we stored it.
+53:10 : Prabakaran Testleaf : The first itself I told you, last week I told you, it was for entire test cases or there any specific fields.
+53:18 : Prabakaran Testleaf : No no waited actually entire test case which means when each test cases are stored as the embedding, one embedding, for example, this test cases are stored as one zero two four dimension.
+53:29 : Prabakaran Testleaf : Okay, this one test cases, ok? This one TC zero zero five, this end date test cases are stored as a one embedding. Same way other, ok? So totally it's a different each test case stored as one embody. So one zero two for dimension. So what is the embedding about it is having a semantic and meaningful, ok? The similar meaning, which means all the test.
+53:48 : Prabakaran Testleaf : Okay here this one description type prerequisites, all other all others converted into a meaningful one based on the LLM pre trained data, the mysterly mister Lia. So in case.
+54:01 : Prabakaran Testleaf : Comparatively one zero two four or one five three six one zero one five three six the opening model will have a more dimension. The embedding is what about it is about the semantic or the meaningful search, right? Because the each words or each token, not a word, each token will be converted into a meaningful one. So obviously, which will be preferred one five three six or one zero two four dimension.
+54:22 : Prabakaran Testleaf : Which one will have a more meaningful, more semantic one, more meaningful conversion. When you are converting this into one five three six obviously.
+54:31 : Prabakaran Testleaf : One five three six is obviously because more dimension means it has more trained data, pre trained data with the LLM itself and then more neuron layers, more intelligence, obviously the more accuracy in the output also, ok? Obviously, one, five, three, six is referred. What about three zero seven two comparatively among these three one zero two four one five three six and three zero two two, which will have more prefer.
+54:51 : Prabakaran Testleaf : Preference, more, more preferred yes obviously three zero seven two, right? Because it will have a more trained and other things so more dimensions and more accuracy.
+55:02 : Prabakaran Testleaf : Now the how the storage will be calculated, you can open your MongoDB, what was the storage.
+55:10 : Prabakaran Testleaf : I'll go to vector search and vector search.
+55:16 : Prabakaran Testleaf : Okay here you can see six thousand almost like six thousand eight hundred test cases, twenty eight point seven four MB. This was my storage and for user this is BM twenty five it won't cost much because here we are embedding anyway, user story this one nine user stories almost like seven ninety six KB only. Okay, that is a calculation to ok don.
+55:37 : Prabakaran Testleaf : Like again you're going for a calculation because continuously by just a basic one, not an eligible job not like yesterday, just a basic multiplication and addition, ok? Most of you when it comes to a maths, ok, their face will go sad, the reason. Okay, it's a basic storage calculation. Okay, what you can do is parallelly you can take a calculator.
+55:58 : Prabakaran Testleaf : Either open it in mobile or in a system, ok? Parallel show you, you can also do that.
+56:08 : Prabakaran Testleaf : Yes. Okay, documents. How much doc, how many documents we have ingested? It is six thousand eight fifty four. Currently, in my mongodip I take it, ok? Same one six thousand eight fifty four. Because each test case is converted as one embedding, right? One amension, so I'll take it as a six thousand eight fifty four document.
+56:28 : Prabakaran Testleaf : Apparently you can also do that. Okay dimension, what was the dimension we have used multiply by one zero two four.
+56:37 : Prabakaran Testleaf : Then bytes per number here, ok? Now I'm getting somewhat seventy lakhs, ok? Six thousand into one zero two four bytes per number. Here you can look at this. So which one we have used in our MongoDB when you're storing and embedding, either it's a float or integer.
+56:58 : Suhasini : Let's look.
+56:58 : Prabakaran Testleaf : This this number.
+57:01 : Prabakaran Testleaf : Note because it is having a decimal points, right? Integer is a whole value. Note is the decimal point. Okay, floor sixteen and thirty two, most of the databases internally having the floor thirty two only not sixteen. So four bytes per dimension obviously per dimension it is four. So we have to multiply it by four again.
+57:22 : Prabakaran Testleaf : So I'm getting somewhat like two throw something. Metadata and index over it, like ok it is very so just leave it, ok? This three alone we can take it now. So this is the byte actually, we convert into a byte, right? Four bytes per conversion, so this is totally two crore eighty lakhs seventy three somewhat byte. How to convert into a KB.
+57:41 : Prabakaran Testleaf : From bytes to KB KB to MB MB to GB, what was the formula basic one we learned in school.
+57:49 : Prabakaran Testleaf : Sorry. Speak louder.
+57:53 : Naveen Kumar C : Two one zero two four.
+57:55 : Prabakaran Testleaf : Zero two four because that was the basic one. So byte two KBI had done it, so twenty seven thousand four one six KB. How to convert into MB again divided by one zero two four. How much is the MB? It is twenty six MB storage I need to store this six thousand eight and let me come to.
+58:15 : Prabakaran Testleaf : MongoDB now. How much is it twenty eight point seven four? Is it very close because metadata and Index I didn't add its metadata I didn't add it. Normally, just with the document I calculated. Is it very close, including metadata, obviously it will come, right? Twenty eight. Maybe like one or two. Yes. So this is how calculate storage should be calculated, ok? So when your.
+58:36 : Prabakaran Testleaf : Proposing the rack or the implementation to your organization, ok? So when you're asking for a storage, how, how many how much storage you need and how you sorry how much storage do you need if they ask your question, you have to calculate how many documents you have first, ok? You have to calculate how many documents. Here we have a six thousand documents. We have a ten thousand and other than also and what are the models you are going to use? Mister.
+58:56 : Prabakaran Testleaf : Model one zero two four in case if you're going with the text large number in three zero seven two means you have to calculate the three zero seventy ok let me do that calculation as well. Six thousand eight fifty four.
+59:12 : Prabakaran Testleaf : Six thousand eight thirty four. The mention I'll took one, five, three, six, better go with one five three six. One five three six. Then bytes per number obviously it's a four.
+59:27 : Prabakaran Testleaf : Now we'll convert into a one zero four.
+59:32 : Prabakaran Testleaf : Zero two four bytes to KB KB two MB, so forty MB I require the storage, ok? Forty MB record the. Is that understandable till now? Approximately forty MB. Is that understandable?
+59:48 : Prabakaran Testleaf : Guys yes, thank you. At least type it in the chat, maybe a sunday mode, ok? Type it in the chat or voice out and tell me, ok? If you understood only then I can proceed. Okay.
+1:00:03 : Prabakaran Testleaf : So this is what the real time storage example. For example, like you have a thousand document means one five three six dimension maybe ten MB and then medium enterprises, one lakh document. We have only six thousand, maybe like all of them having ten thousand or twenty thousand, so totally one GB. What was the storage of mongodify is five twelve MB and large scale.
+1:00:23 : Prabakaran Testleaf : You have a ten legs document, then you will go for the more storage, ok? This is what.
+1:00:28 : Naveen Kumar C : How will sorry to interrupt, will you define the document based on if it is not Excel PDF or confidence?
+1:00:37 : Prabakaran Testleaf : Here I have converted each test cases one, right? Each one test case has one document, one user story has one document. Not about the excel. If you retrieve from Jira and other other part of the input source, ok? One user story you can consider as one document, one test case you can answer as one document. It can be Jira, AID, anything.
+1:00:58 : Mukti : So do we need to convert this for sure into an excel? Like any document or something.
+1:01:05 : Prabakaran Testleaf : No, no, no, not required the first last week itself we told you there is no necessity it has to be converted excel. Okay, each test case or each user story, each requirement converted into a single one, ok? So you can split and do that also that's up to totally you, but only one thing each test case will be converted one embedding that will be our more meaningful search.
+1:01:24 : Mukti : We have a regressions available in Jira already.
+1:01:28 : Mukti : And that scenario.
+1:01:30 : Prabakaran Testleaf : But with.
+1:01:30 : Mukti : I think we have three scenarios we want to merge the user story, the existing test cases in Jira or as Naveen just mentioned, we have any other document of PDF like confidence and that how we should proceed about it.
+1:01:46 : Prabakaran Testleaf : Now to repeat it again, please?
+1:01:48 : Mukti : I'm saying that.
+1:01:50 : Vignesh ramamoorthy : Sources of document are probably.
+1:01:53 : Mukti : Like we have regression suitable in jira. We have a Jira story and as other mentions, we have another PDF or we have a.
+1:02:06 : Mukti : Confluence document or any wiki page. In that scenario, how we are going to proceed with this.
+1:02:14 : Mukti : How we are going to ingest the data into the database.
+1:02:18 : Prabakaran Testleaf : It is all related to the same requirement, same requirement or the different one. It's, if it is the same like either you can club it.
+1:02:24 : Mukti : The suitest would be having as you just showed six thousand test cases and it is for one application, we have around six thousand test cases we came up with a new user story, we want to generate the test cases for that user story on the basis of what we have the data available for the test basis existing test.
+1:02:45 : Mukti : Then we have user story, we might be having few attached documents which could be from confluence or wiki. So in that scenario how we can proceed.
+1:02:56 : Anil Kumar TestLeaf : Yes Mukti. So I understood your question, so you have multiple resources, right? One from zero, one from conference, right? And different resources and we keep video pages also.
+1:03:08 : Anil Kumar TestLeaf : So you want to ingest all this resources into.
+1:03:14 : Mukti : Exactly, correct.
+1:03:15 : Anil Kumar TestLeaf : So you need to maintain the individual collection for it, ok? Suppose if you want to ingest from zero and new stories to maintain one collection for it and you should have one format for it. And for wiki, we'll be having a format, wiki will be some having some filters the standard pages like head based on the headings. So you can have, you can you can create a metadata.
+1:03:37 : Anil Kumar TestLeaf : Like filter options, however you need to filter this wiki pages and create a metadata like Json that we have done and you need to convert the wiki pages into a JSON format and any other, available format that is suited for the pages. Then you need to ingest into different collection. So.
+1:03:56 : Mukti : So.
+1:03:56 : Anil Kumar TestLeaf : Should be maintained.
+1:03:58 : Mukti : So for every individual source, we would be have one set of metadata. Is that correct? And that needs to be again?
+1:04:05 : Anil Kumar TestLeaf : As for user story that is different for test case is different for WIKIPPI pages, the format will be different. No, metadata will be different. So based on the resource that we collect from the.
+1:04:16 : Anil Kumar TestLeaf : That we collect, we need to have a respective collections and with respect to metadata filtering options. Same filtering options will not work for complete all the resources.
+1:04:25 : Mukti : Okay.
+1:04:27 : Prabakaran Testleaf : And one more thing addition to Anil's point, ok? In case if a structure chunking will use for the unstructured data unorganized data, right? Okay, each chunk you can take it as a one thing, one, one embedding I mean sorry, one, sorry, one dog. Each time you can take it as a one document and then you can proceed and store it, ok? How you're storing it in DB? That's.
+1:04:48 : Prabakaran Testleaf : Reasons. Without changings directly you can take as a test case and other things and in case if this, if you're going with the other like web URL conference anything, if it is a chunking in each chunk you can take it as a one. That's it. Is it understandable how to calculate the storage.
+1:05:08 : Praveen Kumar : One question about the float Prabha, how we decided that float, I'm little confused in that.
+1:05:14 : Prabakaran Testleaf : You know, we didn't decide that every vector database internet is written, ok? They are supporting four thirty two, ok? That is what stored, this is what four thirty means it's more accuracy compared to the others, that is the reason I'll just show you. Look at the screen here's internally supports in the vector database, ok? We didn't decide it. We are not. Now.
+1:05:34 : Praveen Kumar : Yeah.
+1:05:39 : Prabakaran Testleaf : Okay, I all understood. Okay, this is how you order calculate the storage, ok? That is how it is showing here as the memory also, the twenty eight twenty eight MB and other things.
+1:05:48 : Hema Chandra Mohan : Buckeran, with other document types, right? The calculation you told, can you show that as an example? Because if you take the word document.
+1:05:59 : Prabakaran Testleaf : Media.
+1:06:02 : Hema Chandra Mohan : Yeah, it might be different, right? The document headings is not going to be the same.
+1:06:08 : Prabakaran Testleaf : Actually like PDF and other things and all you can go for a chunking Chunking we didn't discuss till now, ok? Because how we are chunking either by a page or by a header or by a table of kind of just like table of kind of how we are chunking, ok, take book as an example, hundreds of pages will be there. Each pages if you are chunking, each pages if you are doing as a chunking one chunking, so under chun.
+1:06:29 : Prabakaran Testleaf : You'll be getting it. Okay in the Excel it's a single sheet. Each test cases we have done it. When you go for a chunking other format pdf or word and all each chunking you can store it as a one document that is but chunking we didn't do that. When you go for a langue, we'll discuss about a chunking, ok? But other format you have to do with the chunkings unorganized status. Each chunk has a one document.
+1:06:52 : Prabakaran Testleaf : Is it ok Hema.
+1:06:53 : Hema Chandra Mohan : Yeah.
+1:06:54 : Prabakaran Testleaf : Anyway, like, you didn't practice chunking, ok, but anyway when you progress with the language and we'll see that. But this is how it has to do. Okay, each and will store us a one document.
+1:07:05 : Hema Chandra Mohan : Scroll down to show the formula again because it's bytes per.
+1:07:10 : Prabakaran Testleaf : This screenshot also fine.
+1:07:13 : Prabakaran Testleaf : Might take along with this also.
+1:07:18 : Prabakaran Testleaf : Okay anyway, it's not zoomable, ok, take this.
+1:07:23 : Hema Chandra Mohan : But.
+1:07:24 : Prabakaran Testleaf : There's additional metadata and index and all like it is not a standard based on vector database, it is already defined like we cannot see it. So, but approximately till bytes per number, this three, you can calculate and give the approximate storage.
+1:07:39 : Prabakaran Testleaf : The difference between like almost one point eight or two MB, right? What whatever we stored and with the exact MongoDB we calculated same.
+1:07:48 : Prabakaran Testleaf : So.
+1:07:48 : Hema Chandra Mohan : Index overhead is something that we give, right? Like a buffer or.
+1:07:54 : Prabakaran Testleaf : Yeah, the index for nothing is the vector index we have created, right? This is what the metadata index this one. How many index we are creating it, but BM twenty five those.
+1:08:05 : Prabakaran Testleaf : This one.
+1:08:07 : Hema Chandra Mohan : So you earlier said that the mister one is based on the storage, right? But yesterday when I tried to create more index, more than three, then it was not letting me to do that and it was asking for upgrade. So it is based on the usage also, right?
+1:08:26 : Prabakaran Testleaf : The usage here you can look at this disclaim I mean notification you have received three search and vector index limit for a M zero free tire which mean on a free tire of MongoDB, only three index are allowed. In case if you want to go with that you have to upgrade. Yeah.
+1:08:42 : Prabakaran Testleaf : Upgrade option if you go means so.
+1:08:44 : Hema Chandra Mohan : Meant was like it is not only based on the storage amount, but also based on the feature usage also, right?
+1:08:53 : Prabakaran Testleaf : Both both storage feet air you'll have a five twelve MB. If you go for other one you will have a more storage, ok? And you'll have more index creation also. Can you see this? Storage here you can see two GP, two GP and ten GP storage. In the free time.
+1:09:06 : Hema Chandra Mohan : I got that, but what I meant was like, the cost is based on both storage and usage.
+1:09:13 : Prabakaran Testleaf : Yes yes yes.
+1:09:14 : Hema Chandra Mohan : You might have only less than five hundred MB, but I wanted to create more index then it is not going to let me do that, right?
+1:09:23 : Prabakaran Testleaf : No, it's not letting to them. Always the free time will have a limitations even if you also free version, you can upload like ten documents or something. There is no other thing, but if you go for a go chargeability goal you will have more documents and then the chargeability you can upload more documents. That's the limitations in a free time, obviously, based on cost, everywhere cost is involved. Even if you are using.
+1:09:44 : Prabakaran Testleaf : Also the rate limit will be there using a models and other things, ok? Maximum three indexes allowed anyway, but total within five twelve mp, you can use within three index, you can store most of the document up to your five twelve MB, but three indexes alone, Index is totally three. But you can ingest other six thousand other ten thousand also. You can use.
+1:10:04 : Prabakaran Testleaf : Up to five twelve B, but index limit is three.
+1:10:08 : Prabakaran Testleaf : Now you understood.
+1:10:11 : Hema Chandra Mohan : I don't see I agree cost is based on storage and usage, right? Yes, but you are saying it's one purely on storage. That's where I couldn't agree. But anyway fine, we can continue.
+1:10:26 : Prabakaran Testleaf : Actually cost is based on both because you'll here you will have two restrictions. One one is five twelve the storage restriction. Other one is index restriction. So obviously it is based on both only. But.
+1:10:38 : Vignesh ramamoorthy : So I think Rebecca, only for the free free tire I think the three entry restriction is there but when you go for the upgraded version it it is completely based on the storage. I think there won't be any entry restrictions applicable on the right? Yeah, yeah, I got it. Got it.
+1:10:55 : Hema Chandra Mohan : Okay, that makes sense. Okay.
+1:11:01 : Prabakaran Testleaf : So this is what the real world ok then maybe this kind of if you have a ten legs documents and all you have ten GB storage one lake one, maybe one GB. So this one normally, ok. So we'll move forward.
+1:11:17 : Prabakaran Testleaf : Okay this is the storage cost estimation among the different vector database, ok? You can just take a look and then we'll move. We are using MongoDB at loss storage. This is what, and then.
+1:11:28 : Prabakaran Testleaf : AWS DBs. And sometimes it is not a standard they will change it also, ok, in a frequency, in a separate intervals, ok? We have to it. So anyway, like, ok, just to calculate the storage, ok, if you want to do company most will ask you how much storage you need, how much cost is involved. So for basic calculation dimension is more.
+1:11:49 : Prabakaran Testleaf : Okay.
+1:11:52 : Prabakaran Testleaf : We'll move forward.
+1:11:54 : Prabakaran Testleaf : Okay distance, we'll talk about it with ok this two will come back and talk.
+1:12:00 : Prabakaran Testleaf : Now we'll go with the retrieval, ok? Till yesterday we are completed with the hybrid, ok. Re ranking. Okay yesterday I just gave some brief overview about the re ranking. Why reranking was used, ok? When I talk about this pipeline. Here I just talk about a rerun. Can I can.
+1:12:19 : Prabakaran Testleaf : Can please recall and tell me.
+1:12:22 : Prabakaran Testleaf : Why rerank will help you for you? Why reranking is required after we've done the vector search or hybrid anything, the re ranking will do that. At least recall and tell me, just I just gave maybe one or two lines to get the IQ result, ok?
+1:12:39 : Prabakaran Testleaf : Any other things?
+1:12:39 : Naveen Kumar C : The best value matches, the right one that we are looking for.
+1:12:43 : Prabakaran Testleaf : Right twenty years almost. Three ranking. Yes, top key results is obviously correct. And you can at least elaborate, maybe if you can recall.
+1:12:55 : Prabakaran Testleaf : Okay, and here fine. Re ranking. For example, we done the vector search reorder retrieve documents. Yes. Reordering the retrieved documents Yes. In a vector search yesterday what we what we did is wait, let me open the application also maybe yesterday like we did the vector search VM twenty five. We got some.
+1:13:14 : Prabakaran Testleaf : Documents, ok, some orders.
+1:13:19 : Prabakaran Testleaf : Let me show you itself will have better understand.
+1:13:24 : Prabakaran Testleaf : In a vector search, ok, I'm just asking something. Diagnostic reports with patient via WhatsApp.
+1:13:33 : Prabakaran Testleaf : I got some file results. Okay, I mentioned as limit as fine. I got some five results. This is the top K results, ok, top K results from the MongoDB. So how the searches happened vector search, it is based on the semantic one. For example, whatever the query I asked shared diagnosis report with patient via WhatsApp, ok? It will go to the mystery embedding model, it will conver.
+1:13:54 : Prabakaran Testleaf : Embedding, and then.
+1:13:56 : Prabakaran Testleaf : Already stored embedding is there, right? Mongodb. So based on the embedding vector comparison semantic one similarity it will give you the results. This is the result I got it. But do you really think like, for example, instead of search fine, I'll just put it as twenty. I'm getting top twenty now. Okay, this was the.
+1:14:17 : Prabakaran Testleaf : Based on my semantic source similarity score. Okay score is nine zero three nine zero one nine zero one three just keep on decreasing because based on the vectors and semantic score, it is giving me the order. Okay, do you think it's really.
+1:14:33 : Prabakaran Testleaf : Based on the query user, for example, intent of the user? I asked for the diagnosis reports via WhatsApp for the patient, ok? Do you think all the twenty will be relevant as per the semantic score order? For example, first one consultant dashboard, my appointments opy dashboard. Do you think it is.
+1:14:53 : Prabakaran Testleaf : Relevant to the query which I asked? It's a semantic, it's a meaningful, ok? When compared to a query and then already stored one, the test cases are user story, it is meaningful, ok? The meaning are same, it is both are similar, it is embedded. That is correct. But it is relevant to my question, what is the question I asked diagnosity reports with? Whatsapp? This is what the question I asked. It is all relevant.
+1:15:13 : Prabakaran Testleaf : To the question. Obviously no. Because it is retrieved based on the semantic search, based on the meaningful one. Same way, we'll come to a BM twenty five, same. I'm just searching for the same one, ok? I just got based on the keyword, ok? Based on the keyword I just got some test cases, top ten. Okay, first one reports clinical reports diet checklist.
+1:15:35 : Prabakaran Testleaf : Is this intent to I mean, this is the user intent. It is relevancy compare both test case and the query question I asked. Obviously it is not relevant, ok? Because VM twenty five will work on keyword and then vector will work on the semantic. It is a meaningful semantic, what are the? It will go and compare based on the semantic sir.
+1:15:54 : Prabakaran Testleaf : Okay ninety percent both are matching semantic words are similar, so I'm giving this test cases to you. This is what vector search will do. Ninety percent ninety percent eighty nine percent. This all will do. But when I go and search on the, sorry, when I go and verify with the query and then answer, question to the answer simply, ok? For example.
+1:16:15 : Prabakaran Testleaf : If you're writing some questions, ok, answer maybe meaningful or semantic, but it is exactly match or not, whatever the question I asked, I want the exact result. This is relevancy or not. The question is relevant to the answer or answer is relevance to the question. That is ok, it will not be. That is the reason we'll go for the re rank.
+1:16:36 : Prabakaran Testleaf : Now all understood.
+1:16:39 : Prabakaran Testleaf : What is re ranking because you will get a semantic results or a keyword result, but it will not be a some Not everything. For example, if you are receiving twenty test cases, first ten will be a meaningful semantic, maybe relevancy also. Other five will have a very low relevancy and last five will be a no relevancy. Maybe it is not related to even question.
+1:16:59 : Prabakaran Testleaf : But since it is giving you the twenty results, why? It is meaningful and based on similarity semantic score. If very low score also you will get it. Okay, how many of you are you tried yesterday, even if you're asking anything which is not available in the MongoDB, we stored six thousand plus test cases, ok? So you are asking a question which is not rele.
+1:17:21 : Prabakaran Testleaf : Vector search will give some results based on similarity, maybe the query words and semantic meaning it will give some results, how many have i tried yesterday? Yes, I've, you tried it. Maybe after the session or anything. How many of you tried? Why it is giving the result vector says because it is based on a meaning semantic. Even if you ever very similar percentage, one percentage also it will give you the result.
+1:17:40 : Prabakaran Testleaf : Not with hundred, ok? That is the reason it is not a relevancy, but it is a semantic. So that's the reason we'll go for a re ranking. Whatever the query we retrieved the top ten top twenty twelve test cases that has to be reordered as per the user query in a better example, we'll go to Amazon.
+1:18:15 : Prabakaran Testleaf : I'm looking for.
+1:18:17 : Prabakaran Testleaf : Same night shoes from men.
+1:18:20 : Prabakaran Testleaf : Okay I got the night. Oh my god. I'm getting only nike other than ok.
+1:18:32 : Prabakaran Testleaf : Okay, now I got the different one. Okay, I'm asking for a nike shows, ok, for a men with a yellow color. So this is what semantic, the similar one, right? The meaningful one because I got the similar one. But is it really really relevance to my question? Because what I asked is like here I'm getting some bold fit campus and all. Is it relev.
+1:18:54 : Prabakaran Testleaf : Obviously no. But it is a similar. It's a semantic similarity, ok? It's a meaningful one, but it is not a relevancy to my questions, ok? It is not relevant to my question. This is what not I asked. I asked for mike. So I should get only nike. Okay, that is the reason we rank will come into the picture.
+1:19:14 : Prabakaran Testleaf : Because before sending the LLM context to the LLM, we have to do this or else we will send a semantic test cases similar test cases to the LLM, so based on LLM We'll test cases. Will that be a good? Okay, Instead of the right one, you may send a semantic one LLM will generate a test case. Will that be the right one, obviously no, ok? So the holistination other things is possi.
+1:19:33 : Prabakaran Testleaf : That is the reason re ranking will be comes into picture. Okay, how we are going to do a re ranking by using yellow, Nothing else, we are using a yellow only. There was two methods, ok? Earlier, cross encoder cross encoder or by encoder is nothing but it is like a, it is a transformer model. It's not like a larger llmiss. It is.
+1:19:54 : Prabakaran Testleaf : Small language SLM and other things small transformers llm, which will have a very less data sets and trying data sets, ok? It's all our transformers embedding both are common, but it is having a fixed algorithm, ok? Maybe like don't worry, we are not I'm not going to explain this formula max and all, ok? Does a fixed algorithm, ok? It is written based on the cro.
+1:20:14 : Prabakaran Testleaf : Encoder. Based on this it will give you the re ranking. But nowadays recently LLM will do that. Okay, let me compare with this Yahoo effectively LLM will be helpful compared to the traditional RNS.
+1:20:33 : Prabakaran Testleaf : Cross encoder what it will do i'll tell you. Just a basic.
+1:20:48 : Prabakaran Testleaf : Yeah query.
+1:20:53 : Prabakaran Testleaf : I'm getting a response also.
+1:20:57 : Prabakaran Testleaf : What cross encoder will do? It will convert it into a vector.
+1:21:05 : Prabakaran Testleaf : Convert into a vector. This also it's already stored vector, ok? Already it is in the vector format.
+1:21:11 : Prabakaran Testleaf : We'll compare one by one separately.
+1:21:19 : Prabakaran Testleaf : Separate. Okay, just like for example if you want to make a summarization, two persons are writing an essay, two persons are writing an essay, ok? For example, myself and Shankar, we both are writing an essay for the same topic, same topic, ok? The third person come and verify, first I have to read this thing. Second I have to go read and shanker essay. Then after I'll come to.
+1:21:39 : Prabakaran Testleaf : A conclusion, ok, then I'll give you the proper output. This is what.
+1:21:46 : Prabakaran Testleaf : Normal cross encoder will do, and moreover, this will not have, this is the traditional approach and it is having a fixed algorithm also fixed algorithm fixed formula based on this, it will do the re ranking. And moreover comparatively LLM it is not equivalent intelligence, ok? Cross input will not have equal intelligence equivalent pre.
+1:22:06 : Prabakaran Testleaf : Data and other things. But LLM, ok, oh wait, I'll need to make you to understand, ok. He is having that standard formula to give a re ranking score. But LLM will deeply understand context intent, and then nonse.
+1:22:23 : Prabakaran Testleaf : Why LLM will understand context and intent comparability to cross encoder Both are the transformers model internally they have a transformers embeddings and everything. Why LLM will understand the context and intent better based on your understanding till now, please tell me why yellow.
+1:22:38 : Ramesh : We are training that along with the data.
+1:22:41 : Prabakaran Testleaf : So obviously LLM is the large data sets, ok? More pre trained data, more billions of parameters and more intelligence, more neuron layers, obviously, ok? That is the reason, ok, yellow will be more helpful when you're doing a re ranking compared to the traditional one of RRF is nothing but ranked fusion, ok? That's a cross encoder only, ok? No.
+1:23:02 : Prabakaran Testleaf : Because we are not going to use it. Most of the organizations are switching the llm BASE ranking. Okay, now you all got this understanding, right? How why re ranking is preferred that you all understood? Yes? So we are going to use the LLM only.
+1:23:20 : Prabakaran Testleaf : Any questions.
+1:23:22 : Prabakaran Testleaf : Any doubts or it maybe getting confused? Why re ranking.
+1:23:28 : Prabakaran Testleaf : At least if you understood tell me ok you are understood I'll move forward.
+1:23:31 : Abinaya Prabakaran : Can you just limited also. Can you show me the comparison between like a traditional and.
+1:23:39 : Abinaya Prabakaran : I will take a screenshot.
+1:23:42 : Prabakaran Testleaf : Okay wait, I'll show you.
+1:23:58 : Prabakaran Testleaf : Take this.
+1:24:09 : Naveen Kumar C : Rebecca, can you explain that.
+1:24:13 : Naveen Kumar C : One second.
+1:24:19 : Naveen Kumar C : Don't get that. Sorry, ok.
+1:24:23 : Prabakaran Testleaf : Nose is an amazon. I'm asking some query, ok? My shoes for a low men color, man a low color, ok? What we'll do is first it will query ok query it will take separately the traditional, ok? This query it will take separately and then convert into a meaningful one. Convert into a meaningful one. Then after it will go and check the.
+1:24:44 : Prabakaran Testleaf : Products, what are the product was there, then it will convert already the stored vector anyway. So it will compare both of these vectors, ok? Compare each vectors.
+1:24:55 : Prabakaran Testleaf : Not with the relations.
+1:25:00 : Prabakaran Testleaf : Of both. It will compare each vector so which means the semantic, not with the relation or the relevancy.
+1:25:19 : Prabakaran Testleaf : This is ok this is for the cross encoder. But yellow.
+1:25:29 : Prabakaran Testleaf : Will analyze the.
+1:25:31 : Prabakaran Testleaf : The intent of the user.
+1:25:36 : Prabakaran Testleaf : Have you understood? Because cross encoder will take this query separately whatever I asked, ok? And then they already stored the product that will separately and compare better on each vectors compare the each vectors, ok, but not with the relation, not with the relevancy to the question and answer. But LLM will analyze the intent.
+1:25:55 : Prabakaran Testleaf : What is the user user intent? I want to have a night shoes only with the. That is what my hundred percent entire intent. So yellow analyze this entirely and then it will give you the result. Okay, now which one you will prefer? If you get a nike show means you should get a nike show only, not with the this bold feet or campus. Now you understood naveen.
+1:26:15 : Naveen Kumar C : Nike with hello, it'll approximately give me the LLM will give me the nike with yellow and other things I mean whatever we are seeing is the old method cross encoder is what respond.
+1:26:27 : Prabakaran Testleaf : Hundred percent it may not give a record but it will give you, but compared to the yellow it was very less, ok? It was very less, nothing else.
+1:26:34 : Naveen Kumar C : Thanks for.
+1:26:35 : Prabakaran Testleaf : The old time someone models we have used it, ok? Nowadays, most of them doing with the LLM because we are not just knowing not going to write their test cases and other things. So for LLM re ranking, you can use this as higher lower end model. So here in our application we are going to use the graph only, ok. Let me show you one thing.
+1:26:55 : Prabakaran Testleaf : For example, in your organization, you are going to use the.
+1:27:00 : Prabakaran Testleaf : Open AE models.
+1:27:04 : Prabakaran Testleaf : Comparison because here also we are going to use and other things, ok? GPT, five point five let me copy this and then put it.
+1:27:14 : Prabakaran Testleaf : This is for the GPT five point five. The higher end model.
+1:27:21 : Prabakaran Testleaf : I'll go with the other lower end model. Here what we are going to do, we are just going to analyze the question and answer, the user query to the response, nothing else. Just a reranking only. For that do we really need this higher end model or can we go with lower end model? Just a re ranking. We are not going to use intelligence, we are not going to write a test I mean LLM is not going to write a test cases.
+1:27:42 : Prabakaran Testleaf : Lowering model obviously fine, right? So that is what we are going to do it in the real time. Ok, let me take this.
+1:27:50 : Prabakaran Testleaf : Maybe GPT four meaning.
+1:27:55 : Prabakaran Testleaf : This is a lower end model, any three point five is not showing. I'll take that very lower end model.
+1:28:06 : Prabakaran Testleaf : This is for the input it seems to let me check. This is for the input.
+1:28:12 : Prabakaran Testleaf : Broadcast and output, ok.
+1:28:24 : Prabakaran Testleaf : Because like the more intelligence, more pre trained data set that are not required since we are not going to generate test cases, we are not going to write a creative intelligence nothing we are not doing. We are just going to compare with the question and answer. So for that lowering model is enough, ok, the cost also involved because if we everything if we use GPD five point five reason and model means obviously.
+1:28:43 : Prabakaran Testleaf : Your cost and tokens and all will be good for a task. So organization also will not prefer that. So you have to use that switch between the models for a reranking and other things, you can go with the lower end model and for a test case generation, the final step, you can go with the higher end model, ok? Is that understandable?
+1:29:01 : Prabakaran Testleaf : Why we are going for a LLM, why we are going for a re ranking? Is that understandable? Can we move forward? Yes, thank you.
+1:29:09 : Prabakaran Testleaf : But in our application we have used everywhere graph only, not other applications since it's open source, but keep it in mind real time like ok this is how like you have to do ok when you're implemented in your organization, first for a re ranking and I'll go with the lowering model, and finally test case generation and other things and all go with the higher end model for a better accuracy.
+1:29:31 : Prabakaran Testleaf : So this is what the LLM reranking process. Okay, this is an example. This is an example, we'll see that. For example, you want to have the react developer direct react developer in China with the three plus years of experience. Okay, you have a document which means the MongoDB just considered as a MongoDB, Senior development four years experience.
+1:29:49 : Prabakaran Testleaf : In Chennai and rate relevancy one to ten with recently. Okay, this is what the best comparison when you have a traditional re ranking or with the LLM re ranking, how it will be compared with the query and the response of the users. Just take a look and then try to understand, take a minute and try to understand. If you have any questions, you can ask.
+1:30:13 : Prabakaran Testleaf : Very simple LLM will compare the intent of the user, intent of the user by the question. What are the query you're asking, it will compare response and query both. Both are relevancy or not. If you ask for a, I should get A alone. I should not get B I should not get C, ok? The relevancy should be there. So that will be.
+1:30:33 : Prabakaran Testleaf : Yes. Yeah.
+1:30:34 : Ramesh : I have question again.
+1:30:40 : Ramesh : That query.
+1:30:41 : Prabakaran Testleaf : Okay Corey is this one React developer mentioned in three plus years.
+1:30:47 : Ramesh : So here to the key point for the experience in Chennai location.
+1:30:53 : Prabakaran Testleaf : Document you have this year, Korean and locate, create developers three plus years, this is what your requirement. This is what your you want a react developer in Chennai location with the three plus years of experience. Okay, before LLM re ranking, the hybrid result, this is how you will be getting it. Maybe vectors also you'll be getting like this. Maybe how many have noticed yesterday, maybe a few of you, right? So the semantics s.
+1:31:13 : Prabakaran Testleaf : Imilar one you will be getting it when you're using a traditional one. Semantic one you will be getting it similarity. But not intent to the user.
+1:31:24 : Prabakaran Testleaf : Because you can see the reason also here because react keyword matches high, that is the reason it has come under top zero point eight five score, and here.
+1:31:33 : Prabakaran Testleaf : React developer and good keyword match, that is the reason you come under the zero point eight here. Full stack developer it is low score zero point seven. But when it comes to an LLM, it will go and check the react developer Chennai and then your experience, all other things, ok? Each and everything it will compare and then analyze the user intent, ok? You want to have this, he or she want to have this, then.
+1:31:53 : Prabakaran Testleaf : Then after this will be a right choice, ok? What are the retrieved results from MongoDB? You will be having this ten top ten until analyze by the LLM, then it will give you the ranking order. Now you understood.
+1:32:07 : Prabakaran Testleaf : How the re ranking will be helpful because vector search alone will not solve your problem. The alone will not solve your problem. That is where hybrid comes into picture. And after such also, before sending the to the LLM, we have to do this. But for this we use the lower end model, that's what I showed you the pricing because we don't need to spend much of our token.
+1:32:27 : Prabakaran Testleaf : Okay, that will go for a task because the organization will be very specific on the cost involved whenever the new implementation or projects anything they will prefer on the cost. So that is the reason we are going to this enterprise level. Okay, can you, can we all move forward? Is that ok? Is it understandable?
+1:32:43 : Prabakaran Testleaf : Why are you ranging cell phone? Yes. Okay, they're same with the user story also. Anyway, we're going to practice. Okay relevancy, accuracy will be there and contacts are obviously it will understand the context, ok? And then processing time. Okay, we'll have a small quiz. Okay, now tell me, why did resume forty five react.
+1:33:04 : Prabakaran Testleaf : Developer churning three point five S core higher than the resume eighty two react developer Mumbai five years. This is what example we have seen it, right? This one, the same eighty two. Okay, what is the answer?
+1:33:16 : Prabakaran Testleaf : No, look read the question, it's not a year.
+1:33:20 : Prabakaran Testleaf : It's a B.
+1:33:24 : Prabakaran Testleaf : Because LLM understood the locat.
+1:33:26 : Prabakaran Testleaf : Key requirement query making more relevant despite having a few years of experience. Because the intent, intent I want to have it is minimum three plus years, it can be four or five, that's not issue but I want to have a specific location of China, ok? The user intern, that matters.
+1:33:43 : Prabakaran Testleaf : We'll go with the next question. Okay, what makes LLM re ranking superior to traditional RRF? RRF is nothing but stands for reciprocal ranked fusion or cross controlled both are same terminology both are same cross encode and model. Llmiss are foster enhancement can understand context internally Yes, this is what, because llmiss can understand the contex.
+1:34:03 : Prabakaran Testleaf : And the intent of the user and explainable reasoning. Reasoning in the sense like the logical thinking, ok? Why this is relevant? Why this is not relevant? Okay, ranging and mathematical. Instead of a math relying on mathematical formula because if it is a static one mathematical means we have to go with it, whether it is right or wrong, but it will not have a intelligence.
+1:34:24 : Prabakaran Testleaf : Not entirely but ok in the store, user story example, ok, just think and tell me why did user one two four user story one two four? Two factor authentication rank one after LLM re ranking for query, user authentication login with MFA two factor, ok. I'll show this. Okay, take a look and then answer this. Take.
+1:34:44 : Prabakaran Testleaf : And read.
+1:34:51 : Prabakaran Testleaf : I think I I put everything as a beach seems I have to change the options, answer options. Okay, maybe like you choose whichever is having a long answer, is that true? It's not biased right obviously not influenced. Okay.
+1:35:08 : Prabakaran Testleaf : Because the LLM recognize MFA multi factor authentication, two factor authentication the same concept because authentication making it the most relevant match, ok? It's not semantic, it's a relevant, it's relevant it's not semantic.
+1:35:21 : Prabakaran Testleaf : Okay.
+1:35:28 : Prabakaran Testleaf : Duplications.
+1:35:35 : Prabakaran Testleaf : Okay, duplication context duplication and compression. Okay duplication.
+1:35:40 : Vignesh ramamoorthy : Just one suggestion.
+1:35:44 : Vignesh ramamoorthy : So far we have explained.
+1:35:46 : Vignesh ramamoorthy : Part by part. So even in the embedding we had some minor parts, right? So.
+1:35:53 : Vignesh ramamoorthy : Is it possible that the test leaf team can prepare a pictorical representation of those things.
+1:36:01 : Vignesh ramamoorthy : Dedicatedly for each sections like say for example for ranking re ranking, we have two options. One is the default one and one with the LLM, something like that. So if you can provide such kind of document, it would be easy for us to revisit and understand.
+1:36:23 : Vignesh ramamoorthy : Detailed way, but yeah, and that's my suggestion.
+1:36:28 : Prabakaran Testleaf : Yeah, sure, sure sir, but not today, give us the time we'll work on tomorrow and then we'll share it to you, ok? Sure. Sure. Okay, either in the mind map or with the PDF documents, notes, ok, we'll share it with you but not today by tomorrow, ok? We have other session and afternoons also today is not possible, but tomorrow.
+1:36:44 : Vignesh ramamoorthy : Yeah, whenever it is possible, yeah. Thank you.
+1:36:46 : Prabakaran Testleaf : Sure sure don't. Okay we'll notes, you can go and revisit, ok? Do that.
+1:36:53 : Prabakaran Testleaf : Okay, now I have a question here, ok? Contacts D application compression. Okay, first we'll go with the duplication. Okay, so for example, I'm searching something.
+1:37:04 : Prabakaran Testleaf : Wait, let me go here. Okay, take the same query anyway.
+1:37:11 : Prabakaran Testleaf : Okay I'm asking this query shadow diagnosis report the patient WhatsApp I got some kind of a test cases on a vector search, ok? Same query, ok, I'm having in the BM twenty five also. So is there a possibility, will I get the same test cases on both of it VM twenty five vector? Maybe not one, maybe few also.
+1:37:31 : Prabakaran Testleaf : Yes, because I'm searching for a sam query.
+1:37:34 : Prabakaran Testleaf : No, I will sometimes I'll be getting it also not not necessarily every time, but sometimes yes. Obviously, for example, if I ask anything for patient registration.
+1:37:49 : Prabakaran Testleaf : Looking for patient registration in resource I'm asking in BM twenty five. Okay I'm having this TC zero one two TC zero six seven, something I got some test cases. Okay, same I'm doing in vectors also so anyway, it both are works different. One is with the keyword, one is with the semantic, but sometimes when you go for a larger level fifty documents fifty document hundred test case I want to have it.
+1:38:09 : Prabakaran Testleaf : So if you want to have it, at that time, so sometimes I'll be getting the same test cases also in vector as well as the M twenty five that is possibility. Here you can see TC zero zero seven, maybe this just like this, ok? We would have got the same test cases. So will that be a good approach if I send both of them to the LLM as a context for a generation of test cases.
+1:38:31 : Prabakaran Testleaf : Will that be a good one?
+1:38:34 : Prabakaran Testleaf : Because we are going to send three after re ranking, we'll send it as a only when you're going with the hybrid, ok? Will that be a good one because it will have a duplicate steps duplicate test cases, right? It'll have a duplicate document. For example, here BM twenty five I received ten test cases vector search and this mean ten K test cases. So there are two test cases are duplicates, so which means VM twenty five also we have.
+1:38:54 : Prabakaran Testleaf : Two same test cases and identically same test case I have a vector also. So obviously two should be removed, ok? So only I should send eighteen test cases. Is that understandable? Unnecessary to increase my token and then it will small my results also when generating the test cases by LLM and moreover LLM will understand maybe four test cases are similar, it is identical, it.
+1:39:14 : Prabakaran Testleaf : It is same test cases. Okay, these are all maybe more important, that is the reason they mentioned four times. LL will understand, is that a possibility? Yes, no. Allisonation yes.
+1:39:31 : Prabakaran Testleaf : Okay, so this is what.
+1:39:37 : Hema Chandra Mohan : Why not we go directly with the hybrid search with the fifty fifty percentage.
+1:39:42 : Prabakaran Testleaf : So that is what we are going to do him, ok? We'll go with hybrid only after hybrid only, we'll do the due duplication, ok? Either one also you can go VM twenty five and you can go, ok? But we are going to do with hybrid, ok? That is the industrial. We are going with hybrid. Take anyone you can go with it. And sometimes what will happen here we have a client's data, we.
+1:40:03 : Prabakaran Testleaf : Registered six thousand plus clients data unique data in MongoDB. Sometimes when you are doing there could be a duplicate in MongoDB also in session, that is possible, right? Because human may make errors we also human even make errors, so that is also possible. So before sometimes when you're doing a vector search, I have already duplicated maybe like few of you done the twelve thousand two times you have ingested, right.
+1:40:24 : Prabakaran Testleaf : When you are searching yesterday, someone not sure about the name, someone like you searched on BM twenty five vector, you got the same test cases twice. How many of you noticed? Maybe if you, same test cases you got it twice based on the score. Why? Because it's both are similar. Both are same test cases. So that is possible, so the possibilities are right. That is the reason we go for the deduplication.
+1:40:44 : Prabakaran Testleaf : We have to remove the duplicate records and we have to send the unique records to the LLM to generate the test cases, ok? It is understandable.
+1:40:53 : Prabakaran Testleaf : Why due duplication is affective.
+1:40:57 : Prabakaran Testleaf : Okay, ok. When it comes to a deduplication, there is a two.
+1:41:04 : Sambath : We are.
+1:41:04 : Prabakaran Testleaf : Oh, sorry I mean.
+1:41:07 : Prabakaran Testleaf : Continue that please piece.
+1:41:09 : Sambath : See in the after search rate we are doing the re ranking, so we already have the, you know, top ranking test cases, right? So, why don't we.
+1:41:19 : Prabakaran Testleaf : The test cases we are having, ok? But based on the user intent and the user intent and then answer. It is not identifying the duplicate, right? For example, two test cases you are retrieved search, ok? Both are similar. So it will order in the one two, right? Obviously, it is not removing the duplicates. It is just ordering it.
+1:41:39 : Sambath : Yeah, but in the order we I'll be sending only the first one, right? So I don't need to send the rest of these stuffs, right? Because I already reran the test cases.
+1:41:48 : Prabakaran Testleaf : You will not have sent only one test cases obviously. For example, if you want to send a particular model, each model you have a ten plus twenty plus test cases. You're going to send it the entire asset model, I'll show you where you are going to practice it today, ok? You are not going to send only one, ok? You'll send more than one test cases as a context to the not only one. Okay, that is the reason when you're sending ten test cases.
+1:42:09 : Prabakaran Testleaf : Okay, you have to remove the duplicates. Maybe once you remove duplicates, you will have eight test cases. Those alone is a better context and then you will do this.
+1:42:17 : Sambath : Okay, so I think before we rerank, right? So anyway we are searching data and test cases, why don't we remove the duplicates and then re rank it? So.
+1:42:27 : Prabakaran Testleaf : I'll just complete this, then we'll get a you will not have this.
+1:42:30 : Prabakaran Testleaf : I'll complete this piece, ok?
+1:42:41 : Prabakaran Testleaf : Here indeed duplication we have two types. One is the contact view duplication, other one is the document view duplications. Okay, just by the terms itself, just anyone tell me what is context due duplication, what is document duplication? Just a basic understanding by the terms itself to try and then answer.
+1:43:01 : Prabakaran Testleaf : Anyone, type it or anything is fine.
+1:43:11 : Champak Bakthavachalam : Sense like the source we are giving itself having a duplication. The context is like the search is bringing some duplicates. So.
+1:43:19 : Prabakaran Testleaf : This absolutely right, ok? For example, here I have.
+1:43:23 : Prabakaran Testleaf : Test cases.
+1:43:26 : Prabakaran Testleaf : For example, this two, I have a two identical test cases, maybe similar, ok, TC zero zero five, maybe number can be different, but both are just based on the meaning based on the semantic one both are similar test cases or with the comparison of the word, either with the word or with the meaning both test cases are the similar or identical. So this is the document.
+1:43:46 : Prabakaran Testleaf : Document deduplication. If I remove one, it's a document duplication. I'm removing entire one test case, entire two test cases, ok? When it comes to a context, just we'll go here, just look at these two test steps, two test cases, two test steps.
+1:44:01 : Prabakaran Testleaf : How many steps are common here? The first steps launch the application that is common in both of them. Second step log into the application with valid credential Both are common. Click on patient service tab and select registration from your third step also common, and then like, ok, maybe first three steps are common, ok? So same like you can come here, look at this.
+1:44:22 : Prabakaran Testleaf : Launch the application, this is common port and launch the application is common Fifth and launch the application. Anyway, these are the common step. Same like you have a multiple common steps. For example, we'll take an example.
+1:44:35 : Prabakaran Testleaf : In test cases.
+1:44:39 : Prabakaran Testleaf : Six test cases.
+1:44:44 : Prabakaran Testleaf : Eleven, four common steps.
+1:44:48 : Prabakaran Testleaf : Last two steps, six steps are each test case have a six steps just considering six steps you're having each test cases. In that four steps are common. Just like how we.
+1:45:02 : Prabakaran Testleaf : Last two alone its differs based on the modules, based on the user story requirements, everything. So do we need to send everything because it's a repeated words repeated steps. You see this launch application is repeated. Log into the application with valid credential is repeated. Okay, if I want to send ten test cases as a reference, as a knowl.
+1:45:22 : Prabakaran Testleaf : Knowledge base to the LLM as a context to the LLM, is it a good approach to send everything the repeated one to the LLM? Yes, no. All ten test cases, just consider all ten test cases. Do we need to send everything? It's a repeated. Obviously no. So what will be the impact in case if I send all the test cases with the repeated set? What will be the impact.
+1:45:43 : Prabakaran Testleaf : To the LLM to generate the new test cases? What will be the impact?
+1:45:53 : Prabakaran Testleaf : Could be just think and tell me, more token will be consumed, ok, then any other things, token.
+1:46:00 : Prabakaran Testleaf : Okay, apart from token.
+1:46:04 : Prabakaran Testleaf : No, no storage is not about it, ok? Because.
+1:46:07 : Ramesh : Manual integration, information is required to be, choose the.
+1:46:15 : Prabakaran Testleaf : Obviously manual interestination yes yes Abinaya.
+1:46:18 : Abinaya Prabakaran : The data is compromised because of the sequence.
+1:46:22 : Prabakaran Testleaf : Abhinia I'm so sorry I'm not able to hear you. Maybe not sure from my side, could you please player.
+1:46:28 : Abinaya Prabakaran : So the data is compromised whatever we.
+1:46:31 : Prabakaran Testleaf : Is compromised. Okay.
+1:46:34 : Prabakaran Testleaf : Because if it's repeatedly mentioned something yellowsnate. It may understand, ok, these are all the standard steps. So I, I can write this four standard steps as a common. There is a possibility biased outputs, obviously this is biased output yes, so these are all are will happen, ok? That is where, ok.
+1:46:54 : Prabakaran Testleaf : Context you duplication will comes into a picture. Duplicate info yes, of course duplicate info, anyway, like the result will not be a proper, which means comparatively. So obviously it may influence the LLM, it may buy us. It may give a bias result. So document means we can remove entirely one test case or other things. Context duplication means what we can do this, we can keep this first.
+1:47:15 : Prabakaran Testleaf : First four steps common, ok? First four steps common, and then what are the test case differ from two, right? We can take it. So obviously, if we take four steps as a common as a one time and then the remaining two steps from other six test cases, what will be impact LLM solution less hallination obviously.
+1:47:41 : Prabakaran Testleaf : Understandination.
+1:47:45 : Prabakaran Testleaf : Less tokens.
+1:47:49 : Prabakaran Testleaf : Bios, no influence.
+1:47:53 : Prabakaran Testleaf : And what are what else will be getting it that advantages of it because of this contact due duplication, we will remove duplicate entirely steps from among this all we remove entirely first four duplicate steps repeated steps. What else will we'll have less less token bios, any other things.
+1:48:08 : Prabakaran Testleaf : It's quick, quick, type it.
+1:48:14 : Prabakaran Testleaf : Any other things? Maybe this fourth ok fine. So this will be happened, that is the reason we have to remove the duplicates, ok? More relevant, you will get a better output also yes, more relevance, ok? You'll get a better output, and what else.
+1:48:31 : Prabakaran Testleaf : Security, I don't think it comes into place but anyway ok Performance will be faster obviously not faster, like it will be better, ok? The output response, everything will be a better one. So that is where context due duplication will come into a picture. Okay, in our application like we have implemented only document due duplication, ok, whatever application we give you right this one, ok?
+1:48:51 : Prabakaran Testleaf : We implemented only con con document due duplication, it will remove the entire test cases, not with the contact space, but when you are going with the organization level I mean in case if you want to implement, you can choose anyone that's totally up to you, ok? Whether you want to go with the context, whether you go on to the document duplication, this totally up to you. You can go with that, ok? So is that understandable? Why.
+1:49:12 : Prabakaran Testleaf : Why duplication is required? Anyway, we are going to practice this, ok? It is all there in the application here, this is what new duplication and all you are going to practice it. So the concept of due duplication is understandable, right? Yes, no, please confirm, we'll move forward.
+1:49:30 : Prabakaran Testleaf : Hey either one you can implement yes, contacts or document implementation yes, anything you can go with it, but we implemented only document, you can go with the contacts, but preferably like I personally prefer and like in organizational larger level context due duplication will helpful. Why? Because it will have a more meaning compared to the document.
+1:49:48 : Prabakaran Testleaf : And then it will have a less tokens, ok? Because entirely removing test cases I can remove some steps alone, that will be a better one.
+1:50:01 : Prabakaran Testleaf : Before going forward, we'll take any Q and A if you have any questions, please ask and we'll move forward. We'll go for a practice after that.
+1:50:11 : Prabakaran Testleaf : I think Jonathan you raised your hands, please go ahead first.
+1:50:15 : Prabakaran Testleaf : We'll have a five minutes and then we'll give a break.
+1:50:17 : Janardhanan Narayanan : The data duplication step that comes before the re ranking is it November or after reranking.
+1:50:23 : Prabakaran Testleaf : After re ranking because reranging will just do a ordering, ok? Whatever the retrieved results you have it from you got it from the vector dB, you searched vector search, you got some ten test cases reading will do ordering. After re ranking, it will find out whichever is a duplicate will be there either based on context or based on document, then it will remove.
+1:50:43 : Janardhanan Narayanan : You can't be more efficient if we do it before sending it to the rewriting because then the rerun itself we are using an LL, so will it be more efficient if we can, I mean you do deduplicate before sending it to I mean, just a thought.
+1:51:01 : Prabakaran Testleaf : No, no, that is not the right way wait. Because.
+1:51:08 : Prabakaran Testleaf : Because the re ranking will be based on your vector and BM twenty five search, ok? It will not directly go for a due duplication wait. I'll show you.
+1:51:21 : Prabakaran Testleaf : The entire Process by step process. First you will do the query pre processing, ok, it has happened or you just made a template, then vector search BM twenty five, then hybrid. Once the hybrid search is done, you got some kind of a document, right? Ten document or twenty documents, ok? So based on this hybrid search only it will come compare, ok? BM twenty five got five documents vector I have five document.
+1:51:42 : Prabakaran Testleaf : Maybe I'll have a duplicate one. So combined of these two, I will first remove the duplicate I mean I'll I'll just do the reranking, ok? Whatever the things will be there. I'll just do the reranking. Anyway, we'll practice it, you will have it wait. I'll show you. Then after you go for the D application, not before that. Close.
+1:52:00 : Naveen Kumar C : The code.
+1:52:03 : Naveen Kumar C : How is it sending to things? It'll be it'll give us a better clarity than UI. Okay.
+1:52:09 : Prabakaran Testleaf : Yes is after a break I'll explain you ok once I complete this, you will practice, then after a practice I'll explain the code one by one where we have written the major files for the backend, where we written the front end files, where the AP is calling everything I'll explain it, ok?
+1:52:23 : Prabakaran Testleaf : Yeah, surely I'll explain. I'll explain in a detail. Only to only one file we have written entire backend configuration and front end we have written separately. I'll explain you after the day. Okay, any question on this? Reduplication and rewriting things.
+1:52:43 : Prabakaran Testleaf : If yes, please go ahead.
+1:52:50 : Abinaya Prabakaran : Aren't he doing anything before.
+1:52:53 : Abinaya Prabakaran : I mean at the time of data initiation to remove the prefix?
+1:52:58 : Prabakaran Testleaf : The ingestion like ok we didn't do anything. We just collected organized and then we ingested. After when you come for a retrieval only we have to do all this process. It is a retrieval pipeline because like this all you cannot do before injection because this is the LLM required because if you want to do the re ranking LLM is required. Before injection are we used any LLM, obviously no, right? We just ingested. We didn't use ll.
+1:53:18 : Abinaya Prabakaran : Yeah, I mean, I understand the concept I mean the flow you have explained. I'm just asking if there's a different query like since even when we practice like if we keep uploading that the test case file you have given with different methods, either by code or by UI or by postman it is accepting the whole set.
+1:53:39 : Abinaya Prabakaran : Six thousand test cases and every time it is again creating embedding again creating and storing in the collection. So.
+1:53:47 : Abinaya Prabakaran : Is there any option to avoid that.
+1:53:53 : Prabakaran Testleaf : A new elaborate your question, please?
+1:53:57 : Abinaya Prabakaran : Thing is like.
+1:53:59 : Abinaya Prabakaran : With the with the you have provided every time we run the code it will create embeddings for that entire test case file and then stores it in the mangodb, right?
+1:54:11 : Abinaya Prabakaran : In the collection we have created. So like for example are we is there any possibility to take any steps to avoid injecting duplicate data not through manual, but I mean not not not by manual, but by setting up any.
+1:54:28 : Abinaya Prabakaran : Filtering or breakdowns there.
+1:54:35 : Prabakaran Testleaf : Anil.
+1:54:36 : Prabakaran Testleaf : Because I'm not able to catch up clearly.
+1:54:40 : Anil Kumar TestLeaf : So I want to.
+1:54:41 : Sankar TestLeaf : It's possible before.
+1:54:45 : Sankar TestLeaf : We do some other duplication step also we possibly.
+1:54:52 : Prabakaran Testleaf : She has for a duplication remote, right? Yes yes, that is possible. Yes, that's possible, but it will not be much effective, ok? It will not be much effective because once you retrieve the result because sometimes we may ingest a duplicates and other things weren't vector and M twenty five it may retrieve the search engine, the MongoDB search engine also will give you the duplicate result, either with the keywords or.
+1:55:12 : Prabakaran Testleaf : With the semantic meaning, ok? Because more than eighty five percent if both are similar, either with the keywords or either with the meaning that is identical, ok? That is a duplicate, it will be considered as a duplicate. The threshold is ninety five normally preferred to remove the duplication. So obviously after the I mean after the injection only it is preferable. But before it is possible, but that's not recommended.
+1:55:36 : Prabakaran Testleaf : We understood.
+1:55:37 : Abinaya Prabakaran : Yeah. Yeah.
+1:55:39 : Prabakaran Testleaf : Because I'm so sorry actually I'm not able to hear your voice clearly. My thing I think I need to check my laptop, that's the reason. Yes Naveen Kumar please go ahead. Yes, Avinaya, please, please continue if you don't not done.
+1:55:50 : Abinaya Prabakaran : I got that. Okay.
+1:55:52 : Prabakaran Testleaf : Yes Navin.
+1:55:58 : Prabakaran Testleaf : Naveen are you there?
+1:56:00 : Naveen Kumar C : Yeah, sorry, there was some. Yeah, here, when I was just seeing the overview of an rag architecture we had ingestioned retrieval and generation, right? In that architecture, now we in the retrieval itself internally we are using LLM to re rank things, so internally we are already using before the generation itself we are using LLM there, right?
+1:56:20 : Prabakaran Testleaf : Yes obviously before generation itself you use the LLM, that is the reason we can go with the lowering model because the year we don't need a much accuracy in other things. We just want to find out, ok, based on the keyword or with the meaning, whether it is duplicate or not, ok? We can set a threshold, for example ten words are there. I can compare if more than eight words or nine words or eight word is there, you can take it as a.
+1:56:41 : Prabakaran Testleaf : Duplicate and then remove it. Just a logic. So far that I don't need a more higher and model, so we can go with the lower end model, that's it. Just a redirect here.
+1:56:51 : Naveen Kumar C : Got it, got it. Probably if you practice and if you see, we'll get more things. Yeah, thanks for.
+1:56:56 : Prabakaran Testleaf : Yes, yes yes.
+1:56:59 : Prabakaran Testleaf : Okay, I hope no one has raised their hands, ok? Any questions? If no questions, we'll go for a break.
+1:57:07 : Sambath : Okay, for removing the duplicates also to be used or how do we do that?
+1:57:16 : Sambath : For the notification, right? Are we going to use the LLM or are we going to remove the duplicates?
+1:57:25 : Prabakaran Testleaf : Did not get you, I think I have a problem in.
+1:57:28 : Anil Kumar TestLeaf : Yeah, I still your wife is not clear somewhere.
+1:57:30 : Sambath : Okay, so I'll take my question here.
+1:57:39 : Prabakaran Testleaf : Let's post your question somewhere guys like we can go for just pause your question somewhere and answer while explaining the code for duplication and explain it in end to ended.
+1:57:52 : Prabakaran Testleaf : Okay I'll explain. I'll explain what you, ok? Well explaining the code after break I'll explain, ok?
+1:58:16 : Prabakaran Testleaf : LLM will not use for a deduplication, ok? That is the keyword method there's a code logic, not llm, ok? Only for the re ranking and some not LLM somewhere. Okay team like go for a break and restore by eleven, ok? Restore by eleven.
+2:16:06 : Prabakaran Testleaf : Team, so hope everyone back.
+2:16:16 : Prabakaran Testleaf : Please take back I think like we have already done hope we're in back restart.
+2:16:32 : Prabakaran Testleaf : Let me share my screen.
+2:16:42 : Prabakaran Testleaf : Okay team so we'll start. Hope everyone back. Okay, ok.
+2:16:49 : Prabakaran Testleaf : Now we are done with the context duplication and other things, ok. So now we'll go with the application.
+2:16:59 : Prabakaran Testleaf : So till yesterday like we just complete we completed with hybrid ok today we talked about re ranking and deduplication and summarization, ok? It is nothing but I'll just run and show it to you. Firstly, we'll go for the re ranking I'll just run the application and then I'll explain you walk you through the code base.
+2:17:18 : Prabakaran Testleaf : Where it is calling and other things. Okay, before going here.
+2:17:24 : Prabakaran Testleaf : This is the file. Okay, here you can come under client, you can expand this.
+2:17:31 : Prabakaran Testleaf : One by one. You can expand the client.
+2:17:35 : Prabakaran Testleaf : SRC, processing unsearch, ok? These are all the files, this is for the front end prompt schema manager query pre processing, summarization. This VM twenty five hybrid query re ranking. This all is written for the front end. And to connect with the background, back end there is only one file. Just you can scroll down and.
+2:17:55 : Prabakaran Testleaf : SRC, sorry, server. Server index dot js. This is the file, I opened it here.
+2:18:03 : Prabakaran Testleaf : Okay, this is a single file where we have done all the backend implementation, ok? This is a single file where we have done all the implementation for the BM twenty five vector search re ranking new duplication, everything, ok? We have done all the implementation here. Okay, so that is where it is having the it is called as like a brain or.
+2:18:24 : Prabakaran Testleaf : The backbone of the entire application. It is the entire backend. It is processed here. Okay I'll just go with one by one.
+2:18:33 : Prabakaran Testleaf : Still yesterday like we have seen with hybrid, ok, this all front end files are written with the same logic. Why with the same logic? I mean, why with the same similar functional function is different, but the logic is same. Why? Because front end will have this component. Can you see this, this all will be having a similar size of similar size of such boxes and filters, everything will have a similar set similar size.
+2:18:53 : Prabakaran Testleaf : So this all code is written in the similar. Okay I'll go with one by one. First I'll go with the.
+2:19:01 : Prabakaran Testleaf : Re ranking.
+2:19:03 : Prabakaran Testleaf : Okay, this is the file where we have the most of implementations for the front end. I'll go one by let me close this.
+2:19:19 : Prabakaran Testleaf : This is the API, ok? This is the backend APA, it is calling the re ranking search. I'll run and show you.
+2:19:31 : Prabakaran Testleaf : Go to network tab.
+2:19:33 : Prabakaran Testleaf : Okay I just had some query and click search. Okay, can you see this? Re ranking search JS, this is the file. So this is what the file I have opened it here rewriting search this is for the front endpoint. Then you can go.
+2:19:52 : Prabakaran Testleaf : This is the payload. Okay, this is the payload, we are sending it to the shared patient via WhatsApp where it has been sent, I'll show you.
+2:20:02 : Prabakaran Testleaf : Okay this is what patient WhatsApp is all the method.
+2:20:14 : Prabakaran Testleaf : And this one.
+2:20:17 : Prabakaran Testleaf : This one will be on a front end. Let me show you.
+2:20:22 : Prabakaran Testleaf : Here you can see the filters option. Let me close this network tab will minimizement. Okay, this you can see filter actually I missed to update it. Filters. For example I'm searching for anything shared reports with patient via WhatsApp. I got some kind of information, ok? Some test cases. In case if I want.
+2:20:41 : Prabakaran Testleaf : Want to go with a specific module, for example, digital OP or with the priority of P one P two, in case if you want to add any filter in the sense, you can add it here, ok? Those filters under automated manual and all, this has been written here. This one. Okay, anyway, we'll share the detailed documentation for each of the files for re ranking vector vm.
+2:21:02 : Prabakaran Testleaf : We'll share each of the file with the code base explanation, just like last week we did. So don't worry about this, but this is where it is written.
+2:21:12 : Prabakaran Testleaf : Now we'll go back here.
+2:21:15 : Prabakaran Testleaf : Expand the network tab.
+2:21:20 : Prabakaran Testleaf : Then headers, can you see this? The AP endpoint localized three thousand and AP search rerank. So this is what it is calling here, the APN point, right? Let me show you.
+2:21:33 : Prabakaran Testleaf : Okay, this is the base URL actually. It's a base API endpoint local is three thousand one API ok for each one it will be added. For example, here APA search VLAN, same way vector it will be a vector search. I'll show you that also. And vector search the file name is written as query search, ok? Perfect vector search the file name is written as query search.
+2:21:53 : Prabakaran Testleaf : So here you can see this.
+2:21:57 : Prabakaran Testleaf : And this is the front end, the default one, whenever you're opening any search, for example, if you open vector search so defaultly it is coming, right? Shared diagnosis reports patient WhatsApp even VM twenty five also. This is all we feeded here, ok? Shared diagnosis, this is the reason it is coming here. And set limit use it as five. This is nothing but.
+2:22:16 : Prabakaran Testleaf : Your results search results. And this is the filters modules, priority risk and time. I'll run and show you, ok, wait, I'll just go with the vector because all are similar. I'll just do only with the vector.
+2:22:30 : Prabakaran Testleaf : Okay, this were the filters it's a metadata filters module priority risk level and tester. Can you all see this? Priority risk and types.
+2:22:42 : Prabakaran Testleaf : Is it comparable valid is implemented? This front end components only here we have written it. Is that understandable? The code.
+2:22:49 : Prabakaran Testleaf : This is only for the front end, ok? Back end will be the index dot js file. Guys have any confusion because this is for the front end. Yes, no.
+2:23:01 : Janardhanan Narayanan : Production in the reranking will there be LLM call?
+2:23:06 : Prabakaran Testleaf : Reranking yes will be LLM code yes, I'll show you LLM code.
+2:23:12 : Prabakaran Testleaf : But just I'm trying I'm explaining the front end components now. Okay, once you complete with the backend, then I'm going to.
+2:23:20 : Prabakaran Testleaf : Oops.
+2:23:22 : Prabakaran Testleaf : Just give me a minute guys, one minute. So.
+2:23:54 : Prabakaran Testleaf : Just a minute guys. So I'm having issue in my opening application that is the front end issue just give me a minute. We'll just fix it.
+2:24:05 : Prabakaran Testleaf : I will please handle it just a five minute I'll be here only but I'll just fix it. Please, if you have any questions you can ask with anyone I'll just be fix it and come.
+2:24:18 : Anil Kumar TestLeaf : Yeah, guys, if you have any questions till now the discussed topic, please let me know. So meanwhile.
+2:24:25 : Anil Kumar TestLeaf : Product will come with the code fix. Yes, Sandeep.
+2:24:30 : Sandeep : Yeah, my name is a bit generic question. So in my office currently only hub pilot co pilot is accessible means they have not allowed any other sources. So, all these flows is there a possibility to use with the GitHub pilot or we have to use with.
+2:24:54 : Anil Kumar TestLeaf : Is different. The is different.
+2:24:56 : Sandeep : Yeah.
+2:24:59 : Anil Kumar TestLeaf : For API key, see there are multiple model providers like OpenAI and open to. So you choose graph.
+2:25:13 : Anil Kumar TestLeaf : To integrate the API without this, right? That is clear, right? Yeah, here.
+2:25:19 : Anil Kumar TestLeaf : Not give you any AP model to interact with your code through API. Co pilot is an agent to code your, the building agent or code to support your coding agent. Okay, if you want to.
+2:25:35 : Sandeep : Only as the application now we cannot use it in the API level or.
+2:25:43 : Anil Kumar TestLeaf : And speak with your management to get the AP key in opening.
+2:25:49 : Sandeep : And the other question like whatever the models you are giving data, all things are good but ours is a product based company, so from our side.
+2:26:01 : Sandeep : We should not expose some of the things like.
+2:26:07 : Sandeep : Intellectual, it's not like actual intellectual property but something internal to the company. So when we are trying to use these things, is there any way to stop, the AP, the llmiss to take this and train the other models? Like, is there any setting or for now it is like.
+2:26:27 : Sandeep : We cannot do anything.
+2:26:31 : Sandeep : Is a general question.
+2:26:32 : Anil Kumar TestLeaf : Yeah, predominantly we should not share.
+2:26:37 : Anil Kumar TestLeaf : So the LLM. It should be maintained in any Azure vault or some, but currently we are using all the environment files in the.
+2:26:47 : Anil Kumar TestLeaf : File, right? So we should make all the world or any other some other place where cannot access directly with any key.
+2:26:55 : Sandeep : Okay for now whatever are the generic items so that we can continue to use and for the others we have to make use of any ones. Yeah. Thank you very much.
+2:27:05 : Prabakaran Testleaf : Okay, it's fixed ok thanks I mean thanks ok.
+2:27:12 : Prabakaran Testleaf : Just by mistakenly I just removed on.
+2:27:16 : Prabakaran Testleaf : That is the reason Fine, ok.
+2:27:20 : Prabakaran Testleaf : I'll just go with the front end now, ok? Because all the files are implemented a similar way I'll just explain one where it is calling another thing with the vector search, then other will be simulated I'll show the API calls along with the backend and front end. Okay, we'll go with the vector search, start with. Okay.
+2:27:37 : Prabakaran Testleaf : Let me inspect.
+2:27:51 : Prabakaran Testleaf : Okay, the query search. Actually, we named as a research it's a vector search file it's vector search file, we got the result. So when you open this, you can see the endpoint local lost three thousand one AP search. This is where it is calling, we have written it here. I'll show you one by one. The first one, this is the APA.
+2:28:09 : Prabakaran Testleaf : Okay this is the basic AP endpoint for all the searches of BM twenty five hybrid and re ranking everything. This is common, and when you go with one by one, ok, better means it is endpoint is going with this search, this is written and we'll go with the other one. Let me run with the other one BM twenty five.
+2:28:45 : Prabakaran Testleaf : Can you see this endpoint is different, ok? So each of the searches, each of our features so we just named as a different endpoint. So here we have implemented the base one and from the back end it is calling the whichever search you are doing it, the first one. Then you can just scroll down and come, ok? This is what the filter I showed.
+2:29:05 : Prabakaran Testleaf : Okay the module priority and other things, ok? This one if you want to have any specific, you can do this the front end component. Then the method is post. The method is post obviously search re rank and other thing sorry wait.
+2:29:19 : Prabakaran Testleaf : Okay, and then everything is. Okay, this is what and body, the JSON on query limit rerank top. This is what we are sending it as a post method. Let me show you the body.
+2:29:51 : Prabakaran Testleaf : Here can you also see the payload queries shared diagnosis reports with patient WhatsApp and limit IO set it here as a ten.
+2:30:02 : Prabakaran Testleaf : The final limit ten, ok? This one final limit is ten.
+2:30:10 : Prabakaran Testleaf : And then re rank top fifty. This is the top K limit, ok? The fifty and used graph only. So this is what, this is the payload we are sending it to the LLM for a reranking for the backend. So this is what the method is post, and then the API base is calling from the here. Above you can go, this is what the APA base, which means the three thousand one.
+2:30:31 : Prabakaran Testleaf : The port. This one, this is the APA base. Can you all can connect? This is the APA base, APA based we have configured here on line number forty two. Okay, then we are calling it here, ok, when you're sending the request body, which means the payload here.
+2:30:48 : Prabakaran Testleaf : We'll just go down metal data filtering and other thing, use grock only because that is where we configure.
+2:30:58 : Prabakaran Testleaf : So let me go to the backend file and then I'll show it to you where it is configured. This is index dot J this is the only one file we have configured all the back end implementation from the query pre processing tool till the generating the test cases, ok? Till all the such go and search rewrite.
+2:31:26 : Prabakaran Testleaf : Okay, and this is what we have used for the re ranking model. Can you see this query? The limit filters and all, ok? This is what it is calling from the front end here the request body, the query we are saying. Can you all relate? Because there's both are interconnected index file will be having all the backend implementation and then.
+2:31:45 : Prabakaran Testleaf : Each file for every features it is differently renamed as a front end. Is it all understandable? The basic one I showed you APA and then front end component, the query is passing from the payload here from front end to back end on this file only.
+2:32:04 : Prabakaran Testleaf : Can you all understandable or any questions or not understand? I can repeat it once. Just we are calling the API front end and backend we are connecting it, ok? What was the package we libraries we discussed to connect with the front end and backend to receive and request AP call, the package name package dot Json we have discussed. Can anyone tell me?
+2:32:23 : Prabakaran Testleaf : Currently.
+2:32:25 : Prabakaran Testleaf : Package or Json. Which one we discussed? And the cost is to allow from a different port cost is allowed from a different port.
+2:32:34 : Prabakaran Testleaf : What is allowed from a different port?
+2:32:38 : praveen kumar : Express. Yeah.
+2:32:41 : Prabakaran Testleaf : The files actually express, ok? That is what express, ok? Here by using express only we are connecting it, ok? But you don't need to worry about this line most number of lines of codes under because everything done with the whiteboarding, so you don't have to worry about this. And here the hybrid search, you can look at this, ok? First one is hybrid search. Here, first.
+2:33:00 : Prabakaran Testleaf : First line will be connecting to the MongoDB. The process dot ENV last week I told you, can you all remember where it is coming from? Your env file here MongoDB URL, ok? So here it is calling the MongoDB URL, the first connection will be made for the MongoDB from on this line only for hybrid search, it will be like this and then wait I'll show search and show it to you. For each search, it.
+2:33:20 : Prabakaran Testleaf : It'll show you the different one, right? This is for the hybrid.
+2:33:26 : Prabakaran Testleaf : In the single file we have written for everything.
+2:33:30 : Prabakaran Testleaf : And you see this ten one, the first one is for hybrid and this is for the validate the database collection and index, ok? We just return as a commented line and this is for the BM twenty five. Can you see this? This is for the BM twenty five. For everything it is connection we made it to the MongoDB. So each and everything we have done separately in the.
+2:33:50 : Prabakaran Testleaf : The single file. This is for the entire backend VM twenty five search endpoint. So this is what we have seen it when we hit the VM twenty five. Can you see that? Inter backend it is calling here only BM twenty five. Let me hit again and then I'll show you to you.
+2:34:06 : Prabakaran Testleaf : Great.
+2:34:15 : Prabakaran Testleaf : We're hitting for the search, then it is calling the APA, then it will go and call the file here. Can you see this endpoint BM twenty five, ok? This is where it is configured apsearch BM twenty five. Same way you can find it for the other also search and other things. This is for the twenty five and this is for the.
+2:34:36 : Prabakaran Testleaf : Hybrid search, right?
+2:34:39 : Prabakaran Testleaf : And latest test case ID. Okay, I'll show you the endpoint right. All endpoint are configured here.
+2:35:22 : Prabakaran Testleaf : Not thing properly mate.
+2:35:29 : Prabakaran Testleaf : Endpoint will be different.
+2:35:33 : Prabakaran Testleaf : This is for the VM twenty five. I'll remove this VM twenty five alone. Now can you see this? It's a pre processing, ok? It is for the pre processing, and then this is for the analyze one by one it will show. This is for the deduplication. Okay, each endpoint will be differ. So whenever you go in the front end and if you eat any future vector.
+2:35:52 : Prabakaran Testleaf : Score efficient re ranking somewhere is a duplicate, it will call the different endpoint. This is for the summarization Summarization will tell you it's nothing but ok I'll tell you, then we have notifying ok all will be configured. Can you see this hybrid? This also. So this is for the re ranking, ok? So entire backend is complic configured.
+2:36:12 : Prabakaran Testleaf : On this single file, so endpoint, ok, we'll see only one with the re ranking. Then after we'll go. Okay, this is for the re ranking endpoint, and then this is the payload, whatever the things we are sending it to the yellow. That's what I showed you now. And then rock API. So this process dot env. It is come from where it is from your ENV file dot en.
+2:36:33 : Prabakaran Testleaf : The right? So for a re ranking we are using one model and for the summarization summarization, I need to tell you, but I'll tell you, we are using different model. Can you please tell me why we cannot go with the same model, why we are using different model here?
+2:36:51 : Prabakaran Testleaf : Can anyone tell me why we are using different models here? We can go with the same model also, but we used to with a different model for re ranking and summarization.
+2:36:59 : Naveen Kumar C : For re.
+2:37:00 : Praveen Kumar : Maybe the data.
+2:37:04 : Naveen Kumar C : To re rank, we are using the lower model.
+2:37:07 : Naveen Kumar C : The tokens are consume less.
+2:37:11 : Prabakaran Testleaf : So that is one of the reason but anyway Grog will not support much tokens here, ok? Low model is fine, but anyway summarization also we can go with that, but the higher end model, higher end model and lower, that's the reason and moreover in a rock like we had faced the issue when we use the same model, when you test case it is not supporting it is reaching the limits token limit and other things that is reason we can't figure.
+2:37:31 : Prabakaran Testleaf : Two different models. You can try with same model also it will work, ok? That's the reason nothing else.
+2:37:38 : Prabakaran Testleaf : So now this is what to get the rock API key we have configured here and then we will be getting it, ok? This is for the once we've done it, so MongoDB will go and search for the MongoDB with the latest ID, then it will give you the result. This is what the one configuration for the re ranking. Same way other configuration.
+2:37:57 : Prabakaran Testleaf : Okay this is for the user story. User story also will be extracted. I'll show it in the front end, ok? I'll show it in the front end. So this is understandable, this is one of the future re ranking. So this is the code, right? I'll show you and tell you once again. Okay, this is the re ranking feature. Same way hybrid search vector BM twenty five and deduplication, everything is confi.
+2:38:18 : Prabakaran Testleaf : Like this on the same file for the backend. First will be the endpoint. AP H rewrite hybrid will be apsearch hybrid. Each endpoint will be different, and then this will be a query. This will be a query or payload will be sent it to the LLM. Can you see this query filters limit query? Query limit and filters, ok? Limit is number of the number of the test cases, ok? Number of.
+2:38:38 : Prabakaran Testleaf : Of results you are doing it. Filters I haven't applied. If you want means you can apply in the front end. This one the metadata filters. This one show filters. In case if you want to have anything on this specific modules, ok?
+2:38:54 : Prabakaran Testleaf : Okay, and then priority. This is all the filters, this all the filters are configured here. Then it'll probably go to env file and then it will take it for the because rewriting is required the LL, so it will go and process the ENV, but for a vector search and other things, it doesn't require LLM, so at that time it will go and search for the collection name. Is that understandable?
+2:39:14 : Prabakaran Testleaf : Because BM twenty five vector will not have will not doesn't need the drop. So groc configuration is not needed for the Till now it is understandable. So additionally this one will be there.
+2:39:28 : Prabakaran Testleaf : Okay, this is the console error in case strike hash block in case if you're throwing any error, this will come from this statement only.
+2:39:37 : Prabakaran Testleaf : Then it is processing the, take the DB name collection name from the unified, process dot end is nothing but.
+2:39:44 : Prabakaran Testleaf : Then after it will be done, ok? So same way just like this, ok, for a user story hybrid and everything we are configured I'll show you the user story also process ready and we just take the collection name vector index, and then BM twenty five from env file. Same configuration, same logic only, but wherever the LLM is used, we will configure additionally crock, and for BM twenty five.
+2:40:05 : Prabakaran Testleaf : Rock is not required. Just a search, we'll connect with the mongodp only. Is that understandable, this is what the overall backend logic, Nothing else. Just a few lines of code, just look at this here. Okay, from where it is where.
+2:40:21 : Prabakaran Testleaf : From line number two three two eight two, here, two four one zero, maybe like less than hundred lines obviously. So is that understandable? This is what the configuration made for all of the future, ok? I showed for a rerank, same way for hybrid VM twenty five, everything it is made like this in the same file index dot js.
+2:40:41 : Prabakaran Testleaf : Can we move forward with the front end? Is that ok?
+2:40:46 : Prabakaran Testleaf : Only one difference is additionally for LLM wherever it is required, we configured. Then we are not configuring. Can we move forward guys?
+2:40:55 : Naveen Kumar C : So we're gonna, can you hear me? Sorry for interrupt.
+2:40:57 : Prabakaran Testleaf : Yes yes.
+2:40:58 : Naveen Kumar C : Here we saw API key and API, crock API key and its value. I didn't I did not see the model name in that re ranking.
+2:41:09 : Naveen Kumar C : Just API key is there and its values there. Where are we selecting the model here? Is it from the other code? It's not there index dot js, right?
+2:41:28 : Prabakaran Testleaf : Onboarding.
+2:41:31 : Prabakaran Testleaf : What is the name of here in ENV.
+2:41:34 : Naveen Kumar C : It was given as a re rank model, so I didn't see that from the environment folder is getting called. So.
+2:41:41 : Prabakaran Testleaf : Yeah, it will be there here wait.
+2:41:53 : Prabakaran Testleaf : The model will be called actually from the envy file only. Anyway, I'll show you.
+2:42:00 : Naveen Kumar C : That's.
+2:42:09 : Prabakaran Testleaf : See this, here.
+2:42:13 : Prabakaran Testleaf : Line number one five double one. Can you see this? Yeah.
+2:42:15 : Naveen Kumar C : This name able to see the.
+2:42:16 : Prabakaran Testleaf : The model is calling from here process dot env, rock rerank model, ok? Sun it is in the industry chase, all will be called here, ok? But different lines of anyway, ok.
+2:42:27 : Prabakaran Testleaf : Is that understandable? Okay, this is all about the backend because everything is comes under the single file, ok? So now we'll go with the front end.
+2:42:38 : Prabakaran Testleaf : So front end files I'll show you only one file as I told you, it's all have a similar logic.
+2:42:43 : Prabakaran Testleaf : Okay. I'll go with the anyone.
+2:42:49 : Prabakaran Testleaf : Let me take vector.
+2:42:52 : Prabakaran Testleaf : Okay, I'll go. First thing these are the react component ok we built it last time, last week we discussed right backend is built on node and then like front end is built on react, ok, that is the component. This is the API base, ok, where we are calling the front end. This one, ok, the APA base, the.
+2:43:12 : Prabakaran Testleaf : Base URL, nothing else.
+2:43:16 : Prabakaran Testleaf : And these are all the filters available in the front end. This one.
+2:43:22 : Prabakaran Testleaf : I think network tab is maybe possible that inconvenience, so sorry. I have to show both, ok? So this is the filters module priority and other thing. This is the filters.
+2:43:36 : Prabakaran Testleaf : And after this role, the AP with some metadata, this one nothing but it is calling the API base, AP basis, this one local host three thousand one, the base URL, and metadata it will help you to connect from the MongoDB, whatever the metadata we put it, right? The MongoDB.
+2:43:53 : Prabakaran Testleaf : This one, when you are creating an index search index.
+2:43:58 : Prabakaran Testleaf : Config files.
+2:44:00 : Prabakaran Testleaf : This one, this metadatas filter ID, module, ok? It is connecting to here. Okay.
+2:44:15 : Prabakaran Testleaf : Metadata insights it is calling from the MongoDB, ok? It is filtering the option, then it is extracted through this API, then after it will give you the results, ok?
+2:44:24 : Mukti : Just one small thing where the DB call is made?
+2:44:28 : Prabakaran Testleaf : I'll show you DB call is done on backends here.
+2:44:33 : Prabakaran Testleaf : Showed you, right?
+2:44:36 : Prabakaran Testleaf : You see this here?
+2:44:39 : Prabakaran Testleaf : Index dot js file. Okay, hybrid search here it is calling for other search also it will be calling another way. I'll show you that.
+2:44:46 : Mukti : Thank you.
+2:44:47 : Prabakaran Testleaf : Ranking and all ok it is for a BM twenty five, ok? So it will be calling. For each search it will be calling MongoDB backend connection, every MongoDB connection can in the back end, not in the front end.
+2:45:01 : Prabakaran Testleaf : Okay, and then this is for the results, ok? What are the query we passed in, we'll get it that results here. Okay, based on our filters, ok, based on the filters whatever we get it, we get the results here on here. Okay anyway, i'll sharing the detailed document, don't worry about the code and all, but anyway I'll just give you the brief overview.
+2:45:19 : Prabakaran Testleaf : And this one, ok, this is the major part score similarity and other things. We got the score in front end, right? Can you all remember the score when you do with the searches, we got the score here, this one for vector and all we got a different score BM twenty three got the score. This score has come from the here only, the field score, header name similarity with one twenty.
+2:45:41 : Prabakaran Testleaf : This and all it is coming here. It's all front end and then the field description, header name description, this, this one. And you see this? This all under, ok, whatever steps I want to extract that.
+2:45:55 : Prabakaran Testleaf : So it is all about the front end.
+2:45:59 : Prabakaran Testleaf : And then the final one, these are all the other lines of code, the final one I'll show you.
+2:46:05 : Prabakaran Testleaf : So it maybe you'll be getting it in the results. Okay, this is for the search handling, the search button, right? Another things here, the search button. Okay, but each and every component like we cannot explain in detail, but anyway I'll share you the document like ok which function is calling which line number and I'll share you the document. But overall, ok, the filter.
+2:46:25 : Prabakaran Testleaf : And basic API call and MongoDB connection, ok? This alone is more than sufficient because when you're going and explain explain to your POC and if you're explain a project, no one will ask you to explain the code or not. Okay, only one thing, all the backend implementation, the ENV file is calling MongoDB grow connection, everything is made it in the index dot JS and all the front end we ma.
+2:46:46 : Prabakaran Testleaf : Separate file query pre posting summarization due duplication and other things, ok? Here, can you see this different endpoints? So this is.
+2:46:56 : Prabakaran Testleaf : Is it ok? Good.
+2:47:00 : Prabakaran Testleaf : I'll share the detailed document anyway. You can go and refer and in case if you have any doubts also, you can come up with us. Still now it is understandable basic backend and front end, and then the API calls. Is that good?
+2:47:13 : Prabakaran Testleaf : Can we proceed for a practice.
+2:47:18 : Prabakaran Testleaf : Okay.
+2:47:22 : Prabakaran Testleaf : Only one thing like I had to tell you, I'll show you, ok, already we gave you the code base, so you can just go and practice.
+2:47:31 : Prabakaran Testleaf : Okay, so I told you like it can do the act as a regression, right? Before that we'll go for a summarization. Okay normally why summarization is required? Why summarization, what is summarization at least basic? Why it is required and what is the purpose? For example, you got a new requirement, ok? User story on you got a new requirement, ok?
+2:47:52 : Prabakaran Testleaf : So you've gone for a call with your team members, ok, and then be all other members, maybe two hours of three hours of call. If you get a summary of the meeting, maybe you can call the same or summary of the meeting, that will be helpful or you, do you want me to watch the entire two hours or three hours of recording, the meeting one in the teams? Which.
+2:48:12 : Prabakaran Testleaf : Preferred?
+2:48:14 : Prabakaran Testleaf : Because it's a compressing the small content, right? Mo should be good because we just want to know only the content, ok, what is the context? What is the action items, and what was the plan? That and all only we need to know, ok? We don't need to maybe like we have an introduction also or other things we discussed, ok? That are not we don't require. What is the context, what is the intent of the meeting? That total we require, ok.
+2:48:35 : Prabakaran Testleaf : Same way, yeah brainstorming yes the different terminologies, ok? Same way I just got the what I did is I got the hybrid search, ok? I got some ten documents. Then I'll go for the re ranking I just ordered it.
+2:48:52 : Prabakaran Testleaf : Then what I did is I just removed the duplicate also. Anyway, you are just going to practice I'll just show you one by one. Okay, I'll just do the I'll just search for a query. I got some twenty results here. Look at it. I got some twenty results. I'll click due duplicate. Okay, here two records are duplicate, ok? As I told you.
+2:49:11 : Prabakaran Testleaf : Two records are duplicates, ok? In our application we are just done with the implementation of.
+2:49:19 : Prabakaran Testleaf : Keyword matching, which means the text to text matching, ok? It's a card similarity we call, ok? How duplicate this removed in this application itself? Because it will compare the each and every words for example patient search patient patient patient patient search, all that expected text word by word it will compare and whichever I think the more threshold it will be removed as.
+2:49:38 : Prabakaran Testleaf : Duplicate, ok? Can you see this here? Zero point eight five due duplication threshold? Because which is having a more than eighty five percent similarity on the two test cases compared to those two will be removed. Either one will be removed. It is considered as a duplicate. Can you see this? Is it visible due duplication?
+2:49:57 : Prabakaran Testleaf : Yeah it's jackart similarity it's a code logic only, ok? It's a code logic, it's a library Yes, obviously, ok? We set a threshold of eighty five percent. So if text to text, ok, patient to patient search to search, check out to check out, ok? If it is having a similarity of eighty percent it will be removed. But in real time, you can go with either text to text comparison.
+2:50:16 : Prabakaran Testleaf : Or with the context, the semantic comparison also, whether with the meaning. Okay, if you go with the meaning also the duplication deduplication can be done. Either way you can go, that's totally up to you, ok? But we've done it with the text to text in this application, ok? The new duplication will be removed. Okay, now I got the eighteen test cases, ok? This one TC zero zero seven one one six five. All.
+2:50:37 : Prabakaran Testleaf : All other things I got eighteen test cases.
+2:50:41 : Prabakaran Testleaf : Do I need to send everything as eighteen test cases to the yellow.
+2:50:46 : Prabakaran Testleaf : I can summarize it and then I can send it. Which one will be a preferable?
+2:50:50 : Prabakaran Testleaf : And why?
+2:50:52 : Prabakaran Testleaf : Can I send all eighteen test cases summarize, ok. What is the advantages of summarize as I'm I'm leaving it to you totally. What is it? Summary will be a good idea because I will have a repeated steps, maybe the test cases, maybe the better.
+2:51:08 : Prabakaran Testleaf : Repeated words and other thing. Yes summer is token cost release obviously the main purpose is token cost reduce. That is the reason we'll go with this summary. Okay, just look at this, each of the test cases, this is AD test cases. What I'll do is I'll summarize. But a summarization, we'll use the model llm method. Okay, can you see this.
+2:51:28 : Prabakaran Testleaf : The test cases.
+2:51:31 : Prabakaran Testleaf : Is that good? Okay, it is taking the meaningful relevant and other things only, not the unnecessary words special characteristics task spaces, maybe the which is not I'm not having a meaningful and all other things removed, just like the meeting summary rate Instead of two hours meeting I can spend some half an hour or fifteen minutes to understand the context and then work I start working on it. So that is the reason. Now.
+2:51:51 : Prabakaran Testleaf : This is the contact center context which we got from the rack, ok? We'll send it to the, ok? Is that good? Instead of sending entitle test cases or entire user story to the LLM I can summarize it and then send it. So token size will be reduced and moreover LLM will have a more context. Is that good? Is that understandable? Yes.
+2:52:12 : Prabakaran Testleaf : So this is how summary will work.
+2:52:17 : Prabakaran Testleaf : Okay, so all processes done on the rack till retrieval. Okay, the final one.
+2:52:24 : Prabakaran Testleaf : Prompton schema. Okay, prompted schema JSON schema configuration. Okay, it is just to mapping the fields, nothing else. You can look at it here, module type string and description, test case title, and description, ok? All the things will be there. You just to map it with them.
+2:52:43 : Prabakaran Testleaf : For example, you already ingested six thousand data in MongoDB, ok, which this kind of a format, test case ID, ok, let me show it in the excel. But it'll be better. Okay, with those fields. For example module test case IDP request is ok let me show it in MongoDB.
+2:53:03 : Prabakaran Testleaf : So you just have six thousand data. So maybe you are getting the new requirement maybe after a week or after a month or the next quarter, anytime, you're getting the new requirement, ok? You are not doing it, some other person in your team, they are writing a test cases, ok, in the same way. Will they using the same one? For example, you mentioned a stitle, maybe they can mention as test title.
+2:53:25 : Prabakaran Testleaf : CC underscore title. They can use a different headers, right? Different mapping. Is that possible? Yes. Maybe we all had it. We also have done it. Yes, that is what we are going to do because it will not be the same because each of them will write in a different manner, right? Test case also they will use same because there is no necessity they have to use the same headers, correct? Here you are description maybe.
+2:53:45 : Prabakaran Testleaf : Here I have mentioned the steps. They make they can mention a test steps. Yes, that is possible, right? Obviously possible. Whenever they write a possible Ninety percent will happen Yes, sometimes hundred percent also, obviously. So at that time what will happen? You can store the data in MongoDB because like we have done the dynamic, right? First six thousand we ingested, then we ingested the other.
+2:54:06 : Prabakaran Testleaf : That is possible. Mongodp will store all the data because it is schema list, that is no issue. But when you're going for a retrieval, ok, the search will not happen. Why? Because it is taking this specific fields. To maintain the proper way to get the proper response, we have to maintain the proper way, we have to map exactly as it is. So we mapped with the.
+2:54:25 : Prabakaran Testleaf : Test case ID, module, test case title, ok? Just like this, all will map into a standard format. Because if anything you ingested in the wrong format MongoDB will store, but when you go for a retrieval BM twenty five hybrid and all you will not get the proper result. Maybe those new one that can be nullified or undefined. It can be removed. It can be ignored actually. It can be ignored by.
+2:54:46 : Prabakaran Testleaf : MongoDB search engine. That is the reason we have to map with the prompt and schema. The standard format nothing is it's a field mapping, it's a standard format, known it, ok? Don't make it complex, ok? Whatever the fields we are having it, we are just made mapping it in the standard either in the case or case when some standard format we are mapping it. Is it understandable? Good to go?
+2:55:06 : Prabakaran Testleaf : Or do you want me to repeat? Just a field mapping in a standard format to avoid the conflict and to have a better search results.
+2:55:15 : Prabakaran Testleaf : Is that ok?
+2:55:20 : Sambath : The.
+2:55:22 : Sambath : It's the same what we have created in index, right?
+2:55:26 : Prabakaran Testleaf : Yes the same one we have to map it, ok? Whatever we have to map it.
+2:55:29 : Sambath : So in case you have.
+2:55:34 : Sambath : In case you have a new title and someone has written as a test case title, ok, for different test case, so do we need to mention both the field names in this.
+2:55:43 : Prabakaran Testleaf : No, no, no, not both the field names. That is what you have to come and standardize in the single format, ok? Because some of because ten members are there ten members writing in a different way. For example TC steps TC underscore steps, test steps steps, different, different formats. You cannot do that, ok? But you can store it anyway, that is not a problem. But when you're doing a search, here.
+2:56:04 : Prabakaran Testleaf : We have added here wait, I'll show you the prompt file, ok? Then you'll get understand prompt schema manager, ok, this is the file, ok? So here we have written some kind of a standard format, this file I missed to show you test case description, test step. So it will go and search for this one only, ok? Not for the new one, it will not search entirely ok it will go and search this only. That is.
+2:56:24 : Prabakaran Testleaf : The reason we have to make it as a standardized format and then the search result will be shown based on this, not with the new words you have to make it as a standard if it's industry practice, industry best practice, you have to organize and for a better results you have to keep it in the standard format. Okay, just the field mapping either in the same format, nothing else, ok? There is no much complex.
+2:56:48 : Prabakaran Testleaf : Is it ok somebody? Good to go?
+2:56:51 : Sambath : I'm still getting it, can you just.
+2:56:54 : Prabakaran Testleaf : For example.
+2:56:56 : Prabakaran Testleaf : You're searching for something, ok, for BM twenty five other things. Okay wait. Here.
+2:57:02 : Prabakaran Testleaf : I am a tester. I'm just writing a test case, ok, as a steps. This one take it this one. Steps, ok? Someone in my front team itself, that person mentioned as TC underscore stuff, the header, ok? Another person mentioned as test case steps, test steps, they can write it in a different headers format. Everything can be stored.
+2:57:23 : Prabakaran Testleaf : That's the problem. But when I want to search normal, just take it as excel. If you want to search something, will you be getting all this or whatever you searching will be getting it. The search result how it will be. Normally take it as an excel, just a basic one. They are writing with a different names when you want to search see anything, if you want to get something specific, you.
+2:57:43 : Prabakaran Testleaf : You should be in the same format. Then only you'll be getting the all the results, right? Or else you'll be getting with the either the pro not proper results. That is what is happening, ok? When you want to have a proper search results, you want to map it with the proper schema, which means the field mapping, no, nothing complex, ok? That is why we've done it here, ok?
+2:58:01 : Sambath : So for example, yeah, test case underscore title and title. So we need to mention.
+2:58:09 : Sambath : Two descriptions.
+2:58:09 : Prabakaran Testleaf : How you map it to you use anyone use anyone, ok? Yeah.
+2:58:15 : Sambath : No, if you use anyone, right? So.
+2:58:17 : Prabakaran Testleaf : Anyone, anyone, anyone yes.
+2:58:19 : Sambath : Ten test cases and for the ten test cases I used as a test case underscore title. If I use any one of it, only the.
+2:58:30 : Sambath : Will be picked, right? So.
+2:58:31 : Prabakaran Testleaf : Yes obviously other things it will be ignored, right? Because that is not my properly. Other things it will be ignored.
+2:58:36 : Sambath : Yeah.
+2:58:37 : Prabakaran Testleaf : Let's see you want to do that, ok?
+2:58:39 : Sambath : Yeah, yeah. So.
+2:58:41 : Sambath : About the fields into this.
+2:58:45 : Prabakaran Testleaf : Yes, either way you would see that this one or that one that's totally up to you, ok?
+2:58:50 : Prabakaran Testleaf : So here we have write a prompt, ok? So just we'll go back to week number three now. So we have written a prompt for a test case generator, right? How that test case should be written. So here also the prompt will come into the place, how the test case here till now like we are given, we have prepared the context. We have ingested that we ingested the data, we have.
+2:59:10 : Prabakaran Testleaf : Done the searches, we have done the re ranking, we removed the duplicates and summarize it also, we summarized also. Now those summarized to contacts after all the steps it will be added into the prompt, ok? This is the prompt with the ice part framework V have written it, ok? Persona with healthcare systems and other things. We have written a prompt. So this is the.
+2:59:31 : Prabakaran Testleaf : The need to explain this prompt until this you know. Okay, now I'll go, I'll give you the user story, already one user story is feeded here. I'll go and then this is a sample test case, nothing else, ok? Don't worry about the sample test cases. I'll run complete rack pipeline. Now I'm going to generate the test cases, ok? Now we'll see the entire rack flow, whatever we did for last.
+2:59:52 : Prabakaran Testleaf : Okay, the retrieval pipeline, ok, last two days, you will see this.
+2:59:58 : Prabakaran Testleaf : I'll just expand this network tab.
+3:00:02 : Prabakaran Testleaf : Complete pipeline. Okay.
+3:00:06 : Prabakaran Testleaf : Can you all see first process will be the pre processing, the normalization abbreviation expansion synonyms, ok? Then the second process will be a hybrid, which means after vector and it's hybrid search user story I'll tell you, it is a definite user story. And we've done the re ranking, then due duplicate last summarization.
+3:00:26 : Prabakaran Testleaf : Then after summarization it is going for the test prompt, the prompt I showed you, right? Ice spot framework, the prompt. Can you all can relate now? It is the entire pipeline. This is what the entire rank retrieval pipeline, ok? This is what the step process we discussed. Can you all relate now? Yes, no, this is what the entire step process we've done it, ok? Before giving to the LLM, so now it.
+3:00:47 : Prabakaran Testleaf : Prompt, ok? Now I'll go and show you, ok, this is run, ok? I'll run and show you again without network tab, you will be getting it, ok?
+3:00:58 : Prabakaran Testleaf : Please hold on your questions, ok? We'll just practice this quickly because it is done. Then after you have a question, don't I'll answer all of your questions. Maybe you'll have a question. Some of our confused or maybe I have a few doubts Fine fine, we'll.
+3:01:13 : Prabakaran Testleaf : This is the main part, ok, where we are running the rack retrieval pipeline completely, ok?
+3:01:19 : Prabakaran Testleaf : When we wait for the results. Okay, you can look at it here first the user input is our query, then pre processing hybrid search, users, user story will take it from the dependent one I'll tell you, ok? The re ranking deduplication summarization, then it will send it to the prompt, then generate test cases, ok? Okay. Referen.
+3:01:40 : Prabakaran Testleaf : Okay, three tabs you can see this. Reference test cases nothing but it is from the MongoDB. For this particular user story, which one I gave you, right? This one, user story HC one twenty five patient communication details. This is the user story for this particular one. What about the reference test cases are already available in MongoDB, that is what it's showing here. This is the available in.
+3:02:00 : Prabakaran Testleaf : MongoDB. Now I can go and check the generated one. This is generated by the yellow. Okay, maybe like you missed to add some test cases, other things. Can you see the number of test cases number here? T C six eight double five? Okay, in my MongoDB six eight five four. Okay, this is a new.
+3:02:20 : Prabakaran Testleaf : Test cases was generated by the LL. Okay, now look at this test steps and precondition expected result, ok? Just look at it and just recall and confirm, first thing, week number three Jira, how the test case was generated comparily it will be better. Maybe once you go and deep analyze it will be a better one, ok? So because we give more context, we've done a lot of steps and then.
+3:02:41 : Prabakaran Testleaf : We removed it, we gave a summarization existing one, ok? So these test cases are generated.
+3:02:49 : Prabakaran Testleaf : So apart from this I told you, it will act as a regression also, right? Okay, what I'm going to do this, you can go this code base, you will have here as release.
+3:03:06 : Prabakaran Testleaf : We let me get some three user stories.
+3:03:12 : Prabakaran Testleaf : Yeah, ok. Okay, this user story is not at all available in MongoDB, ok, what is the user story number? It is three one zero, ok. Let me go to user story Excel and search it because.
+3:03:25 : Prabakaran Testleaf : Let's see three one I tried it. Okay fine. Okay HC three one zero, this user story is not at all available in the one ninety user story, what we gested last week which means our reference database. What I'm going to do is I'll just copy this user story.
+3:03:41 : Prabakaran Testleaf : And then I'll go and give it here. I'll remove the existing one. This is a completely new user story, ok? This is completely a new user story, which is not available. I'll just go and try now.
+3:04:01 : Prabakaran Testleaf : It didn't show me the existing impacted test cases from MongoDB. It will generate new test cases and then it will show the impacted user story also, ok? The existing impacted user story I'll show you the regression.
+3:04:18 : Prabakaran Testleaf : All process are done. Okay, these are all the existing impacted test cases from the MongoDB, and this is the newly generated test cases, ok? TCA double five, ok? Six eight double five. This is a newly generated test cases and then I can go affected user stories. Can you see this? This is.
+3:04:38 : Prabakaran Testleaf : The regression affected user story because of the new requirement, ok? So what are the user stories that are affected, what are the test cases are affected? Is that good now? Is that good? Because whatever you did in manually nowadays, it can be done by this rack system. Is that super good? Is that super good? Yes, because after once it is done, once it is become an autonomo.
+3:04:59 : Prabakaran Testleaf : You are not going to write a test cases manually anymore. Once it is reaches your threshold, maybe ninety percent accuracy or ninety five percent accuracy, but it will not be done in single day because we took around like three to four months almost like six or seven times, ok? We got around eighty five percent accuracy, so it will take some time, but obviously till the time you have to work on it. Is that good? And like I told you.
+3:05:20 : Prabakaran Testleaf : If you had a defect database, it will possibly create the defect also defect also possible. Yes, is it good? Because you don't need to check anymore, like what are the user stories are impacted existing, what are the regression existing one was impacted, what are the new one? You don't need to go for the regression anymore. It will do entire thing. One with a single click with the.
+3:05:40 : Prabakaran Testleaf : It will do entire thing. Is that understandable? Yes, no.
+3:05:51 : Prabakaran Testleaf : Okay, here, test case was generated, ok, everything is well. What are the other.
+3:05:58 : Prabakaran Testleaf : Enhancement we can do because like we built it with the learning purpose but enterprise level you can add some enhancement also here. At least tell me one of the things because test case was generated. What else we can do it? We already store six thousand plus data in MongoDB, here we have generated a new test cases. What we can do additionally, it's not available in this application but i'll tell you, I'll give some inputs. You can.
+3:06:18 : Prabakaran Testleaf : Tell me as per your understanding. What are the other things we can do to improve.
+3:06:22 : Hema Chandra Mohan : First thing we can.
+3:06:24 : Hema Chandra Mohan : View the test cases and then.
+3:06:27 : Hema Chandra Mohan : Get the feedback and then insert those test cases into the.
+3:06:33 : Hema Chandra Mohan : MongoDB.
+3:06:34 : Prabakaran Testleaf : But so this is what I expected. So, ok. So here feedback mechanism we are not implemented. Actually last week I showed the project, right? I mean I just explained about our project, right? When we are working on it. One of our claims, so in that like we had a feedback mechanism, we have implemented feedback mechanism, so here you can have it like approve reject or you can add a comment, ok? You can verify.
+3:06:55 : Prabakaran Testleaf : It manually, ok, this case are super clear. You can approve and then with the API call itself, you can push it to MongoDB. Additional as a new test cases. In case if anything, for example, one step alone you need to change. You can edit optional, you can add it here, you can add the test cases alone, then you can push it. In case you totally is irrelevant, you can reject the test case also. And in the separate collection.
+3:07:15 : Prabakaran Testleaf : You can store the feedback, whatever the test case you're approving, whatever the test case you are rejecting, you can make store in a separate feedback to understand it better. So system will understand, ok, for example, approved this test cases. So these test cases format is better. This person is rejecting the test cases, so obviously I should not write a test case.
+3:07:36 : Prabakaran Testleaf : Like this anymore, so it will understand from a feedback and then it will start working on it. It'll keep on improving it. Still it become autonomous, you can do that. That is what we took around like six, seven years seven prints almost three to four months. We took it, ok? First time when you're building it, obviously, based on the model and other things, Allison will be there, it may not be proper, you have to give a continuous feedback improvement.
+3:07:56 : Prabakaran Testleaf : That is what we learned at the reinforcement learning, right? Can you all recall reinforcement learning, we have to give a continuous feedback improvement human in the loop, that is where our role will be a very effective. So where we can verify and give a feedback to the LLM so we can get a better test results. Is that good? So feedback mechanism you can improve and you can integrate the Jira.
+3:08:17 : Prabakaran Testleaf : Feedback like we'll go to LLMS, of course, the feedback will go to LLM, it will try and understand that we can do that yes. You can show the feedback also in the vector dB separately and then to understand. So all that is possible, ok? Feedback we can do and then if I do, we can do not only restricted to user story and test cases, I I'm repeating it again last week or so told you, you can add your other.
+3:08:38 : Prabakaran Testleaf : Input source confluence, different database, everything you can add as a separate collection. Each of the things will be taken into that and then it will show you. This is what the dependent user stories. It will show, right? The dependent user story. So it has come from the rack, it has come from the rag only because we already stored the user story. It is showing low regression risk based on this code Fifty six percent. In.
+3:08:58 : Prabakaran Testleaf : In case this user story have a more impact based on the score, you'll have a high regression risk. Same like for example there's a P one P two order will be there, right? If you have any defect is there, what does the defect to be fixed on priority basis by the developer? We will give it right P one P two order. Same like regression order also you can do another possibilities. All thing you can do this, ok?
+3:09:19 : Prabakaran Testleaf : Is that good? Can you go for a practice? All good?
+3:09:23 : Prabakaran Testleaf : Quick Q and A like after practice, we'll have it, ok? Because it was just.
+3:09:26 : Hema Chandra Mohan : One question.
+3:09:29 : Hema Chandra Mohan : Here I have six thousand plus test cases, ok? Suppose if I have less number of test cases, maybe fifty two hundred, ok? Then the test case quality will not be as this, this much percentage, right? It, it will be less only, correct? So.
+3:09:46 : Prabakaran Testleaf : Standard means obviously like you will not have any proper aggression I think maybe it could be a new project it seems, so at that time don't start with go with the prompt engineering with the basics and then once you have like enough data, ok? Once you at least minimum fifty to sixty percentage of data, then go with that. Don't start with rag with the minimum it's like a new project or not. Start with prompt engineering, then.
+3:10:06 : Prabakaran Testleaf : Go with the LLM. Then after you have enough data sets, then go with the that's the correct approach. Okay.
+3:10:12 : Hema Chandra Mohan : But, how do we ensure the test coverage because just if we go with the prompter, right?
+3:10:21 : Hema Chandra Mohan : Can we get hundred percentage of discoverage?
+3:10:24 : Prabakaran Testleaf : That is what we discussed with the with the prompt only we will not get a hundred percent thing. That is the reason we have implemented rack because it like we are giving more context to the rack, so with the feedback mechanism other things we are improving it a better thing. That is the reason we switched to rack. So we saw the comparison, right? Prompt engineering fine tuning and this one tra.
+3:10:42 : Hema Chandra Mohan : So you know in a new development project I cannot immediately start with rag, only I have to go with the prompt.
+3:10:50 : Prabakaran Testleaf : Yes, your understanding is correct, ok? If you have enough data because rag is mainly dealing with the documents, ok? If you have enough document enough reference test cases, not only test cases enough reference documents for a project, then you can go with that, ok? Or else like don't start go with the rack, just start with the promptation alone. Later you can.
+3:11:09 : Prabakaran Testleaf : Go by go with the fine tuning. For fine tuning mostly will go for a maintenance project, maybe like rarely like we'll change some futures eighty percent eighty five ninety percent, maybe it will be remain same as you can go with the fine tuning, but other than that will be having, if you have enough data.
+3:11:24 : Hema Chandra Mohan : My problem is like.
+3:11:26 : Hema Chandra Mohan : In a new maybe in a new development project, when I give a prompt, ok, it is returning generic test cases rather than the customized test cases as per my domain. So in that case, should I go for fine tuning or wait for.
+3:11:43 : Hema Chandra Mohan : Way to build the rack? Okay.
+3:11:49 : Anil Kumar TestLeaf : Work on the prompting Emma, like you know high spot, right? So you need to provide the example.
+3:11:55 : Anil Kumar TestLeaf : Test cases to new prompt. Okay. You want you have another story and suppose you have four to five test cases with you.
+3:12:04 : Anil Kumar TestLeaf : With respect to about with respect to your application, send us test cases along with your prompt along with your user story to the LLM and get the output. Maybe it matched that to forty percent only, you know, you may not get hundred percent.
+3:12:20 : Anil Kumar TestLeaf : Output, and rework on the test cases.
+3:12:24 : Anil Kumar TestLeaf : Oh, that you got from the LLM and send it back again to the LLM, the same LLM, the same context, so that the LLM will get to know the how we want the output. Do not use a new context again.
+3:12:35 : Hema Chandra Mohan : Okay, understood. And for the practice purpose, right, do I get the user stories and test data what see whatever you have given it is already fine tuned reviewed and it gives the best result. To begin with, where can I get the, user stories online? Because I cannot use client related user stories.
+3:12:56 : Hema Chandra Mohan : Test cases, right? If I have to practice.
+3:13:00 : Anil Kumar TestLeaf : I think I can check with data, I'll provide you now. Okay in the whatsapp.
+3:13:04 : Prabakaran Testleaf : Any.
+3:13:05 : Anil Kumar TestLeaf : Stories available in the open source. Yeah.
+3:13:07 : Prabakaran Testleaf : Everyone website page hema, like, ok, that is you can get the stories and test case and all.
+3:13:13 : Hema Chandra Mohan : Okay.
+3:13:14 : Prabakaran Testleaf : So I'll share you and forget the name Shankar on the website later on the data test case.
+3:13:21 : Prabakaran Testleaf : There is a website will show you right? Now I forgot the name actually, but there is a website. You can take the user story test case all with a different industries, you can take it. That's the.
+3:13:29 : Hema Chandra Mohan : Okay honey le ok Anil and thank you so much.
+3:13:35 : Prabakaran Testleaf : Guys like I request keep your question hold on, at least just go and practice maybe ten to three minutes you don't take much time, just analyze and come back if you have a question, we'll discuss, ok? Because others are waiting for a practice. I know like it's already twelve, but please, ok? Please practice and have a learning please. And like.
+3:13:54 : Poornima G : I have I have done the practice.
+3:13:59 : Poornima G : My question is.
+3:14:01 : Poornima G : In the process right in the entire process, so when the hybrid search happens, we are getting a set of results. Say for example, twenty, twenty test cases or something, and then again we are.
+3:14:15 : Poornima G : Are we feeding the same data to the re ranking or like is it again doing a search.
+3:14:24 : Anil Kumar TestLeaf : For now we'll be after getting the hybrid services, the output of the hybrid service will be sent to the. Again, we will not doing the search again. It's a kind of.
+3:14:36 : Poornima G : I'm not able to follow that how it is happening. Where can I see that.
+3:14:41 : Poornima G : In the a.
+3:14:42 : Prabakaran Testleaf : It's go for a breakout, I will guide you right, ok? We'll go for the breakout, please.
+3:14:52 : Anil Kumar TestLeaf : Create the breakout, created.
+3:14:55 : Prabakaran Testleaf : Yes great I'll start the breakout. Team, Shankar, please post the feedback form. Guys the feedback form take a minute, ok?
+3:15:03 : Prabakaran Testleaf : Like Saturday. Please join in the breakout also and please fill the feedback form. Thank you.
+3:15:10 : Prabakaran Testleaf : Meta deepsek, you can stay in the main group, others like you can go to your respective subgroup and practice.
+3:15:58 : Praveen Kumar : So we can use the same workspace and just, follow the instruction.
+3:16:03 : Prabakaran Testleaf : Yeah same workspace only just update the key, that's it just practice, nothing else. Okay.
+3:16:09 : Praveen Kumar : You're not gonna share any steps. Just updating the key rate.
+3:16:12 : Prabakaran Testleaf : The meeting again doing that same NBM NPM NPM already maybe done it yesterday. That's it.
+3:16:55 : Renuka Selvaraj : Hi Rebecca, good morning. I'm.
+3:16:58 : Prabakaran Testleaf : Yeah.
+3:16:58 : Renuka Selvaraj : Rebecca I'm actually having issue with the NPM install since yesterday. I did try to like, you know, delete the files, do it from scratch again, but then you know I'm having a error saying that it could not find the.
+3:17:15 : Renuka Selvaraj : Pack Json file.
+3:17:18 : Prabakaran Testleaf : Share your screen, we'll check.
+3:17:20 : Renuka Selvaraj : Okay.
+3:17:34 : Renuka Selvaraj : I'm sharing my screen. Yeah.
+3:17:41 : Renuka Selvaraj : So if you look at this.
+3:17:45 : Renuka Selvaraj : I have done everything, I have updated here, maybe, yeah, let me save and I will.
+3:17:54 : Prabakaran Testleaf : Or maybe blank screen.
+3:17:57 : Renuka Selvaraj : I'll.
+3:17:58 : Prabakaran Testleaf : Thanks ok. And.
+3:18:03 : Renuka Selvaraj : It was actually giving me some, yeah, like, you know, that NPM error.
+3:18:09 : Renuka Selvaraj : Four zero five eight even I was asking the chat GPT there like you know what does this mean? So, but it it was telling me again and again it could not find the pack j package json file.
+3:18:22 : Prabakaran Testleaf : Okay dot JSON file is not able to find means you are running in the wrong folder. Maybe you'll have two, three folders named mongo demo. So you have to import, I mean you have to run the command install from where the package adjustment is available, but I'm not able to.
+3:18:36 : Renuka Selvaraj : Okay, not yet. Okay, let me stop and I'll share again.
+3:18:55 : Renuka Selvaraj : Pairing again Prabhakar, let me know if you can see.
+3:19:01 : Renuka Selvaraj : Venue.
+3:19:03 : Prabakaran Testleaf : Because now it is visible yes.
+3:19:05 : Renuka Selvaraj : Okay, yeah, this is the folder I downloaded and like you know that is the extract, and then yeah there is some package. Okay.
+3:19:20 : Renuka Selvaraj : There is a package folder here, but I don't know, why there is a package lock again created here. Every time when I try to execute it is.
+3:19:32 : Renuka Selvaraj : It, it's getting a copy there.
+3:19:34 : Prabakaran Testleaf : Go to your VS code, right? Go to your VS code.
+3:19:45 : Renuka Selvaraj : Yeah so this is my ENV file.
+3:19:48 : Prabakaran Testleaf : Okay, you have to switch to the other one. Can you see that two folder you named is rag mongo demo version nine. Okay, but you are in only one path. Can you see the terminal path? Switch to other ones CD, space types rack. You have to switch it to it and then you can run. Three D.
+3:20:05 : Renuka Selvaraj : I will go to this rag, sorry, go.
+3:20:09 : Prabakaran Testleaf : Inside the folder, inside the other folder, there you will have a package on this.
+3:20:18 : Renuka Selvaraj : Sorry, i've saved mine.
+3:20:20 : Prabakaran Testleaf : If it is rag and tab, click tab, it will automatically capture the path. I mean other folder.
+3:20:27 : Prabakaran Testleaf : Space types rag and tab.
+3:20:30 : Prabakaran Testleaf : Tab tab.
+3:20:37 : Renuka Selvaraj : Can I presenter?
+3:20:41 : Prabakaran Testleaf : Under enter.
+3:20:44 : Renuka Selvaraj : Yeah I did. So.
+3:20:52 : Renuka Selvaraj : Why the multiple thing is because I did like you know delete it and then I did again extract everything from scratch because I was getting this every time when i've done I must have done seven eight times from yesterday.
+3:21:07 : Renuka Selvaraj : Because I'm getting different error category object not found.
+3:21:14 : Prabakaran Testleaf : Our screen is not moving for me not sure like.
+3:21:18 : Renuka Selvaraj : Okay.
+3:21:23 : Renuka Selvaraj : Whether can.
+3:21:25 : Renuka Selvaraj : Is that a problem for my end? Can anyone confirm, can you see my screen or it's frozen for.
+3:21:32 : Prabakaran Testleaf : There is no movement for me, not sure maybe from my end or others.
+3:21:36 : Renuka Selvaraj : So have you seen now the.
+3:21:39 : Renuka Selvaraj : I've compiled that, like, you know, I've done that, so now the system has now given me the same thing. It just returns some error object not found.
+3:21:48 : dinesh : No, actually it took only the first half CD rack, it took only the first time, not the entire one. It didn't even know to the folder.
+3:21:58 : Siju Aingooran : I should you can probably copy the entire path from that Explorer and then basically.
+3:22:04 : Siju Aingooran : And CD and then their path.
+3:22:07 : Prabakaran Testleaf : Just type CD and type it as a first word R A G rack.
+3:22:10 : Siju Aingooran : So inside that.
+3:22:13 : Renuka Selvaraj : I'm not seeing.
+3:22:14 : Siju Aingooran : Yes, ok.
+3:22:17 : Abinaya Prabakaran : Can we go ahead and then.
+3:22:20 : Abinaya Prabakaran : Exactly where you are. So you're in the first floor we can just.
+3:22:25 : Renuka Selvaraj : This one.
+3:22:27 : Siju Aingooran : Yes.
+3:22:29 : Siju Aingooran : Entire.
+3:22:29 : Renuka Selvaraj : I can see the I'll take the colon off the double quotes.
+3:22:34 : Abinaya Prabakaran : If you just also face the folder name if i'll alone will be enough because it is already there in the folder part. You just have to enter into one other client folder that's it.
+3:22:52 : Renuka Selvaraj : So if let me try now, so.
+3:23:06 : Prabakaran Testleaf : Until summarization with the ok, guys, others like parallel doing it? Just look at the response on how effective it is, ok? Since you are using a cross cross model, maybe go for highlight model it will be more.
+3:23:22 : dinesh : No, what we actually like.
+3:23:25 : dinesh : Like if you don't mind, right? Can you click on the green color one which is highlight MongoDB version five in the left side panel, left side panel.
+3:23:36 : Renuka Selvaraj : And that's.
+3:23:37 : dinesh : Yeah, click on.
+3:23:38 : dinesh : No, no, about green color, which is highlighted.
+3:23:43 : Prabakaran Testleaf : Yes.
+3:23:44 : Renuka Selvaraj : With this one, yeah?
+3:23:45 : dinesh : Yeah, below one, the below.
+3:23:47 : Renuka Selvaraj : The second one.
+3:23:49 : dinesh : The next tool, the very next.
+3:23:53 : dinesh : I think you have created two folder path, right? That's the reason it is not picking. The below one.
+3:23:58 : Renuka Selvaraj : Actually, yeah, let me close all this, like, you know, I've only got one folder, probably, you know, I've opened it several times.
+3:24:07 : Renuka Selvaraj : Like, you know, uninstalled like you know delete this folders and like, you know.
+3:24:13 : dinesh : Will not like follow you to push to get that is the reason package logger is being used. So it is not an issue.
+3:24:21 : Abinaya Prabakaran : Once again, it's better you close VS four and whenever you open a workspace, each workspace you open in a new window. You won't get confused.
+3:24:33 : Renuka Selvaraj : No, that's what I did like you know this morning while we were doing the class as well, I was trying to run that's why I I just opened on top of what it was already there. Okay, maybe if I close the folder in my open as well because we have saved it, right? So it is still bringing up the same content, right?
+3:24:50 : dinesh : When you know like you are first right the first one MongoDB, it says your box piece, then followed by it only is your project.
+3:24:58 : Abinaya Prabakaran : Folder, open folder.
+3:25:02 : Renuka Selvaraj : Probably like, yeah, just give me one minute. Is it ok if I go and open from here.
+3:25:07 : Abinaya Prabakaran : No, no sir.
+3:25:09 : dinesh : Going So one more step. Okay.
+3:25:15 : dinesh : You're.
+3:25:17 : Renuka Selvaraj : From here, ok.
+3:25:23 : dinesh : Okay.
+3:25:26 : dinesh : Now right click on the project and go to your terminal. Top shop top click.
+3:25:33 : Renuka Selvaraj : I have view here, right?
+3:25:47 : Abinaya Prabakaran : Have you replaced your.
+3:25:50 : Renuka Selvaraj : Yeah, it's already done that and it's already saved here.
+3:25:55 : Renuka Selvaraj : Okay, let me try.
+3:26:04 : Renuka Selvaraj : Okay, let me try this.
+3:26:07 : Abinaya Prabakaran : The reference in the prompter schema we are seeing a default json schema, right? Is it for vector search or for something else?
+3:26:16 : Prabakaran Testleaf : For everything, everything, everything.
+3:26:21 : dinesh : Yeah, now we started.
+3:26:23 : Renuka Selvaraj : Now it started. Thank you. Thank you also sorry like you know I've been doing this several times, so I didn't know how to figure that out, so I have to go one step inside done kicking the, then clicking the folder at a higher level.
+3:26:45 : Renuka Selvaraj : So it should bring up the.
+3:26:48 : Renuka Selvaraj : The UI page now isn't it? The front end.
+3:26:56 : Abinaya Prabakaran : Yeah, first no, no, no. First Indian team should be completed and then you have to run a command and run there, that will start.
+3:27:04 : Renuka Selvaraj : Oh yeah. Okay. Yeah. Okay.
+3:27:10 : Renuka Selvaraj : I think it's still working on. Okay then yeah. I think you thank you all. Yeah, maybe then i'll stop sharing then someone else could use the time.
+3:27:20 : Prabakaran Testleaf : How many of you have done at least to run the pipeline and check it entire pipeline?
+3:27:25 : Renuka Selvaraj : Yeah.
+3:27:27 : Prabakaran Testleaf : Added and others.
+3:27:31 : Prabakaran Testleaf : Good, good.
+3:27:33 : Prabakaran Testleaf : Good new model. Okay.
+3:27:36 : Prabakaran Testleaf : So additionally, as I told like you can implement the application, ok, other things under you can do, so try to implement it. Okay, keep your pocs, ok, let everyone come i'll tell you. Guys like if anyone is not fill the feedback form, please fill it. Okay, please fill the feedback. Praveen, your eyes to your answer any questions.
+3:28:00 : Praveen Kumar : Yes, actually I forget. I'll I'll recollect and I'll come.
+3:28:05 : Prabakaran Testleaf : Okay ok fine fine. Nima, do you have any questions?
+3:28:10 : Poornima G : What did I asked that question, right? So in the entire flow, we are doing hybrid search once and how are we feeding that data to, you know, the re ranking again.
+3:28:24 : Prabakaran Testleaf : With the code logic only, ok? We have written the code I'll share you the document anyway, we just took it as a fifty fifty, ok? The default on hybrid and vector, so re ranking it will come from just run the reranking and check, ok, in the application, just go run the re ranking, it will show it to BM twenty five plus vector. Rock K score fishing is there, there is an option. Just run and check. It'll.
+3:28:45 : Prabakaran Testleaf : Show BM twenty five vector both.
+3:28:49 : Prabakaran Testleaf : You can see the method.
+3:28:53 : Prabakaran Testleaf : Yeah, it is combining of BM combination of BM twenty five vector both. Those results only we are forwarding it to a three nine.
+3:29:02 : Prabakaran Testleaf : Terminal.
+3:29:03 : Abinaya Prabakaran : Where we have to see the different user story or different.
+3:29:10 : Abinaya Prabakaran : I mean, instead of using the one that is already available, if I want to use a different user story to generate the test cases.
+3:29:18 : Prabakaran Testleaf : That is, go to your prompt schema last option, prompt and schema, prompt test and preview, test and preview.
+3:29:26 : Abinaya Prabakaran : Oh, there, ok.
+3:29:28 : Prabakaran Testleaf : And preview, test prompt template there.
+3:30:42 : Prabakaran Testleaf : Is like, from some groups someone is pinging me. I'll just go and come back, ok? Be practice, I'll just go and come back.
+3:37:02 : Prabakaran Testleaf : All done.
+3:37:17 : Abinaya Prabakaran : Then I have run the complete pipeline. I use the different user story and provided in the same format which you have provided like user story ID, description and acceptance criteria, but it is saying.
+3:37:37 : Abinaya Prabakaran : No reference tests and it is not generating any test. Today I started with. I haven't like to run the embedding because of that or like something else. Yeah.
+3:37:52 : Prabakaran Testleaf : What was the error actually? Yeah. You share your screen.
+3:37:56 : Abinaya Prabakaran : Yeah.
+3:37:59 : Sankar TestLeaf : Then after session we will connect. I will.
+3:38:03 : Hema Chandra Mohan : Yeah.
+3:38:04 : Prabakaran Testleaf : Okay, team like we are done for the day. Okay, if you have any questions you can stay back or else you can leave for the day. Thank you. Thank you.
+3:38:12 : Prabakaran Testleaf : Abhinaya, this is because of the model actually go to your env file, actually it's a token limit, nothing else. Go to ENV file.
+3:38:24 : Abinaya Prabakaran : I forgot to replace.
+3:38:25 : Prabakaran Testleaf : Number twenty three and twenty four. We use the same model, right? So the token limit is existing. Just look at the VS code terminal it is showing. Can you see that request too large for model, opening.
+3:38:35 : Abinaya Prabakaran : Yeah.
+3:38:36 : Prabakaran Testleaf : Have you used the same model, right? For both the things that's the reason. Change one of the model, maybe, it will work. Oh.
+3:38:44 : Prabakaran Testleaf : Restart the server once you're done it.
+3:38:46 : Abinaya Prabakaran : Yes.
+3:38:50 : Prabakaran Testleaf : Done.
+3:38:52 : Prabakaran Testleaf : Any questions? Okay, we'll have other five or ten minutes. Okay, you can ask or else you can leave for the day. Yeah.
+3:39:01 : Hema Chandra Mohan : I asked my question now or.
+3:39:04 : Prabakaran Testleaf : Let's.
+3:39:04 : Sankar TestLeaf : Yeah.
+3:39:06 : Hema Chandra Mohan : My question is like see now I have given one user story and then I tried to fetch the test cases, ok? But if multiple team members, they are also trying to do the same thing, the prompt, the token will be wasted, right? So suppose the first person has to.
+3:39:27 : Hema Chandra Mohan : To hit the LLM and got the response. Can that be saved somewhere in the application and then second time if the same user story is given to fetch the test cases, then instead of wasting the prompt, can it fetch from the memory and then give the response?
+3:39:47 : Prabakaran Testleaf : That's possible yes, you can do. Yes.
+3:39:50 : Anil Kumar TestLeaf : See here catch a memory Emma so you can store all your responses, the catch memory.
+3:39:59 : Anil Kumar TestLeaf : Give it to the user, yeah.
+3:40:01 : Hema Chandra Mohan : And we should we set some expiry date also for that cache memory or because it will be keep on growing, right? As and when people start using the.
+3:40:12 : Anil Kumar TestLeaf : If there is any change in the suppose if I'm getting.
+3:40:17 : Anil Kumar TestLeaf : I hit a response lm response for new test cases. Okay.
+3:40:23 : Anil Kumar TestLeaf : You can have two, two things. You can have directly on date, date expiry, every every date again, you can get the fetch latest response from the paste it, maintain the cash memory or if there is any change in the LM at least daily once one time you can call if there is any change in the LM output or there is any no change. Based on.
+3:40:43 : Anil Kumar TestLeaf : You can update the cache memory. Either way you can do two things, two things. Directly go with the static time or go with the base on the response.
+3:40:53 : Hema Chandra Mohan : Okay.
+3:40:54 : Anil Kumar TestLeaf : Yeah.
+3:40:55 : Hema Chandra Mohan : Yeah, that helps.
+3:41:02 : Hema Chandra Mohan : Similarly, if there is a contradicting user story, right? The requirements are contradictory, ok? Can that be analyzed?
+3:41:12 : Anil Kumar TestLeaf : Environmental tradictory means and.
+3:41:16 : Hema Chandra Mohan : Say for example, one user story says that I have to do it in the EA way and the other other user story says that I have to be in do it in the B way. So then it will be contradicting, right?
+3:41:31 : Hema Chandra Mohan : Can we use, can we compare the user stories and then say that that the requirement is contradicting.
+3:41:37 : Anil Kumar TestLeaf : Yes, that is different use case rate along, not, not with this test case generation. It's a different use case. Yes, we can do that.
+3:41:44 : Hema Chandra Mohan : Okay. Yeah.
+3:41:50 : Prabakaran Testleaf : A team like many of you I mean few of you said to give a feedback, ok? Just fill your feedback form and then.
+3:41:58 : Prabakaran Testleaf : Anyone have a questions, please fill your feedback form. Anyone.
+3:42:04 : Naveen Kumar C : Still the topic of rag is done or I just wanted to confirm still few pending topics are there and.
+3:42:14 : Prabakaran Testleaf : And completely done, but only one thing like we need to discuss only just a little theory part, ok, with a fifteen minutes it will take but not today, ok? We got I don't know what them, ok? We'll cover it on week before next week start it will take just a ten to three minutes not more than that. Just only one part.
+3:42:29 : Sachin Korgaonkar : Next topic.
+3:42:31 : Prabakaran Testleaf : We will start with copilot, ok? Next week we'll start with the copilot basics and how to generate the files, how to build an agent, that all will start it next week.
+3:42:43 : Naveen Kumar C : I think yeah we have done with that probably a better assignment to help us to learn more.
+3:42:49 : Naveen Kumar C : I mean.
+3:42:51 : Naveen Kumar C : Yeah past week we didn't have much assignment rather than reading, but a better assignment or something where we can learn will help us.
+3:43:00 : Prabakaran Testleaf : This is actually like ok first you need to understand the concept, we'll try to find or put the home assignment today or else like after our session completion next week, we'll put the assignment on the rack itself, ok? We'll find the possibility and then we'll do it. Yeah, sure. We'll do a practice. Don't worry.
+3:43:18 : Naveen Kumar C : Sure because.
+3:43:20 : Naveen Kumar C : That next week.
+3:43:20 : Prabakaran Testleaf : Itself we are going to use rank multiple times, ok? Once you go for the you're going to use MongoDB again, and then your assignment one of them will be based on drag and entire agent development. You are going to use frequently enemy, ok?
+3:43:34 : Naveen Kumar C : I am good, yeah, thanks for yeah.
+3:43:37 : Prabakaran Testleaf : All these vector behind you're going to use frequently. Yeah.
+3:43:43 : Abinaya Prabakaran : I have used for user story HCP three one zero which is provided earlier in the previous sessions and the test cases has been generated so I can't see anything in the metrics and evaluation, so that was we are yet to achieve, right?
+3:44:01 : Prabakaran Testleaf : Yet to do that yet to do that. Not now when you go for a deep level, we'll teach that, ok?
+3:44:06 : Abinaya Prabakaran : Okay, so this is done one more request can someone have a look on the submitted and give us some feedback? Maybe if we have to rework we have some time to work on that POC right.
+3:44:20 : Prabakaran Testleaf : Okay, ok, ok, actually like last week we engaged on the release and demo meetings we all are Anil myself Shankar Satish, everyone, so it was tight schedule but we'll do that, ok? This week we'll do better sure.
+3:44:33 : Prabakaran Testleaf : Because like I told you right last week we are working for one of our clients the same rack one, ok? So we had a demo with them last week, so we work on the we worked on ingesting part, ok. Anyway, we'll do that this week, ok?
+3:44:43 : Abinaya Prabakaran : I know I can feel like very few people have submitted so may I thought like you guys are waiting for most of the people to submit but I thought like if you can have a look on the like for those who have come to submitted if they if any rework is needed maybe we can start working.
+3:44:58 : Prabakaran Testleaf : No way it's not like that like ok, what if somebody will do it on a frequent intervals? Maybe two days once one day once we'll do that, but because of that I said it is still pending, but we'll do that broader. So.
+3:45:09 : Sachin Korgaonkar : So, one more question, are we going to like Microsoft autogen or QAI.
+3:45:21 : Prabakaran Testleaf : No, no, no.
+3:45:23 : Anil Kumar TestLeaf : In our curriculum Sachin.
+3:45:24 : Prabakaran Testleaf : No minus not in the part of our curriculum yes. No.
+3:45:28 : Sachin Korgaonkar : And what about QA is it a competitor for landchain or the?
+3:45:35 : Prabakaran Testleaf : Index will explore and conf confirm you, ok? Yeah, sure.
+3:45:40 : Prabakaran Testleaf : Okay team like yes.
+3:45:42 : Abinaya Prabakaran : Another thing document has been shared in the WhatsApp I think on it's on Friday, but after some time it was removed, I I think on dimensions about dimensions, can you just share it again?
+3:45:59 : Abinaya Prabakaran : Yeah, it's a reading material.
+3:46:02 : Prabakaran Testleaf : We'll share it to you, ok? We'll prepare a notes and we'll share it to you.
+3:46:06 : Nanda : I have some queries in yesterday applications, so somebody I can connect after this call.
+3:46:18 : Anil Kumar TestLeaf : Raji would be.
+3:46:20 : Prabakaran Testleaf : Back to please tell him to.
+3:46:23 : Anil Kumar TestLeaf : Yeah, today I got one more session on the G.
+3:46:27 : Anil Kumar TestLeaf : Make this will connect, you'll be available from ten a. M already in the meeting ten AM to seventy pm. So Satish and myself will be available to assist you.
+3:46:39 : Nanda : Yeah, ok.
+3:46:41 : Anil Kumar TestLeaf : Okay, thanks.
+3:46:44 : Hema Chandra Mohan : Homeworks are all not reviewed yet. So.
+3:46:49 : Hema Chandra Mohan : Will it be taken care of this week.
+3:46:51 : Prabakaran Testleaf : Sure sure we'll do that ok this week we'll do that. That's all. Okay.
+3:46:54 : Hema Chandra Mohan : Great yep, thank you.
+3:47:04 : Prabakaran Testleaf : Yes if no questions like we'll vendor for the day. Okay.
+3:47:12 : Prabakaran Testleaf : Thank you.
+3:47:13 : Abinaya Prabakaran : Okay.
+

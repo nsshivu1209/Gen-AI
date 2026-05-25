@@ -1,0 +1,105 @@
+Assignment Submission
+Classroom Etiquette
+--Turn on videos
+--Mute when not speaking
+--Ask questions during Q&A
+--Project Guidelines/Queries at the end of the session
+
+Agenda
+recap with quiz
+Prompt Engineering
+ --What is a Prompt
+ --Question/Input/Query which we ask to LLM
+ --Strong vs Weak Prompts vs Standard Prompts
+ Weak Prompt
+ Generate a testcase template and generate 5 testcases for Fund transfer with UPI Payment
+
+Generate a testcase template and also 5 testcases for Fund transfer with UPI Payment
+--Only Postive and negative testcase
+--Priortity should be P1,P2,P3,P4
+--Severity should be S1,S2,S3,S4
+
+Output should in excel format
+
+TL:DR --Too Long Dint Read /Executive summary
+ELI5 --Explain Like I'm 5
+ELI15 --Explain Like I'm 15
+
+Explain me E=mc2 which is there in 11th standard physics
+for matriculation students and explain me like ELI16
+
+Give me the Selenium Java Interiew Questions 
+where am 5 years experienced automation tester
+working 50% in automation with cucumber and testNG
+
+Below is the JD .Give top 15 questions which can be asked in 
+the interview based on the JD
+
+JD
+Selenium Java Automation Tester with minium 2 years of experience
+Cucumber and TestNG experience is a must
+API Testing experience is a plus
+
+
+ --ICEPOT Prompting Techniques/Framework
+
+I-Instruction
+user inputs which is needed for Generation
+How the instructions should be ?
+--Start with an Action/Verb
+--Clear and Precise
+--Simple English
+--Avoid duplication
+--Avoid Contradiction
+--USE keywords
+C-Context
+Setting the background and role
+Domain -BFSI, E-commerce, Healthcare, Telecom
+Role - Tester, Developer, Product Manager, Business Analyst
+
+E-Examples
+Sample format for LLM to understand the pattern of output
+One example -One shot prompting
+more than -Few shot prompting
+No example -zero shot prompting
+
+
+P-Persona --Adding Multiple roles
+o-output Format
+Specifying format for generation
+T-Tone --Style or way to answer
+
+
+
+--Zero Shot Prompting,Few Shot Prompting, One shot Prompting
+ --Advanced Prompting Techniques
+   --Iterative Prompting (Step by step am refining my prompt)
+Prompt -Version 1
+Prompt -Version 2
+Enhancing the prompt to generate the expectd output
+   --Chain of Thought Prompting
+1) Automation
+Context-As a Automation Architect generate me playwright framework structure
+Instruction
+-ASK me 5 questions one by one for framework creation
+-Ask me the next question after me providing the answer
+-Framework should be Entrperise following the industry standard
+Step by step implementation
+
+2) Testing Example
+Generate Testplan , take 5 questions step by step once after answering proceed with
+next question
+
+
+
+
+
+Socratic (Asking questions to generate the answer --all questions once time)
+
+
+
+
+   --Emotional Prompting --Adding emtional context with proper instructions
+   --Stepback prompting
+ --Dictate mode  
+ --Key words and Phrases

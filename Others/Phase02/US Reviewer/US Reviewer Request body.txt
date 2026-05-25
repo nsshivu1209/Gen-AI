@@ -1,0 +1,29 @@
+Test case generator
+
+
+Single Story
+{
+    "jql": "key = \"QEAG-22\"",
+    "fields": [
+        "key",
+        "summary",
+        "description",
+        "status",
+        "reporter"
+       
+    ]
+}
+
+Multiple Stories
+
+{
+  "jql": "project = QEAGLE AND issuetype = Story",
+  "fields": [
+    "key",
+    "summary",
+    "description",
+    "status",
+    "reporter"
+  ]
+}
+

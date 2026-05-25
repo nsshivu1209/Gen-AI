@@ -1,0 +1,10 @@
+Home Assignment
+
+With vibe coding implement the below 
+
+1)Connect to jira via api
+2)Fetch the user storie from jira to generate testcases
+
+Note
+Please refer the zip file shared in main group which has jira api postman collection
+and reference vibe coding prompt for jira implementation

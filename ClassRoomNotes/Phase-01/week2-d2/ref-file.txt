@@ -1,0 +1,65 @@
+{
+  "model": "llama-3.3-70b-versatile",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Generate exactly one functional test case for login. End with ### END_TESTCASE ###."
+    }
+  ],
+  "stop": ["### END_TESTCASE ###"]
+}
+
+
+{
+  "model": "llama-3.3-70b-versatile",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Generate one Selenium Java test method only. No explanation. End with ### END_CODE ###."
+    }
+  ],
+  "stop": ["### END_CODE ###", "\n\nExplanation:"]
+
+
+}
+
+
+{
+  "model": "llama-3.3-70b-versatile",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Tell a story about AI in exactly 3 lines only. Use this exact format:\nL1: ...\nL2: ...\nL3: ...\nDo not write anything after L3."
+    }
+  ],
+  "stop": ["\nL4:"]
+}
+
+{
+  "model": "llama-3.3-70b-versatile",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Generate a software defect summary for a failed login issue. Include only the defect description and reproduction details. Do not include root cause, impact, or recommendation."
+    }
+  ],
+  "stop": [
+    "### END_BUG ###",
+    "### END_DEFECT ###",
+    "\n\nRoot Cause:",
+    "\n\nImpact:"
+  ]
+}
+
+
+
+Functional manual        -> ### END_TESTCASE ###
+Functional automation    -> ### END_CODE ###
+API testing              -> <END_JSON> or ### END_REQUEST ###
+Accessibility            -> ### END_A11Y ###
+Security                 -> ### END_SECURITY ###
+Performance              -> ### END_PERF ###
+BDD / Gherkin            -> ### END_SCENARIO ###
+Reporting                -> ### END_SUMMARY ###
+Generic                  -> ### END ###
+

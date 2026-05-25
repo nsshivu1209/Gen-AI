@@ -1,0 +1,133 @@
+Agenda -Day2 
+
+--Recap
+ --Gen AI
+ ChatAgents,Service providers,LLM(Large language models)
+----
+
+Prompt with Different Chat Agent 
+ --Image and text
+Private vs Public LLMs
+
+Public LLM
+ ----In Service Providers (Open AI cloud) --GPT 5.4
+
+Private 
+  ---LLMs Locally deployed in your organization
+  GPU's -Graphical processing Unit
+  ---It hold more number of processors
+  ---Parallel processing
+
+Azure ,AWS
+Azure Open AI ---LLM Models are deployed in Azure Cloud (With in Organization)
+AWS Bedrock ---LLM Models are deployed in AWS Cloud (With in Organization)
+ --Anthropic (Claude models)
+ Context Window
+ Rate Limit for input given to teh LLM
+ OPen AI -GPT models
+ Anthropic -Claude models
+   -----Paid
+
+ Groq --Cloud Service Provider (Public)
+ Multimodal LLMs
+ Multiple purposes 
+ Image -text
+ Text -Image
+ Audio -Text
+
+Llama Scout --Extracts text from image 
+
+Input Image --Output --Text
+Input Text --Ouput -Text
+Training LLMS
+ CPU v GPU
+
+*Hallucination*
+
+--LLM Anatomy/Architecture
+ 1)Input Processing
+Chat GPT-Prompt (input)- write a selenium code for salesforce login
+----LLM Cannot understand this prompt----------------------
+1) Convert Prompt to Tokens
+----Tokens are undestood by the LLM
+[[9566, 261, 75548, 3490, 395, 7155, 13687, 9464]] --Understood by the LLM
+The cat sat on ---
+mat --Pretrained data set (webserach books etc --mat)
+mat--output Tokens
+2)Tokens are converted to Embeddings 
+Vectors --numerical reprsentation 
+The cat sat on ---
+[0.33,0.55,0.66]
+
+write 
+Token ID-9566
+Vector numerical representation-0.33
+
+ 2)Model Architecture
+Tranformer model
+I went to bank to deposit money
+Where is the nearby bank to deposit the money
+0.9-Deposit
+0.95 -Money
+Low scores
+--Financial Instituiton (Money,Deposit)
+--blood
+--food
+--river
+--book
+
+Give the lifespan of python in desert
+--Snake (desert,life span)
+--Programming language
+
+Give me the specification for Java Bike
+--Bike (Bike,specification)
+--Programming Language
+
+---Self attention block
+---FFD (Feed forward network)
+
+ 3)Training Process
+ Pretraining 
+ -------Already trained existing 
+Why LLM is not generate Framework specific code
+LLM doesnt know what is my framework how it is coded
+No data regarding my Framework
+
+*Fine tuning*
+Fine tuned Models
+
+GPT 5.4 --Pretrained model
+     -----I will feed my Framework data
+     ------------Fine tuning---------------
+
+ 4)Output Generation
+
+Insights on:
+1) Temperature
+Control the randomness
+Temperature 0.1 to 2
+Temperature less ,randomness will be less
+Frequently go for webinars --Speech
+Dynamic --Temperature high
+
+2) Moderation in LLMs
+Meta -LlamaGuard
+Open AI-Safety GPT OSS 20 B
+
+
+*Home Assignment*
+
+1) From the Groq and Openairouter
+https://console.groq.com/home
+https://developers.openai.com/api/docs/models/all
+
+  --List down the Multimodels
+
+2) Take 3 models from each service provider 
+https://openrouter.ai/models
+Context window,Input output token cost
+
+3) use the Tokenizer with different prompt and see how the tokens are generated
+https://platform.openai.com/tokenizer
+

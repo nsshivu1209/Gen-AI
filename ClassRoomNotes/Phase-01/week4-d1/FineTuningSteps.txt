@@ -1,0 +1,16 @@
+Data Preparation:
+
+1)Extract the files 
+2)Import in Vscode
+3)Configure the input and output path for trainingdata
+4)Execute the Java main program (TrainingDataConverter.java)
+
+Fine tuning
+1)Login to api.testleaf.com
+2)Fine tune-menu --supervised fine tuning
+3)Select base model
+4)upload jsonl 
+5)Give teh hyper parameters 
+epochs-4
+Learning rate multipler -0.1
+Batch size-1

@@ -1,0 +1,42 @@
+1. Unzip the project folder.
+
+2. Open the project in Visual Studio Code.
+
+3. Open the terminal from the project root folder and run:
+
+npm install
+
+Update the .env file with mongodb credentials and mistral api key
+
+4. After all packages are installed, start the application using:
+
+npm run dev
+
+5. The UI will automatically open in the browser at:
+
+http://localhost:3000
+
+6. In the application, select:
+
+Convert to JSON
+
+7. Upload the test case Excel file available in:
+
+src\data
+
+8. After the JSON conversion is completed, select:
+
+Embeddings & Store
+
+9. Upload the converted JSON file and click:
+
+Create Embeddings
+
+10. Monitor the ingestion process in:
+
+* VS Code terminal logs
+ * MongoDB database collections
+
+11. Wait until all 6354 test cases are successfully ingested.
+
+12. Once completed, repeat the same process using the 500 test cases file through the UI.

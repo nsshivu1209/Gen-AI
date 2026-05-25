@@ -1,0 +1,7 @@
+Home Assignment:
+
+Identify a real-time office use case that solves a common operational problem.
+
+Do not choose the “Test Case Generator” use case, as it has already been completed. Try to identify and finalize a different unique problem statement.
+
+Once finalized, design and prepare a complete architecture document for the solution.

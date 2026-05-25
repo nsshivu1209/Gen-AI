@@ -1,0 +1,8 @@
+Home Assignment
+1) Use notebooklm to convertClassroon file Agenda--Day1 to ppt or deck
+ https://notebooklm.google.com/
+2) Go through the usecases in shared file AI-Usecases_Siemens-Digital.pdf .
+Some of the case are attached in usecases.txt file with page number
+
+Note
+1)All files are available in the Week1Day1-files.zip

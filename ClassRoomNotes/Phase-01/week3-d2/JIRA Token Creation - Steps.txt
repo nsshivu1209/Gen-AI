@@ -1,0 +1,14 @@
+Hi Team,
+
+Pls find steps for creating API Token in JIRA: 
+1. Click on profile image icon (Top right corner)
+2. Click on account settings
+3. Click on Security tab
+4. Scroll down slow
+5. Under API Tokens --> Click on Create and manage API tokens
+6. Complete 2FA authentication (OTP via mail)
+7. *Click on "Create API Token" button* 
+8. Enter the Name
+9. Configure the expiry date
+10. Click on Create button
+11. Copy and make note of API Token in a notepad.

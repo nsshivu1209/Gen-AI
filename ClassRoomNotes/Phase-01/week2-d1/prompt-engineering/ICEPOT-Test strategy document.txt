@@ -1,0 +1,49 @@
+ICETOP Framework --Prompting
+
+Instructions
+Context
+Example
+Tone
+Output
+Persona
+
+
+Instructions
+-Generate testcases for fund transfer scenarios with in same bank
+-[STRICTLY] Generate Functional testcases with positive and negative
+-[MANDATORY] Include description,expected result,actual result,testdata,teststeps and
+Precondition,Priority
+-[CRITICAL] --Generate P0,P1 and P2 testcases
+-[MANDATORY] --Generate Only 10 testcases
+
+Context
+Act like a Banking Domain Assistant expertise in functional testing
+
+Example:
+TC-ID -TC001
+Priority-P1
+TestDescription --To verify whether fund transfer is successful 
+Precondition --Application should be up and running, Accounts shold have sufficient fund
+Teststep --Login to APP.ENter teh account number for fund transfer .3 Transfer Funds
+Expected Result --Fund transfer should be successful
+Testdata --
+Account 1- 445556
+Account 2- 434343
+Transfer amount -1000$
+
+Tone:
+[STRICTLY] Professional tone in review comments and summar
+
+Output:
+Display the results in table format
+
+Persona
+Act as a Team Lead to review the testcases and give the review comments
+
+
+
+
+
+
+
+

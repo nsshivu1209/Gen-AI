@@ -1,0 +1,5 @@
+Day -2 Home Assignment
+
+Try around the API collection shared for home assignments with different input and parameters.
+
+Note. Postman collections in ref documents.
